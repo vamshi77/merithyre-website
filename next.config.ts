@@ -19,6 +19,12 @@ function blogSlugs(): string[] {
   }
 }
 
+/** Posts replaced by a rewrite (REPLACED in scripts/import-wordpress-posts.py): old slug -> new slug. */
+const replacedPosts: Record<string, string> = {
+  "how-to-write-job-descriptions-that-ai-can-screen-against":
+    "how-to-write-job-descriptions-that-attract-the-right-candidates-and-pass-ai-screening",
+};
+
 const nextConfig: NextConfig = {
   // Partial prerendering can't run in a static export, so the Pages preview opts out.
   // (Every page here is fully static either way.)
@@ -36,6 +42,11 @@ const nextConfig: NextConfig = {
           return [
             // The old site's footer linked here and it 404s.
             { source: "/merithyre-lp-staffing", destination: "/staffing/", permanent: true },
+            // Rewritten posts: both the WordPress URL and the earlier /blog/ URL go to the rewrite.
+            ...Object.entries(replacedPosts).flatMap(([from, to]) => [
+              { source: `/${from}`, destination: `/blog/${to}/`, permanent: true },
+              { source: `/blog/${from}`, destination: `/blog/${to}/`, permanent: true },
+            ]),
             // WordPress served posts at the root; they now live under /blog/.
             ...blogSlugs().map((slug) => ({ source: `/${slug}`, destination: `/blog/${slug}/`, permanent: true })),
             // WordPress archive and feed URLs.

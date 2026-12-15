@@ -1,7 +1,6 @@
 import { RefreshCw, ShieldCheck, UsersRound } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button";
 import { Swash } from "@/components/ui/swash";
-import { StackStrip } from "@/components/sections/stack-strip";
 import { Stats } from "@/components/sections/stats";
 import { site } from "@/content/site";
 import { DemoStage } from "./demo-stage";
@@ -57,8 +56,7 @@ export function Hero({ stats }: { stats: readonly { value: string; label: string
       </div>
 
       <div className="relative mx-auto mt-16 max-w-[1180px] lg:mt-24">
-        <StackStrip />
-        <Stats items={stats} className="mt-10 lg:mt-12" />
+        <Stats items={stats} />
       </div>
     </section>
   );

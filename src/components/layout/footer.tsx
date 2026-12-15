@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { Logo, LogoOutline } from "./logo";
-import { FacebookIcon, LinkedInIcon, XIcon } from "@/components/ui/social-icons";
+import { FacebookIcon, LinkedInIcon, XIcon, YouTubeIcon } from "@/components/ui/social-icons";
 import { footerNav } from "@/content/navigation";
 import { regulations, site } from "@/content/site";
 
@@ -23,6 +23,7 @@ export function Footer() {
     { href: site.socials.linkedin, label: "LinkedIn", Icon: LinkedInIcon },
     { href: site.socials.x, label: "X", Icon: XIcon },
     { href: site.socials.facebook, label: "Facebook", Icon: FacebookIcon },
+    { href: site.socials.youtube, label: "YouTube", Icon: YouTubeIcon },
   ];
   return (
     <footer className="relative overflow-hidden border-t border-white/[0.07] bg-[#040505]">

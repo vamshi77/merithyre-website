@@ -67,7 +67,7 @@ Defined in `src/app/globals.css` (Tailwind v4 `@theme`).
 - **Canvas** `#09090a`: a warm near-black with plain panels and hairline borders. No grid meshes, frame lines, glowing pills or gradient-filled text.
 - **Light:** heroes sit on `bg-hero` (split layouts) or `bg-hero-center` (centred): a deep-green sky that brightens toward the product, with teal and a sunrise-amber glow, fading into the canvas. Stats sit on the hero as frosted glass (`<Stats>`).
 - **Paper sections:** a warm off-white sheet (`bg-paper`, ink text) gives the page bright moments: the "Why MeritHyre" USPs, customer quotes and the blog reading sheet. Use `tone="light"` on `SectionHeading`/`Quotes` there, and the `ink` button variant.
-- **Section rhythm:** sections are told apart by their surfaces, not by divider lines. Homepage order: lit hero (with logos and stats), USP paper sheet, the "How it works" stage, product cards, solutions, quotes on paper, the founders' letter card, compliance, latest blog posts, CTA band.
+- **Section rhythm:** sections are told apart by their surfaces, not by divider lines. Homepage order: lit hero (with stats), USP paper sheet, the "How it works" stage, product cards, solutions, quotes on paper, the founders' letter card, compliance, latest blog posts, CTA band.
 - **Brand green** `mh-*` is the logo green `#166534`, pushed luminous (`#34e39c`) for dark UI.
 - **Amber** `sun-*` is reserved for moments where a **person** decides (shortlist gate, approvals, "held for review"). Green means the AI runs that stage.
 - **Gradient** appears in deliberate places:
@@ -91,6 +91,16 @@ The scrolling announcement bar is in `src/components/layout/announcement.tsx`.
 - To deliver submissions, set `NEXT_PUBLIC_CONTACT_ENDPOINT` to a URL that accepts a JSON POST (HubSpot, Formspree, your own API). See `.env.example`.
 - Without it, the form shows the success state only.
 - `?topic=demo&plan=smb` in the URL pre-selects the topic and pre-fills the message. Every "Book a demo" button uses this.
+
+## Free trial
+
+"Start a Free Trial" (menu bar) and "See MeritHyre in real time" (Why MeritHyre) go to `/start-free-trial/`, a lead
+capture page: `src/components/trial/trial-form.tsx`.
+- It asks for name, work email and company, and turns away personal mailboxes (Gmail, Outlook and the like).
+- Set `NEXT_PUBLIC_TRIAL_ENDPOINT` to the trial service. It receives `{ name, email, company, phone, source }` as a JSON
+  POST, emails a verification link to the work address, and approves the trial automatically once the link is clicked.
+  The page then tells the visitor to check their inbox.
+- Without the endpoint, the page shows the same "check your inbox" state with a note that no email was sent.
 
 ## SEO
 
@@ -128,6 +138,6 @@ Vercel is the zero-config option: import the repo and deploy. Any Node host work
 1. **Testimonials:** all quotes are carried over word-for-word from the current site. Confirm each named customer, then add logos and names where allowed.
 2. **Legal pages:** Privacy and Terms still link to the WordPress URLs (`privacyUrl`, `termsUrl`). Move them over (or keep WordPress on a subdomain) before this site replaces merithyre.ai. The blog has been migrated.
 3. **Search Console:** after launch, submit `https://merithyre.ai/sitemap.xml` and check that the old post URLs report as redirects.
-4. **Compliance wording:** "Built for NYC LL144 · EEOC · FEHA · EU AI Act". Have counsel approve it.
+4. **Compliance wording:** only NYC Local Law 144 is claimed (`regulations` in `src/content/site.ts`). Have counsel approve it.
 5. **Product visuals** are illustrative HTML mockups (sample names, labelled as sample data). Add the real demo video via `demoVideo` (above) when it's ready.
-6. **Form:** set `NEXT_PUBLIC_CONTACT_ENDPOINT`.
+6. **Forms:** set `NEXT_PUBLIC_CONTACT_ENDPOINT` and `NEXT_PUBLIC_TRIAL_ENDPOINT`.

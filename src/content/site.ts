@@ -14,12 +14,15 @@ export const site = {
     linkedin: "https://www.linkedin.com/company/merithyre",
     x: "https://x.com/merithyre",
     facebook: "https://www.facebook.com/merithyre/",
+    youtube: "https://www.youtube.com/@MeritHyreAI",
   },
   blogUrl: "/blog/",
   // The legal pages still live on the current WordPress site.
   privacyUrl: "https://merithyre.ai/privacy-policy/",
   termsUrl: "https://merithyre.ai/terms-of-service/",
   demoHref: "/contact-us/?topic=demo",
+  /** Free trial: request with a work email, verified by an emailed link, then approved automatically. */
+  trialHref: "/start-free-trial/",
   /**
    * Product demo video for the homepage hero. Fill in ONE of these and the
    * "Watch the demo" button plays it; while both are empty it shows a
@@ -33,11 +36,5 @@ export const site = {
   copyrightYear: 2026,
 } as const;
 
-export const regulations = [
-  { name: "NYC Local Law 144", detail: "Automated employment decision tools" },
-  { name: "EEOC", detail: "U.S. equal employment opportunity" },
-  { name: "FEHA", detail: "California Fair Employment & Housing Act" },
-  { name: "EU AI Act", detail: "Recruitment AI is high-risk in the EU" },
-] as const;
-
-export const integrations = ["Bullhorn", "Greenhouse", "Tellent", "LinkedIn", "Indeed"] as const;
+// Only NYC Local Law 144 applies today; add others here as they come into scope.
+export const regulations = [{ name: "NYC Local Law 144", detail: "Automated employment decision tools" }] as const;

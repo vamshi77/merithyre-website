@@ -13,7 +13,7 @@ export const principles = [
   },
   {
     title: "Compliance is architecture",
-    body: "Built for NYC LL144, FEHA, EEOC and the EU AI Act from day one. Every score is auditable and every threshold is yours.",
+    body: "Built for NYC LL144 from day one. Every score is auditable and every threshold is yours.",
   },
   {
     title: "Operator mindset",

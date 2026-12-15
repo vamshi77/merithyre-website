@@ -2,57 +2,207 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://merithyre.ai/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://merithyre.ai/pricing/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://merithyre.ai/staffing/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://merithyre.ai/smbs-midmarket/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://merithyre.ai/enterprise/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://merithyre.ai/startups/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://merithyre.ai/about-us/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://merithyre.ai/contact-us/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://merithyre.ai/start-free-trial/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://merithyre.ai/blog/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/alex-ai-vs-merithyre-for-healthcare-and-nursing-hiring/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/hirevue-alternatives-why-staffing-agencies-look-at-merithyre-ai/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/converzai-vs-merithyreai/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/how-to-use-merithyres-ai-recruiting-assistant/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/structured-interview-questions-for-healthcare-roles/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/how-to-reduce-healthcare-candidate-drop-off-with-ai/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/voice-vs-video-ai-interviews-for-healthcare-roles/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/healthcare-hiring-metrics-that-ai-interviewing-improves/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/heymilo-vs-merithyre-ai-pricing-comparison/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/cost-per-hire-for-nurses-where-ai-interviewing-saves-the-most-money/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/ai-interviews-shift-workers-healthcare/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/ai-screening-healthcare-fairness/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/ai-candidate-screening-for-healthcare-how-it-works/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/best-ai-recruiting-software-for-healthcare-in-2026/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/what-is-an-ai-interviewer-and-how-does-it-work-voice-video-and-text-explained/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/hiring-tool-for-staffing-agencies-the-2027-tech-stack-from-ats-to-ai-interviews/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/high-volume-hiring-with-ai-interviews-complete-guide/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/how-ai-interviews-cut-time-to-hire-for-healthcare-industries/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/best-ai-hiring-tools-in-2027-how-to-choose-the-right-automation-platform-for-your-team/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/ai-interviewing-for-healthcare-hiring-complete-guide-2027/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/automate-hiring-without-losing-the-human-touch-30-day-plan/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/high-volume-hiring-how-to-screen-500-applicants-without-burning-out-your-recruiters/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/how-to-write-job-descriptions-that-attract-the-right-candidates-and-pass-ai-screening/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://merithyre.ai/blog/prove-your-ai-recruiting-roi-kpis-charts-hidden-costs/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/time-to-hire-vs-quality-of-hire-which-metric-should-you-actually-track/</loc>
@@ -68,12 +218,6 @@
   </url>
   <url>
     <loc>https://merithyre.ai/blog/ai-resume-screening-vs-keyword-matching-which-wins/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://merithyre.ai/blog/how-to-write-job-descriptions-that-ai-can-screen-against/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -104,7 +248,7 @@
   </url>
   <url>
     <loc>https://merithyre.ai/blog/ai-native-vs-bolt-on-ai-recruiting-whats-actually-different/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -154,8 +154,8 @@ export function Navbar() {
         </ul>
 
         <div className="ml-auto flex items-center gap-1.5">
-          <ButtonLink href={site.demoHref} size="sm" className="h-12 px-6 text-base max-sm:hidden">
-            Book a demo
+          <ButtonLink href={site.trialHref} size="sm" className="h-12 px-6 text-base max-sm:hidden">
+            Start a Free Trial
           </ButtonLink>
           <button
             type="button"
@@ -202,8 +202,8 @@ export function Navbar() {
             </Link>
           </li>
         </ul>
-        <ButtonLink href={site.demoHref} size="lg" arrow className="mt-2 w-full" onClick={() => setMobileOpen(false)}>
-          Book a demo
+        <ButtonLink href={site.trialHref} size="lg" arrow className="mt-2 w-full" onClick={() => setMobileOpen(false)}>
+          Start a Free Trial
         </ButtonLink>
       </div>
     </header>

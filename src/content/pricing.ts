@@ -71,7 +71,7 @@ export const inHousePlans: Plan[] = [
       "Candidate Insights Reports for every interview",
       "Greenhouse, Bullhorn & Tellent integration",
       "Candidate self-booking for human stages",
-      "NYC LL144 & EEOC compliance tools",
+      "NYC LL144 compliance tools",
     ],
   },
   {
@@ -84,7 +84,7 @@ export const inHousePlans: Plan[] = [
     features: [
       "Unlimited roles and campaigns",
       "Hybrid Evaluation Mode: a person approves every AI score",
-      "Audit trail for NYC LL144, EEOC, FEHA & EU AI Act",
+      "Audit trail for NYC LL144",
       "Bidirectional Greenhouse, Bullhorn & Tellent sync",
       "Dedicated onboarding & account management",
       "Custom integrations",

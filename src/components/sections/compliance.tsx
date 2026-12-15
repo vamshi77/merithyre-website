@@ -72,7 +72,7 @@ export function Compliance() {
           <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-muted sm:text-lg">
             Every score is auditable, every threshold is set by your team, and every advancement is approved by a person.
           </p>
-          <ul className="mt-10 grid gap-2.5 sm:grid-cols-2">
+          <ul className={cn("mt-10 grid gap-2.5", regulations.length > 1 ? "sm:grid-cols-2" : "max-w-md")}>
             {regulations.map((r) => (
               <li
                 key={r.name}

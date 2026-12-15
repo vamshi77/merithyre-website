@@ -100,7 +100,7 @@ SHORT_NAMES = {
     "time-to-hire-vs-quality-of-hire-which-metric-should-you-actually-track": "time-to-hire-vs-quality",
     "candidate-fraud-in-hiring-spot-fake-profiles-and-proxies": "candidate-fraud",
     "ai-resume-screening-vs-keyword-matching-which-wins": "ai-resume-screening",
-    "how-to-write-job-descriptions-that-ai-can-screen-against": "job-descriptions",
+    "how-to-write-job-descriptions-that-attract-the-right-candidates-and-pass-ai-screening": "job-descriptions",
     "who-owns-candidate-data-in-ai-recruiting-contract-clauses-to-check": "candidate-data",
     "structured-interview-scorecards_-templates-and-best-practices-guide": "interview-scorecards",
     "ai-recruitment-automation-the-complete-guide-to-fixing-hiring-bottlenecks": "ai-recruitment-automation",
@@ -127,10 +127,6 @@ COPY = {
     "ai-resume-screening-vs-keyword-matching-which-wins": (
         "Keyword filters miss strong candidates, while AI screening reads context. See where each method wins and how adjustable weights improve your shortlist.",
         "Exact-word filters and context-aware AI each have a place in screening. Compare how they handle synonyms, adjacent skills and fairness, and when a hybrid works best.",
-    ),
-    "how-to-write-job-descriptions-that-ai-can-screen-against": (
-        "Screening tools read your job description first and rank every resume against it. Learn how to write job descriptions that AI can parse and match accurately.",
-        "A practical framework for AI-ready job descriptions: a shared taxonomy, a three-tier qualification hierarchy and outcome-based duties, plus a before-and-after rewrite.",
     ),
     "who-owns-candidate-data-in-ai-recruiting-contract-clauses-to-check": (
         "Whoever negotiates the data clauses controls candidate data. See who owns resumes, recordings and scores in AI hiring, and which contract terms to check.",
@@ -164,6 +160,102 @@ COPY = {
         "Most recruiting tools claim to be AI-powered, but bolting AI onto old software isn’t the same as making AI the operating model. Here’s why that matters.",
         "AI-powered tools speed up the old recruiting workflow; AI-native platforms replace it. See what that architecture difference means for recruiters, compliance and your ATS.",
     ),
+    "alex-ai-vs-merithyre-for-healthcare-and-nursing-hiring": (
+        "Nurse recruiters lack hours, not applicants. Compare Alex AI and MeritHyre for RN hiring: what each tool does, where each fits and what to check on compliance.",
+        "What Alex AI and MeritHyre each do, why nurse hiring needs AI interviews now, where MeritHyre wins for nursing roles and the compliance questions to ask either vendor.",
+    ),
+    "hirevue-alternatives-why-staffing-agencies-look-at-merithyre-ai": (
+        "HireVue was built for large employers, not staffing agencies. See why agencies look for HireVue alternatives, when HireVue still fits and how to judge one.",
+        "What HireVue does well and who it was built for, why agencies look elsewhere, when HireVue is still the right choice, and how to evaluate an alternative for your desk.",
+    ),
+    "converzai-vs-merithyreai": (
+        "ConverzAI runs voice-first screening calls, while MeritHyre AI interviews by voice, video or text. Compare both for first-round screening at staffing agencies.",
+        "How ConverzAI and MeritHyre AI each automate the first round, the differences that change placement numbers, and how to pick the right AI interviewer for your agency.",
+    ),
+    "how-to-use-merithyres-ai-recruiting-assistant": (
+        "MeritHyre's AI recruiting assistant answers questions about your hiring data in plain English. Learn how to use it, with prompts recruiters rely on every day.",
+        "What an AI recruiting assistant is, why recruiting teams use one, how to get started with MeritHyre's assistant, and the everyday prompts that replace filters and spreadsheets.",
+    ),
+    "structured-interview-questions-for-healthcare-roles": (
+        "Give every healthcare candidate the same questions and scoring. Get a template, sample gate and scored questions for four roles, and a checklist for your own.",
+        "A ready-to-adapt interview structure, sample questions by role, how to write and score a question, what belongs in gate questions and how to keep the interview fair.",
+    ),
+    "how-to-reduce-healthcare-candidate-drop-off-with-ai": (
+        "Find where healthcare candidates leave your hiring process, then fix it. Six changes that help nurses and aides finish, plus a simple pilot to measure drop-off.",
+        "Where nurses and aides drop out of hiring, six changes that help them finish, a simple pilot to measure the difference, and the messages that keep candidates moving.",
+    ),
+    "voice-vs-video-ai-interviews-for-healthcare-roles": (
+        "Voice or video AI interviews? The right format depends on your healthcare candidates and when they apply. Compare the two role by role, then pilot both.",
+        "How voice and video AI interviews compare, which format suits which healthcare role, what candidates experience in each, and how to pilot both on one open role.",
+    ),
+    "healthcare-hiring-metrics-that-ai-interviewing-improves": (
+        "Six healthcare hiring metrics that AI interviewing can improve, how to measure each one, and how to test the change on a single role before you scale it.",
+        "Why the first round is the place to measure, the six metrics that show progress, how to run and read a pilot, and what AI interviewing will not fix.",
+    ),
+    "heymilo-vs-merithyre-ai-pricing-comparison": (
+        "Comparing HeyMilo and MeritHyre AI? Start with price. See what each vendor publishes, how candidate experience and compliance differ, and which tool fits you.",
+        "Published pricing side by side, text interviews versus phone screens for staffing candidates, bias audits and audit trails, and the RFP questions to ask either vendor.",
+    ),
+    "cost-per-hire-for-nurses-where-ai-interviewing-saves-the-most-money": (
+        "One bedside RN turnover costs about $60,090 and takes 78 days to refill. See where nurse hiring dollars leak and where AI interviewing saves the most money.",
+        "How AI interviewing lowers nurse cost-per-hire, and how it compares with phone screens and manual recruiter screening on time, cost and candidate experience.",
+    ),
+    "ai-interviews-shift-workers-healthcare": (
+        "Night-shift nurses are asleep when recruiters call. See how 24/7 AI interviews let healthcare candidates interview around their shifts while you review by day.",
+        "How 24/7 AI interviews work for shift workers, what candidates experience, how to prepare your team for the morning queue and what to measure in a 30-day pilot.",
+    ),
+    "ai-screening-healthcare-fairness": (
+        "AI can screen healthcare candidates fairly, but not automatically. Learn where bias enters, which 2026 hiring rules apply and how to test a screening stage.",
+        "Where bias can enter AI screening, what fair screening looks like in practice, which AI hiring rules apply in 2026 and how to keep human review meaningful.",
+    ),
+    "ai-candidate-screening-for-healthcare-how-it-works": (
+        "AI candidate screening replaces the first phone screen with an interview every applicant can take on their own schedule. See how it works, step by step.",
+        "The five steps from application to shortlist, how AI screening compares with manual phone screens, how to write good screening questions and the mistakes to avoid.",
+    ),
+    "best-ai-recruiting-software-for-healthcare-in-2026": (
+        "The best AI recruiting software for healthcare depends on where hiring slows you down. Compare seven tools by what each does and match one to your bottleneck.",
+        "Seven AI recruiting tools for healthcare compared by type, from sourcing nurses to tracking credentials and screening candidates, with a guide to choosing for your team.",
+    ),
+    "what-is-an-ai-interviewer-and-how-does-it-work-voice-video-and-text-explained": (
+        "An AI interviewer screens every candidate at any hour, by voice, video or text. Learn what it is, how its six steps work and which format fits your roles.",
+        "What an AI interviewer is, the six steps from invitation to ranked shortlist, and how voice, video and text interviews compare for different kinds of roles.",
+    ),
+    "hiring-tool-for-staffing-agencies-the-2027-tech-stack-from-ats-to-ai-interviews": (
+        "Build a staffing tech stack that moves candidates from job order to submittal in hours. See why patchwork tools lose placements and what manual screening costs.",
+        "Why patchwork tools cost agencies placements, the speed-to-submittal problem, and a simple estimate of what manual first-round screening really costs your desk.",
+    ),
+    "high-volume-hiring-with-ai-interviews-complete-guide": (
+        "Interview hundreds of applicants by voice, video or text and give recruiters a ranked shortlist to approve. A complete guide to high-volume hiring with AI.",
+        "How AI interviews fit a high-volume funnel, which format suits which role, a worked example at 1,000 applicants, how to measure time-to-hire and a 30-day rollout.",
+    ),
+    "how-ai-interviews-cut-time-to-hire-for-healthcare-industries": (
+        "AI interviews screen nursing and clinical candidates by voice, video or text, so recruiters approve a ranked shortlist sooner. See how they cut time-to-hire.",
+        "Six ways AI interviews shorten the first round for nursing and clinical roles, the hiring impact for healthcare teams and the safeguards that keep people in charge.",
+    ),
+    "best-ai-hiring-tools-in-2027-how-to-choose-the-right-automation-platform-for-your-team": (
+        "Compare the top AI hiring tools for US teams in 2027, with pricing, pros, cons and the use case each one fits best, plus what to check before you launch.",
+        "Quick picks and detailed reviews of ten AI hiring tools, a pricing comparison, the legal checks to run before launch and how to choose the right platform.",
+    ),
+    "ai-interviewing-for-healthcare-hiring-complete-guide-2027": (
+        "Interview every healthcare applicant within hours, not weeks. A complete guide to AI interviewing in healthcare: how it works, nurse hiring and compliance.",
+        "What AI interviewing is, how it works in healthcare, how it compares with phone screens and ATS screening, how it cuts RN time to hire and the compliance basics.",
+    ),
+    "automate-hiring-without-losing-the-human-touch-30-day-plan": (
+        "Automation can speed hiring and still feel cold. Use a sorting rule, warmer automated messages and a 30-day plan to keep every candidate feeling heard.",
+        "A sorting rule for what to automate and what to keep human, the four moments that make or break candidate experience, and a plan to end silence and ghosting.",
+    ),
+    "high-volume-hiring-how-to-screen-500-applicants-without-burning-out-your-recruiters": (
+        "Five hundred applications and one recruiter. Screen in layers so people review the right candidates, not every candidate, without burning out your team.",
+        "Why 500 applicants break manual screening, seven ways to screen at volume without burning out, what a layered funnel looks like and how to keep it fair at scale.",
+    ),
+    "how-to-write-job-descriptions-that-attract-the-right-candidates-and-pass-ai-screening": (
+        "Your job post is the first filter. Write it for the person deciding whether to apply, and keep it clear enough for AI screening to read. Five steps inside.",
+        "How a job post filters candidates twice, seven things that attract the right people, how to pass AI screening without sounding robotic and a five-step method.",
+    ),
+    "prove-your-ai-recruiting-roi-kpis-charts-hidden-costs": (
+        "Vendor ROI claims are easy and proof is harder. Build a baseline, track the right KPIs and count the hidden costs before you commit to an AI recruiting tool.",
+        "Why most ROI claims fall apart, how to set a baseline, a KPI scorecard, the hidden costs vendors leave out, a worked payback example and five charts that make the case.",
+    ),
 }
 
 # Descriptive alt text, keyed by the image's original upload path (size and
@@ -189,12 +281,12 @@ EDITORIAL = {
             ('<a href="/">Explore MeritHyre\u2019s Compliance Tools \u2192</a>',
              '<a href="/#compliance">Explore MeritHyre\u2019s Compliance Tools \u2192</a>'),
             ('<a href="/">Start Your Free MeritHyre Trial \u2192</a>',
-             '<a href="/contact-us/?topic=demo">Start Your Free MeritHyre Trial \u2192</a>'),
+             '<a href="/start-free-trial/">Start Your Free MeritHyre Trial \u2192</a>'),
         ],
     },
     "ai-native-vs-bolt-on-ai-recruiting-whats-actually-different": {
         "replace": [
-            ('<a href="/">See MeritHyre in Action \u2192</a>', '<a href="/contact-us/?topic=demo">See MeritHyre in Action \u2192</a>'),
+            ('<a href="/">See MeritHyre in Action \u2192</a>', '<a href="/start-free-trial/">See MeritHyre in Action \u2192</a>'),
             ('<a href="/">Start Building Your AI Pipeline for $99 \u2192</a>',
              '<a href="/pricing/">Start Building Your AI Pipeline for $99 \u2192</a>'),
             ('<a href="/">Get Started with MeritHyre Today \u2192</a>',
@@ -208,6 +300,9 @@ EDITORIAL = {
             ("<h3>Measure the Hires That Matter, Not Just the Speed</h3>",
              '<h2 id="measure-the-hires-that-matter">Measure the Hires That Matter, Not Just the Speed</h2>'),
         ],
+    },
+    "how-to-use-merithyres-ai-recruiting-assistant": {
+        "replace": [(">Start a Free Trail<", ">Start a Free Trial<")],
     },
     "why-ai-native-beats-ai-powered-the-architecture-difference-that-changes-everything-2": {
         # The site uses no em dashes; each one becomes the punctuation its sentence needs.
@@ -229,6 +324,27 @@ EDITORIAL = {
 }
 
 EM_DASH = "\u2014"
+
+# In-body calls to action that WordPress linked to the homepage, routed by their label after the
+# EDITORIAL fixes (which win). Plain brand mentions ("MeritHyre AI") keep linking home.
+CTA_ROUTES = [
+    (re.compile(r"free tri(?:al|ail)|in action", re.I), "/start-free-trial/"),
+    (re.compile(r"\bdemo\b|specialist|fits your stack", re.I), "/contact-us/?topic=demo"),
+]
+
+
+def route_ctas(body: str) -> tuple:
+    routed = {}
+
+    def sub(m):
+        label = plain(html.unescape(re.sub(r"<[^>]+>", "", m.group(1))))
+        for pattern, href in CTA_ROUTES:
+            if pattern.search(label):
+                routed[label] = href
+                return f'<a href="{href}">{m.group(1)}</a>'
+        return m.group(0)
+
+    return re.sub(r'<a href="/">(.*?)</a>', sub, body, flags=re.S), routed
 
 # Pixel retouches on output images: boxes (left, top, right, bottom) in output pixels are
 # filled by blending the rows just above and below. The time-to-hire cover has a "Read the
@@ -291,6 +407,100 @@ ALT_TEXT = {
     "2026/08/img-3.jpeg": "Bar chart of the real cost of a bad hire: 30% of first-year salary by the US Department of Labor estimate, 100 to 200% in 2026 analyses",
     "2026/08/img-2.jpeg": "Donut chart: 75% of employers report having made a bad hire, according to CareerBuilder’s State of Recruiting survey",
     "2026/08/img-4.jpeg": "Bar chart: average US cost per hire rose from $4,129 in 2019 to $4,750 in 2026, according to SHRM",
+    # Posts migrated in December 2026
+    "2026/12/WhatsApp-Image-2026-12-05-at-12.06.14-AM.jpeg": "Assistant panel answering which candidates scored highest on communication this month, with the top three ranked 92, 86 and 79",
+    "2026/12/WhatsApp-Image-2026-12-11-at-11.58.49-PM.jpeg": "Alex AI and MeritHyre product cards side by side with a VS badge, framed by hospital, stethoscope and nurse cap icons",
+    "2026/12/HireVue-Alternatives-for-Staffing-Agencies.png": "HireVue, built for enterprise employers with one-way video and annual contracts, beside MeritHyre, built for staffing agencies with voice, video or text interviews and per-recruiter pricing",
+    "2026/12/Picture1-8.png": "Bar chart: a 10-recruiter MeritHyre desk costs $11,880 a year, against HireVue's reported $35,000 entry price and $49,855 average deal",
+    "2026/12/Picture2-8.png": "Bar chart of preferred interview formats: 70% of job seekers prefer in person, 17% video and 9% a phone call",
+    "2026/12/Picture3-8.png": "Five-step agency workflow from job order to client submittal: job order, interview, report, Bullhorn sync and submittal",
+    "2026/12/ConverzAI-vs-MeritHyre-AI-Comparison.png": "ConverzAI with a microphone for voice-only screening, beside MeritHyre AI with microphone, video and chat icons for voice, video and text interviews",
+    "2026/12/Picture1-7.png": "ConverzAI runs voice-first screening calls, while MeritHyre AI lets each candidate pick a voice, video or text interview",
+    "2026/12/Picture2-7.png": "Bar chart: recruiting texts are opened 98% of the time against 20% for emails, and 78% of candidates apply on mobile",
+    "2026/12/Picture3-7.png": "Pricing compared: ConverzAI quotes after a demo, while MeritHyre publishes $99 per recruiter per month with no contract",
+    "2026/12/Picture4-6.png": "Decision flow for choosing an AI interviewer: know your candidates, set your buying needs, pilot for 30 days, then choose MeritHyre AI or ConverzAI",
+    "2026/12/Picture1-6.png": "Table comparing manual search and filters with asking MeritHyre's AI recruiting assistant a question in plain English",
+    "2026/12/Picture2-6.png": "Six ways to use MeritHyre's AI recruiting assistant, from finding candidates in plain English to checking campaign dropout rates",
+    "2026/12/Picture3-6.png": "Timeline of one forklift job order from 9 am to noon, from asking the assistant for candidates to submitting three to the client",
+    "2026/12/Picture4-5.png": "Everyday prompts for the AI recruiting assistant, grouped by staffing, healthcare, property management and hourly hiring",
+    "2026/12/Blog10-img.png": "Banner for structured interview questions for healthcare roles, tagged gate questions, situation questions, scoring levels and recruiter decides",
+    "2026/12/Blog10-img2.png": "The four parts of a structured interview: gate questions, scored questions, anchored scoring and recruiter review",
+    "2026/12/Blog10-img3.png": "One gate question and one scored question each for a CNA, a night-shift RN, a patient access role and a nurse manager",
+    "2026/12/Blog9-img1.png": "Banner for reducing healthcare candidate drop-off, with the hiring steps from invitation to shortlist as tags",
+    "2026/12/Blog9-img2.png": "Three nurse hiring figures: 78 days to recruit an experienced RN, 17.6% RN turnover in 2025 and $60,090 average cost of one RN turnover",
+    "2026/12/Blog9-img3.png": "Five points where healthcare candidates drop off, from the invitation to the follow-up, each with a fix",
+    "2026/12/Blog9-img4.png": "Six changes that help candidates finish: invite fast, offer a choice, keep gates short, trim the questions, say what to expect and close the loop",
+    "2026/12/Blog8-img1.png": "Three cards for voice, video and text AI interviews, each with the kinds of roles it suits best",
+    "2026/12/Blog8-img2.png": "Which interview format to start with by role: voice for CNAs, voice or text for night-shift RNs, video for nurse managers",
+    "2026/12/Blog8-img3.png": "Four questions to ask before picking an interview format, from where candidates apply to what your first pilot shows",
+    "2026/12/Blog7-Banner.png": "Banner for healthcare hiring metrics that AI interviewing improves, with six metric tags from time to first interview to time to fill",
+    "2026/12/Blog7-img1.png": "Three nurse hiring figures: 78 days to recruit an experienced RN, 17.6% RN turnover in 2025 and $60,090 average cost of one RN turnover",
+    "2026/12/Blog7-img2.png": "Six metrics AI interviewing changes: time to first interview, completion rate, time to shortlist, recruiter hours, screening consistency and time to fill",
+    "2026/12/Blog7-img3.png": "Four-step test: measure a baseline, pilot AI interviews on one role family, compare the results, then decide",
+    "2026/12/WhatsApp-Image-2026-12-02-at-5.17.06-AM.jpeg": "HeyMilo and MeritHyre AI on two laptops with a VS badge and a dollar price tag between them",
+    "2026/12/Picture1-5.png": "Price snapshot: MeritHyre AI publishes plans from $99 to $299 a month, while HeyMilo lists no prices and one third-party directory reports about $1,000 a month",
+    "2026/12/Picture2-5.png": "Bar chart: a 12-month illustration for a 5-recruiter agency, $5,940 for MeritHyre AI against about $12,000 for HeyMilo on unverified third-party pricing",
+    "2026/12/Picture3-5.png": "Feature matrix of what MeritHyre AI and HeyMilo publicly document, from AI sourcing to recruiter approval before advancing",
+    "2026/12/Picture4-4.png": "Which tool fits which buyer: suggested starting points for small agencies, healthcare staffing firms, high-volume enterprises and startups",
+    "2026/12/Picture5-2.png": "Ten demo questions to ask both vendors in writing, from total first-year cost to bias audit evidence and the support SLA",
+    "2026/12/WhatsApp-Image-2026-12-01-at-5.09.04-AM.jpeg": "Smiling nurse in scrubs beside a laptop running an AI interview and a falling cost-per-hire chart",
+    "2026/12/Picture1-4.png": "Donut chart of a hypothetical $8,500 cost per RN hire split across recruiter time, agency fees, advertising, scheduling, bonuses and onboarding, beside SHRM and NSI benchmarks",
+    "2026/12/Picture2-4.png": "Six-stage AI nurse interview pipeline from application to ATS sync, with a human review before every advancement",
+    "2026/12/Picture3-4.png": "Two funnels for 100 RN applicants: about 50 hours and $2,250 of manual phone screening against 3.3 hours and $150 to review AI interview reports",
+    "2026/12/Picture4-3.png": "Nurse hiring segments ranked by savings from AI interviewing, highest for high-volume RN, night and weekend, and per diem pipelines",
+    "2026/12/Picture5-1.png": "Safeguards to confirm before AI nurse screening: explainable scoring, human review, an audit trail, ADA accommodations and bias audits",
+    "2026/12/Picture1-3.png": "Dark banner for 24/7 AI interviews in night and weekend shift hiring, with a large clock face",
+    "2026/12/Picture2-3.png": "Week grid showing that only 40 of 168 hours fall in Monday to Friday office hours, leaving 128 hours outside them",
+    "2026/12/Picture3-3.png": "Vendor figures on when candidates take AI interviews: 44% evenings and weekends, about 15% at weekends, 60.1% outside weekday office hours and 24% between 10 pm and 2 am",
+    "2026/12/Picture4-2.png": "Six steps from a night-shift application to morning review: apply, invite, gate questions, AI interview, report and the recruiter's decision",
+    "2026/12/Picture1-2.png": "Dark banner asking whether AI can screen healthcare candidates fairly, with three figures standing at equal height",
+    "2026/12/Picture2-2.png": "Healthcare hiring pressure in four figures: 78 days to recruit an RN, 8.6% RN vacancy, 17.6% RN turnover and $60,090 per departure",
+    "2026/12/Picture3-2.png": "Six fairness checks for healthcare screening: job-related criteria, the same questions, no proxies, accessible routes, outcome testing and a human decision",
+    "2026/12/Picture4-1.png": "Worked four-fifths rule example: Group B advances at 35% against Group A's 50%, a ratio of 0.70, below 0.80, so the stage needs a closer look",
+    "2026/12/Picture1-1.png": "AI candidate screening in five steps: the candidate applies, gate questions, an AI interview, a scored report ranked by fit and the recruiter's approval",
+    "2026/12/Picture2-1.png": "Three nurse hiring figures: 78 days to recruit an experienced RN, 17.6% RN turnover in 2025 and $60,090 average cost of one RN turnover",
+    "2026/12/Picture3-1.png": "A phone screen today compared with AI candidate screening on when it happens, the questions asked, how answers are judged and what the recruiter reviews",
+    "2026/12/Picture4.png": "Sample AI screening report for a night-shift CNA ranked 2 of 14, with two passed gate questions and three scored answers",
+    "2026/12/Picture5.png": "Gate questions are pass or fail checks on license, shift and start date; scored questions show how a candidate handles the work",
+    "2026/12/Picture6.png": "Example gate and scored questions for nurse, CNA, allied health and patient access roles",
+    "2026/12/Picture1.png": "Seven AI recruiting tools sorted into four hiring jobs: SeekOut for sourcing, symplr and iCIMS for tracking, MeritHyre AI, Paradox and HireVue for interviewing, and Apploi as all-in-one",
+    "2026/12/Picture2.png": "The four jobs of healthcare hiring software, from sourcing and tracking to screening and scheduling, with the tools that cover each",
+    "2026/12/Picture3.png": "Which healthcare hiring tool fits your bottleneck, from applications piling up to a thin HR team",
+    "2026/11/WhatsApp-Image-2026-11-25-at-3.43.34-AM.jpeg": "Green speech bubble with sound wave, video camera and chat icons for voice, video and text AI interviews",
+    "2026/11/Picture1-3.png": "Candidate completing a text-based AI interview on a smartphone",
+    "2026/11/Picture2-3.png": "Six-step AI interview process from candidate invite to ranked shortlist",
+    "2026/11/Picture3-3.png": "Voice, video and text AI interview formats compared",
+    "2026/11/Picture4-2.png": "Sample AI interview scorecard with gate questions, competency scores and evidence",
+    "2026/11/WhatsApp-Image-2026-11-25-at-2.56.05-AM.jpeg": "Stacked cards for AI interviews, the shortlist and the ATS, the layers of a staffing agency tech stack",
+    "2026/11/Picture1-2.png": "Estimate of manual first-round screening for a 3-recruiter desk: 93.75 recruiter hours a week, $3,286 in weekly wages and $164,300 a year",
+    "2026/11/Picture2-2.png": "The 2027 staffing agency tech stack in five layers, from sourcing and job distribution to onboarding and compliance, on top of the ATS and CRM",
+    "2026/11/Picture3-2.png": "Seven criteria used to choose the tools in the stack, from integration depth and time to first interview to recruiter adoption",
+    "2026/11/Blog3-img1.png": "MeritHyre AI interview flow for high-volume hiring: hundreds apply, an instant invite, voice, video or text at any hour, scored and ranked, and the recruiter approves",
+    "2026/11/Blog3-img2.png": "Before and with MeritHyre AI: invites go out in minutes, interviews run when candidates are free and recruiters review a ranked report",
+    "2026/11/Blog3-img3.png": "Four dates to track around AI interviews: application received, first interview completed, shortlist approved and candidate submitted",
+    "2026/11/Blog2-img1.png": "Where hospital hiring time goes from application to offer, with AI interviews speeding up screening and the first interview; an experienced RN takes 78 days to recruit on average",
+    "2026/11/Blog2-img2.png": "Before and after AI interviews: phone tag and scattered notes give way to any-hour interviews, the same questions and a ranked shortlist",
+    "2026/11/Blog2-img3.png": "Four dates that measure time-to-hire: application received, AI interview completed, recruiter approval and offer accepted",
+    "2026/11/AI-hiring-tools-for-teams.png": "Hand ticking a checklist beside a hiring workflow of candidate, chat and calendar icons",
+    "2026/11/Picture1-1.png": "Homepage of MeritHyre AI",
+    "2026/11/Picture2-1.png": "Homepage of HireVue",
+    "2026/11/Picture3-1.png": "Homepage of Paradox",
+    "2026/11/Picture4-1.png": "Homepage of Eightfold AI",
+    "2026/11/Picture5.png": "Homepage of SeekOut",
+    "2026/11/Picture6.png": "Homepage of hireEZ",
+    "2026/11/Picture7.png": "Homepage of Gem",
+    "2026/11/Picture8.png": "Homepage of Metaview",
+    "2026/11/Picture9.png": "Homepage of Juicebox",
+    "2026/11/Picture10.png": "Homepage of Manatal",
+    "2026/11/WhatsApp-Image-2026-11-21-at-3.20.59-AM.jpeg": "Nurse smiling during a video call at her laptop",
+    "2026/11/Picture1.png": "Why the first interview round matters: 78 days to recruit an RN, 43 unfilled RN positions per hospital, $60,090 per bedside RN lost, and 189,100 RN and 211,800 nursing assistant openings a year",
+    "2026/11/Picture2.png": "Which AI interview format fits which healthcare role: voice for CNAs and home health aides, video for RNs and therapists, text and WhatsApp for per diem and high-volume roles",
+    "2026/11/Picture3.png": "Night-shift CNA timeline from an 11 PM application to a morning shortlist: AI interview at 11:05, scored by 11:20, recruiter review at 8:00 and a human-led interview that week",
+    "2026/11/Picture4.png": "Compliant AI interview checklist for US healthcare employers: notice and consent, bias audits, explainable scores, human review and data security, with the rules to know",
+    "2026/11/123.jpeg": "Recruiter and candidate talking across a table, with calendar and document icons above them",
+    "2026/11/WhatsApp-Image-2026-11-12-at-6.12.37-AM.jpeg": "Candidate profiles passing through an AI step into a list of shortlisted candidates",
+    "2026/11/blog-2.jpeg": "A job description linked to three candidate profiles rated by AI screening",
+    "2026/11/WhatsApp-Image-2026-11-04-at-1.14.05-AM.jpeg": "Rising bar chart with a trend line above cards labelled integration and oversight",
 }
 
 # Pages of the new site that keep their WordPress path (see src/app).
@@ -306,6 +516,14 @@ SAME_PATH_PAGES = {
 }
 # Pages that intentionally stay on WordPress for now (src/content/site.ts).
 WORDPRESS_ONLY_PAGES = {"/privacy-policy/", "/terms-of-service/"}
+
+# WordPress still publishes the first version of a rewritten post, but its blog lists only the
+# rewrite. Import the rewrite, skip the original and point links to the original at the rewrite.
+# next.config.ts redirects the original's URLs to match.
+REPLACED = {
+    "how-to-write-job-descriptions-that-ai-can-screen-against":
+        "how-to-write-job-descriptions-that-attract-the-right-candidates-and-pass-ai-screening",
+}
 
 # --------------------------------------------------------------------------
 # HTML allowlist
@@ -613,6 +831,8 @@ def rewrite_href(ctx: Context, slug: str, href: str) -> str | None:
         return "/" + fragment
     if segments[0].lower().startswith("merithyre-lp-staffing"):
         return "/staffing/"
+    if segments[-1] in REPLACED:
+        return f"/blog/{REPLACED[segments[-1]]}/" + fragment
     if segments[-1] in ctx.slugs:
         return f"/blog/{segments[-1]}/" + fragment
     if segments[0] in ("blog", "category", "tag", "author"):
@@ -643,10 +863,15 @@ def remove_template_headings(ctx: Context, soup, post: dict, slug: str):
     category_h, title_h = headings[0], headings[1]
     title_tokens, h_tokens = tokens(title), tokens(text_of(title_h))
     overlap = len(title_tokens & h_tokens) / max(1, min(len(title_tokens), len(h_tokens)))
-    if text_of(category_h).lower() not in category_names or overlap < 0.6:
+    # The label is sometimes singular ("Automation Guide" for "Automation guides").
+    is_category = text_of(category_h).lower().rstrip("s") in {n.rstrip("s") for n in category_names}
+    header = category_h.find_parent(is_container)
+    # A headline worded differently from the WordPress title still counts when it sits in the
+    # template's header block, right after the category label.
+    in_header = header is not None and title_h.find_parent(is_container) is header
+    if not is_category or (overlap < 0.6 and not in_header):
         ctx.warn(slug, f"template headings not recognised: {text_of(category_h)!r} / {text_of(title_h)!r}")
         return None
-    header = category_h.find_parent(is_container)
     ctx.log(f"dropped template headings {text_of(category_h)!r} and {text_of(title_h)!r}")
     if text_of(title_h) != title:
         ctx.log(f"on-page title differs from WordPress title: {text_of(title_h)!r}")
@@ -1312,6 +1537,10 @@ def convert_post(ctx: Context, post: dict) -> dict:
         siblings = [c for c in parent.contents if not (isinstance(c, NavigableString) and not plain(str(c)))]
         if parent.name == "p" and siblings == [img]:
             parent.name = "figure"
+        elif HEADING_RE.match(parent.name or "") and siblings == [img]:
+            # Some posts put an image in a heading widget: keep the image, drop the heading.
+            parent.name = "figure"
+            parent.attrs = {}
         elif parent is root:
             figure = soup.new_tag("figure")
             img.wrap(figure)
@@ -1342,6 +1571,9 @@ def convert_post(ctx: Context, post: dict) -> dict:
         description, excerpt = auto_copy(first_paragraphs, 120, 160), auto_copy(first_paragraphs, 100, 220)
         ctx.warn(slug, "description/excerpt generated automatically; add hand-written copy to COPY")
     title, body, toc = apply_editorial(slug, title, body, toc)
+    body, routed = route_ctas(body)
+    for label, href in routed.items():
+        ctx.log(f"call to action {label!r} -> {href}")
     for name, text in (("title", title), ("description", description), ("excerpt", excerpt), ("body", body)):
         if EM_DASH in text:
             at = text.index(EM_DASH)
@@ -1392,6 +1624,8 @@ def main() -> int:
 
     input_dir = args.input_dir.resolve()
     posts = load_json(input_dir / "posts.json")
+    replaced_ids = {p["id"]: REPLACED[p["slug"]] for p in posts if p["slug"] in REPLACED}
+    posts = [p for p in posts if p["slug"] not in REPLACED]
     categories = {c["id"]: c for c in load_json(input_dir / "cats.json")}
     media = {m["id"]: m for m in load_json(input_dir / "media.json")}
     ctx = Context(
@@ -1400,7 +1634,7 @@ def main() -> int:
         categories=categories,
         media=media,
         slugs={p["slug"] for p in posts},
-        post_ids={p["id"]: p["slug"] for p in posts},
+        post_ids={p["id"]: p["slug"] for p in posts} | replaced_ids,
         verbose=args.verbose,
         use_webp=features.check("webp"),
     )

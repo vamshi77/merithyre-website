@@ -23,6 +23,7 @@ const pages = [
   { path: "/startups/", priority: "0.8", changefreq: "monthly" },
   { path: "/about-us/", priority: "0.6", changefreq: "yearly" },
   { path: "/contact-us/", priority: "0.6", changefreq: "yearly" },
+  { path: "/start-free-trial/", priority: "0.7", changefreq: "yearly" },
   { path: "/blog/", priority: "0.7", changefreq: "weekly", lastmod: latestPost },
 ];
 

@@ -28,8 +28,8 @@ export function Usp() {
             <p className="mt-5 max-w-md text-[17px] leading-relaxed text-ink-muted">
               AI-native from day one, not AI added to an old ATS. Here&apos;s what that means for your desk.
             </p>
-            <ButtonLink href={site.demoHref} variant="ink" size="lg" arrow className="mt-8">
-              See it on a real role
+            <ButtonLink href={site.trialHref} variant="ink" size="lg" arrow className="mt-8">
+              See MeritHyre in real time
             </ButtonLink>
           </div>
 

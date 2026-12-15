@@ -210,7 +210,7 @@ export const segments: Segment[] = [
       },
       {
         before: "Compliance is an afterthought",
-        beforeBody: "“It depends who screened them” isn't defensible under NYC LL144 or EEOC review.",
+        beforeBody: "“It depends who screened them” isn't defensible under NYC LL144.",
         after: "Compliance is the architecture",
         afterBody: "Every score documented, every threshold set by your team, every evaluation reviewable in Hybrid Mode.",
       },

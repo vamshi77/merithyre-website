@@ -19,7 +19,7 @@ export const usps = [
   },
   {
     title: "Compliance built into the architecture",
-    body: "Every score is auditable and every threshold is yours. Built for NYC LL144, EEOC, FEHA and the EU AI Act.",
+    body: "Every score is auditable and every threshold is yours. Built for NYC LL144.",
     proof: "Permanent audit trail",
   },
   {
