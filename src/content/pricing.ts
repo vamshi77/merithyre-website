@@ -18,6 +18,31 @@ export type Plan = {
   segment: "agency" | "startup" | "smb" | "enterprise";
   tag?: string;
   featured?: boolean;
+  /** Where the button goes (defaults to the demo form). */
+  href?: string;
+  /** The free trial tier: styled apart from the paid plans. */
+  trial?: boolean;
+};
+
+/** Free for one month on up to 3 job orders, on either tab. */
+export const trialPlan: Plan = {
+  name: "Free Trial",
+  price: 0,
+  unit: "for 1 month",
+  blurb: "Run MeritHyre on 3 of your real job orders for a month, free.",
+  segment: "agency",
+  cta: "Start a Free Trial",
+  href: "/start-free-trial/",
+  tag: "Free for 1 month",
+  trial: true,
+  features: [
+    "Up to 3 job orders",
+    "AI sourcing, screening & ranking",
+    "AI voice, video & text interviews",
+    "Candidate Insights Reports",
+    "Connects to the tools you already use",
+    "Approved as soon as your work email is verified",
+  ],
 };
 
 export const agencyPlan: Plan = {
@@ -33,7 +58,7 @@ export const agencyPlan: Plan = {
     "Automated screening & ranking",
     "AI voice, video & text interviews",
     "Candidate Insights Reports",
-    "Bullhorn & Greenhouse integration",
+    "Integrates with any tool in your stack",
     "Full compliance audit trail",
   ],
 };
@@ -50,7 +75,7 @@ export const inHousePlans: Plan[] = [
       "Unlimited job campaigns",
       "AI sourcing, screening, ranking & interviews",
       "Candidate Insights Reports for every interview",
-      "ATS integration or standalone use",
+      "Integrates with any tool, or runs standalone",
       "Setup in under a day",
       "No annual commitment",
     ],
@@ -69,7 +94,7 @@ export const inHousePlans: Plan[] = [
       "AI sourcing, screening & ranking",
       "AI voice, video & text interviews",
       "Candidate Insights Reports for every interview",
-      "Greenhouse, Bullhorn & Tellent integration",
+      "Integrates with your ATS, CRM and HRIS",
       "Candidate self-booking for human stages",
       "NYC LL144 compliance tools",
     ],
@@ -85,7 +110,7 @@ export const inHousePlans: Plan[] = [
       "Unlimited roles and campaigns",
       "Hybrid Evaluation Mode: a person approves every AI score",
       "Audit trail for NYC LL144",
-      "Bidirectional Greenhouse, Bullhorn & Tellent sync",
+      "Two-way sync with any tool in your stack",
       "Dedicated onboarding & account management",
       "Custom integrations",
     ],
@@ -103,6 +128,10 @@ export const includedEverywhere: { title: string; body: string; icon: LucideIcon
 
 export const pricingFaqs: { q: string; a: string }[] = [
   {
+    q: "Is there a free trial?",
+    a: "Yes. Try MeritHyre free for one month on up to 3 job orders. Sign up with your work email, click the verification link we send, and your trial is approved automatically.",
+  },
+  {
     q: "Is there a contract?",
     a: "No. There's no long-term contract on any plan and no annual commitment.",
   },
@@ -116,7 +145,7 @@ export const pricingFaqs: { q: string; a: string }[] = [
   },
   {
     q: "Do we need an ATS?",
-    a: "No. MeritHyre runs standalone, or syncs with Bullhorn, Greenhouse and Tellent. Custom integrations are available on Enterprise.",
+    a: "No. MeritHyre runs standalone, or integrates with any ATS, CRM, HRIS or other tool you already use. Custom integrations are available on Enterprise.",
   },
   {
     q: "How long does setup take?",

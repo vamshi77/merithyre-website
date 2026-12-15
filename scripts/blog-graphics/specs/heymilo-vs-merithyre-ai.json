@@ -1,0 +1,256 @@
+{
+  "post": "heymilo-vs-merithyre-ai-pricing-comparison",
+  "graphics": {
+    "heymilo-vs-merithyre-ai-cover": {
+      "template": "cover",
+      "title": "HeyMilo vs MeritHyre AI: know the price first",
+      "highlight": "price first",
+      "kicker": "What each vendor publishes, and what to ask before the demo.",
+      "motif": {
+        "type": "vs",
+        "a": "HeyMilo",
+        "aSub": "Prices not listed, quote after demo",
+        "aIcon": "file-question",
+        "b": "MeritHyre AI",
+        "bSub": "Four published plans, from $99 a month"
+      },
+      "pill": {
+        "text": "Plans from $99 a month",
+        "tone": "gold",
+        "icon": "badge-dollar-sign"
+      },
+      "alt": "Cover: HeyMilo vs MeritHyre AI pricing, contrasting HeyMilo's quote-after-demo pricing with MeritHyre AI's published plans from $99 a month"
+    },
+    "heymilo-vs-merithyre-ai-1": {
+      "template": "compare",
+      "eyebrow": "Published prices vs what is not listed",
+      "title": "Entry price snapshot",
+      "subtitle": "MeritHyre AI published plans vs HeyMilo, December 2026",
+      "panels": [
+        {
+          "name": "MeritHyre AI",
+          "tagline": "Published, per month",
+          "logo": true,
+          "chip": "Published",
+          "highlight": true,
+          "items": [
+            {
+              "label": "Staffing agencies",
+              "value": "$99 per recruiter"
+            },
+            {
+              "label": "SMB and mid-market",
+              "value": "$199 flat"
+            },
+            {
+              "label": "Enterprise",
+              "value": "$299, volume pricing"
+            },
+            {
+              "label": "Startups",
+              "value": "$99, no annual term"
+            }
+          ],
+          "footer": "Four plans on the pricing page"
+        },
+        {
+          "name": "HeyMilo",
+          "tagline": "Quote-based",
+          "icon": "file-question",
+          "chip": "Not listed",
+          "items": [
+            {
+              "label": "Plan prices",
+              "value": "Not publicly listed"
+            },
+            {
+              "label": "How to get a price",
+              "value": "Quote after demo"
+            },
+            {
+              "label": "Third-party entry price",
+              "value": "$1,000 a month"
+            },
+            {
+              "label": "Reported by",
+              "value": "aimojo.io, unverified"
+            }
+          ],
+          "footer": "Ask for a written quote"
+        }
+      ],
+      "vs": true,
+      "note": "Scope differs. Seat-based and quote-based prices are not like-for-like until both vendors price the same workload.",
+      "source": "Sources: merithyre.ai/pricing (Dec 2, 2026); aimojo.io/tools/heymilo (third-party, unverified); G2. Check vendor sites for current pricing.",
+      "alt": "Price snapshot: MeritHyre AI publishes plans of $99 per recruiter, $199, $299 and $99 a month, while HeyMilo lists no prices and one directory reports about $1,000 a month"
+    },
+    "heymilo-vs-merithyre-ai-2": {
+      "template": "bars",
+      "eyebrow": "12-month cost scenario",
+      "title": "12-month cost for a 5-recruiter staffing agency",
+      "subtitle": "Illustrative budget math in US dollars, not a like-for-like quote",
+      "max": 13000,
+      "ticks": [
+        0,
+        3000,
+        6000,
+        9000,
+        12000
+      ],
+      "tickFormat": "$k",
+      "labelWidth": 200,
+      "items": [
+        {
+          "label": "MeritHyre AI",
+          "sub": "$99 x 5 recruiters x 12 months",
+          "value": 5940,
+          "display": "$5,940",
+          "highlight": true
+        },
+        {
+          "label": "HeyMilo",
+          "sub": "$1,000 x 12 months, third-party floor",
+          "value": 12000,
+          "display": "$12,000"
+        }
+      ],
+      "note": "HeyMilo does not list plan prices, and the $1,000 a month figure comes from one directory (aimojo.io) and is unverified. Replace it with a written quote for the same workload.",
+      "source": "Assumes the MeritHyre AI Staffing Agencies plan at $99 per recruiter per month. Scope, usage and support differ.",
+      "alt": "Bar chart: 12-month cost for a 5-recruiter agency, $5,940 for MeritHyre AI against about $12,000 for HeyMilo on unverified third-party pricing"
+    },
+    "heymilo-vs-merithyre-ai-3": {
+      "template": "table",
+      "eyebrow": "Feature coverage",
+      "title": "What each vendor publicly documents",
+      "subtitle": "Feature coverage matrix, December 2026",
+      "columns": [
+        "Capability",
+        "MeritHyre AI",
+        "HeyMilo"
+      ],
+      "highlightColumn": 1,
+      "widths": [
+        "52%",
+        "24%",
+        "24%"
+      ],
+      "marks": true,
+      "rows": [
+        [
+          "AI sourcing from job boards",
+          "yes",
+          "partial"
+        ],
+        [
+          "Screening and ranking",
+          "yes",
+          "yes"
+        ],
+        [
+          "Voice interviews",
+          "yes",
+          "yes"
+        ],
+        [
+          "Video interviews",
+          "yes",
+          "yes"
+        ],
+        [
+          "Text or SMS interviews",
+          "yes",
+          "yes"
+        ],
+        [
+          "Pass/fail or knockout questions",
+          "yes",
+          "yes"
+        ],
+        [
+          "Report with transcript and scores",
+          "yes",
+          "yes"
+        ],
+        [
+          "ATS integration",
+          "yes",
+          "yes"
+        ],
+        [
+          "Published plan prices",
+          "yes",
+          "unknown"
+        ],
+        [
+          "Recruiter approval before advancing",
+          "yes",
+          "unknown"
+        ]
+      ],
+      "legendItems": [
+        "Documented",
+        "Partly",
+        "Not published"
+      ],
+      "legendLabels": {
+        "Documented": "Published by vendor",
+        "Partly": "Reported by third parties",
+        "Not published": "Not publicly listed (not the same as absent)"
+      },
+      "source": "Sources: merithyre.ai (pricing, homepage); heymilo.ai/integrations; docs.ashbyhq.com/heymilo; third-party reviews. Confirm with each vendor before buying.",
+      "alt": "Feature matrix: both vendors document screening, voice, video and text interviews, knockout questions, reports and ATS integration; only MeritHyre AI publishes prices and recruiter approval"
+    },
+    "heymilo-vs-merithyre-ai-4": {
+      "template": "html",
+      "eyebrow": "Buyer fit",
+      "title": "Which tool fits which buyer?",
+      "subtitle": "Suggested starting points, not verdicts",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:1fr 1fr\"><div class=\"card hi\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge dark\">{{icon:users:16}}</div><span class=\"chip g\">1 to 10 recruiters</span></div><div class=\"h\">Small agency</div><div class=\"p\" style=\"margin-top:0\">Published per-seat price is easy to budget.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--g700)\">{{icon:arrow-right:14}}Start with the MeritHyre AI agency plan</div></div><div class=\"card warn\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge gold\">{{icon:heart-pulse:16}}</div><span class=\"chip gold\">Healthcare staffing</span></div><div class=\"h\">Healthcare staffing firm</div><div class=\"p\" style=\"margin-top:0\">Both sync with your ATS. Ask each for healthcare references and gate questions.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:#9a5b0b\">{{icon:arrow-right:14}}Compare both vendors</div></div><div class=\"card\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge\" style=\"background:var(--paper);color:var(--muted);border-color:var(--line)\">{{icon:building-2:16}}</div><span class=\"chip\">Enterprise ATS</span></div><div class=\"h\">High-volume enterprise</div><div class=\"p\" style=\"margin-top:0\">Both connect to your ATS. Price at your real volume and pilot both on live roles.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--ink)\">{{icon:arrow-right:14}}Run a side-by-side pilot</div></div><div class=\"card hi\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge dark\">{{icon:rocket:16}}</div><span class=\"chip g\">No dedicated recruiter</span></div><div class=\"h\">Startup or SMB</div><div class=\"p\" style=\"margin-top:0\">Full pipeline bundled in one monthly price.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--g700)\">{{icon:arrow-right:14}}Start with a MeritHyre AI plan, $99 to $199</div></div></div>",
+      "source": "Based on publicly documented pricing and integrations as of December 2026. Run a pilot on one live requisition before deciding.",
+      "alt": "Which tool fits which buyer: MeritHyre AI for small agencies and startups ($99 to $199), compare both for healthcare staffing, HeyMilo for high-volume enterprise"
+    },
+    "heymilo-vs-merithyre-ai-5": {
+      "template": "checklist",
+      "eyebrow": "Ask both vendors in writing",
+      "title": "Pre-demo question checklist",
+      "subtitle": "Ten questions to price a fair comparison",
+      "columns": 2,
+      "tone": "number",
+      "items": [
+        {
+          "title": "Total first-year cost for our volume?"
+        },
+        {
+          "title": "Priced per seat, interview or minute?"
+        },
+        {
+          "title": "Overage or usage fees?"
+        },
+        {
+          "title": "Onboarding or integration fees?"
+        },
+        {
+          "title": "Contract term and exit process?"
+        },
+        {
+          "title": "How deep is our ATS sync?"
+        },
+        {
+          "title": "Recording and data retention?"
+        },
+        {
+          "title": "Can we export audit logs?"
+        },
+        {
+          "title": "Bias audit evidence available?"
+        },
+        {
+          "title": "What support SLA applies?"
+        }
+      ],
+      "note": "Score both vendors on one sheet. A missing written answer is information.",
+      "source": "Use with any AI interviewing vendor, including MeritHyre AI. Not legal advice.",
+      "alt": "Ten pre-demo questions to ask both vendors in writing, from total first-year cost and pricing basis to ATS sync depth, bias audit evidence and the support SLA"
+    }
+  }
+}

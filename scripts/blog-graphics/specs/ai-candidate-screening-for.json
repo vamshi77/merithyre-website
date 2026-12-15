@@ -1,0 +1,165 @@
+{
+  "post": "ai-candidate-screening-for-healthcare-how-it-works",
+  "graphics": {
+    "ai-candidate-screening-for-cover": {
+      "template": "cover",
+      "title": "How AI candidate screening works in healthcare",
+      "highlight": "in healthcare",
+      "kicker": "From application to a ranked shortlist, with a recruiter approving who advances.",
+      "motif": {
+        "type": "steps",
+        "sub": "AI candidate screening",
+        "heading": "From application to shortlist",
+        "items": [
+          {
+            "label": "Candidate applies",
+            "icon": "smartphone"
+          },
+          {
+            "label": "Gate questions",
+            "icon": "shield-check"
+          },
+          {
+            "label": "AI interview",
+            "icon": "mic"
+          },
+          {
+            "label": "Scored report",
+            "icon": "file-bar-chart"
+          },
+          {
+            "label": "Recruiter approves",
+            "icon": "user-check"
+          }
+        ]
+      },
+      "pill": {
+        "text": "A person decides who advances",
+        "tone": "glass",
+        "icon": "user-check"
+      },
+      "alt": "Cover: how AI candidate screening works in healthcare, five steps from application and gate questions to an AI interview, scored report and recruiter approval"
+    },
+    "ai-candidate-screening-for-1": {
+      "template": "stats",
+      "eyebrow": "Nurse hiring",
+      "title": "Why the first round is the bottleneck",
+      "subtitle": "Experienced registered nurses take long to hire and are costly to lose",
+      "items": [
+        {
+          "value": "78 days",
+          "label": "to recruit an experienced RN",
+          "source": "NSI 2026 average"
+        },
+        {
+          "value": "17.6%",
+          "label": "RN turnover in 2025",
+          "source": "NSI"
+        },
+        {
+          "value": "$60,090",
+          "label": "average cost of one RN turnover",
+          "source": "NSI",
+          "highlight": true
+        }
+      ],
+      "source": "Source: NSI 2026 National Health Care Retention & RN Staffing Report",
+      "alt": "Three nurse hiring figures: 78 days to recruit an experienced RN, 17.6% RN turnover in 2025 and $60,090 average cost of one RN turnover"
+    },
+    "ai-candidate-screening-for-2": {
+      "template": "table",
+      "eyebrow": "Side by side",
+      "title": "Manual phone screening vs AI candidate screening",
+      "subtitle": "In both cases, the recruiter makes the hiring decision",
+      "columns": [
+        "",
+        "Manual phone screen",
+        "AI candidate screening"
+      ],
+      "widths": [
+        "22%",
+        "36%",
+        "42%"
+      ],
+      "highlightColumn": 2,
+      "rows": [
+        [
+          "When",
+          "Whenever a recruiter has a free slot",
+          "Any hour, by voice, video or text"
+        ],
+        [
+          "Questions",
+          "Vary by recruiter",
+          "Same for every candidate in a role"
+        ],
+        [
+          "Judgment",
+          "Notes and memory",
+          "Scored against set criteria, with a transcript"
+        ],
+        [
+          "Recruiter reviews",
+          "A queue of applications",
+          "A ranked shortlist and insights report"
+        ]
+      ],
+      "alt": "A phone screen compared with AI candidate screening: when it happens, the questions asked, how answers are judged and what the recruiter reviews"
+    },
+    "ai-candidate-screening-for-3": {
+      "template": "html",
+      "eyebrow": "Sample scored report",
+      "title": "What a recruiter sees after each interview",
+      "html": "<div class=\"card\" style=\"padding:18px 20px 10px\">\n  <div style=\"display:flex;align-items:center;gap:12px;padding-bottom:14px\">\n    <div class=\"badge dark\" style=\"width:38px;height:38px;border-radius:12px\">{{icon:user-round:18}}</div>\n    <div style=\"flex:1\"><div class=\"h\" style=\"font-size:17px\">Sample candidate: CNA, night shift</div><div style=\"font-size:12px;color:var(--subtle);margin-top:2px\">Insights report, illustrative</div></div>\n    <span class=\"chip g\" style=\"height:28px;font-size:12.5px;font-weight:650\">{{icon:trophy:13}} Ranked #2 of 14 by fit</span>\n  </div>\n  <div style=\"display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)\">\n  <span class=\"chip\" style=\"height:22px;font-size:11px\">Gate</span>\n  <span style=\"flex:1;font-size:13.5px;color:var(--ink)\">Active certification</span>\n  <span class=\"chip g\" style=\"height:24px\">{{icon:check:13}} Pass</span>\n</div>\n  <div style=\"display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)\">\n  <span class=\"chip\" style=\"height:22px;font-size:11px\">Gate</span>\n  <span style=\"flex:1;font-size:13.5px;color:var(--ink)\">Night-shift availability</span>\n  <span class=\"chip g\" style=\"height:24px\">{{icon:check:13}} Pass</span>\n</div>\n  <div style=\"display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)\">\n  <span class=\"chip g\" style=\"height:22px;font-size:11px\">Scored</span>\n  <span style=\"flex:1;font-size:13.5px;color:var(--ink)\">Responding to an anxious patient</span>\n  <div style=\"width:150px;height:8px;border-radius:99px;background:var(--paper-2);overflow:hidden\"><div style=\"width:80.0%;height:100%;border-radius:99px;background:linear-gradient(90deg,#0b9a61,#34e39c)\"></div></div>\n  <span class=\"num\" style=\"width:40px;text-align:right;font-family:'Bricolage';font-weight:700;font-size:15px\">4 / 5</span>\n</div>\n  <div style=\"display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)\">\n  <span class=\"chip g\" style=\"height:22px;font-size:11px\">Scored</span>\n  <span style=\"flex:1;font-size:13.5px;color:var(--ink)\">Handling a missed handoff</span>\n  <div style=\"width:150px;height:8px;border-radius:99px;background:var(--paper-2);overflow:hidden\"><div style=\"width:60.0%;height:100%;border-radius:99px;background:linear-gradient(90deg,#0b9a61,#34e39c)\"></div></div>\n  <span class=\"num\" style=\"width:40px;text-align:right;font-family:'Bricolage';font-weight:700;font-size:15px\">3 / 5</span>\n</div>\n  <div style=\"display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)\">\n  <span class=\"chip g\" style=\"height:22px;font-size:11px\">Scored</span>\n  <span style=\"flex:1;font-size:13.5px;color:var(--ink)\">Working a short-staffed shift</span>\n  <div style=\"width:150px;height:8px;border-radius:99px;background:var(--paper-2);overflow:hidden\"><div style=\"width:80.0%;height:100%;border-radius:99px;background:linear-gradient(90deg,#0b9a61,#34e39c)\"></div></div>\n  <span class=\"num\" style=\"width:40px;text-align:right;font-family:'Bricolage';font-weight:700;font-size:15px\">4 / 5</span>\n</div>\n</div>",
+      "note": "Each report also includes the full transcript, strengths and gaps. The recruiter reviews it and decides whether to advance the candidate.",
+      "alt": "Sample AI screening report for a night-shift CNA ranked 2 of 14: two gate questions passed and three answers scored 4, 3 and 4 out of 5"
+    },
+    "ai-candidate-screening-for-4": {
+      "template": "html",
+      "eyebrow": "Two kinds of questions",
+      "title": "Gate questions check the basics. Scored questions show how candidates work.",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:1fr 1fr;gap:14px\">\n<div class=\"card \" style=\"padding:18px 18px 16px\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between\"><div class=\"badge dark\" style=\"width:36px;height:36px;border-radius:11px\">{{icon:shield-check:18}}</div><span class=\"chip \">Pass or fail</span></div>\n  <div class=\"h\" style=\"font-size:18px;margin-top:14px\">Gate questions</div>\n  <div class=\"p\" style=\"font-size:13.5px\">Pass or fail checks on the basics. If a role needs an active license, a night shift or a start date, ask it first so nobody wastes time.</div>\n  <div style=\"margin-top:12px;padding-top:4px;border-top:1px solid var(--line)\"><div style=\"display:flex;gap:8px;align-items:flex-start;margin-top:8px;font-size:13px;color:var(--ink)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:badge-check:14}}</span>Active license or certification</div><div style=\"display:flex;gap:8px;align-items:flex-start;margin-top:8px;font-size:13px;color:var(--ink)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:clock:14}}</span>Shift availability</div><div style=\"display:flex;gap:8px;align-items:flex-start;margin-top:8px;font-size:13px;color:var(--ink)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:map-pin:14}}</span>Location and start date</div></div>\n</div>\n<div class=\"card hi\" style=\"padding:18px 18px 16px\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between\"><div class=\"badge dark\" style=\"width:36px;height:36px;border-radius:11px\">{{icon:list-checks:18}}</div><span class=\"chip g\">5 anchored levels</span></div>\n  <div class=\"h\" style=\"font-size:18px;margin-top:14px\">Scored questions</div>\n  <div class=\"p\" style=\"font-size:13.5px\">Open questions that show how a candidate would handle the work. Each answer is scored against criteria written for the role.</div>\n  <div style=\"margin-top:12px;padding-top:4px;border-top:1px solid var(--line)\"><div style=\"display:flex;gap:8px;align-items:flex-start;margin-top:8px;font-size:13px;color:var(--ink)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:heart-handshake:14}}</span>Responding to an anxious patient</div><div style=\"display:flex;gap:8px;align-items:flex-start;margin-top:8px;font-size:13px;color:var(--ink)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:repeat:14}}</span>Handling a missed handoff</div><div style=\"display:flex;gap:8px;align-items:flex-start;margin-top:8px;font-size:13px;color:var(--ink)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:users:14}}</span>Working a short-staffed shift</div></div>\n</div>\n</div>",
+      "alt": "Gate questions are pass or fail checks on license, shift and start date; scored questions, rated on five levels, show how a candidate handles the work"
+    },
+    "ai-candidate-screening-for-5": {
+      "template": "table",
+      "eyebrow": "By role",
+      "title": "Example gate and scored questions",
+      "subtitle": "Only the questions change between clinical and non-clinical roles",
+      "columns": [
+        "Role",
+        "Gate",
+        "Scored"
+      ],
+      "widths": [
+        "26%",
+        "37%",
+        "37%"
+      ],
+      "rows": [
+        [
+          "Registered nurse",
+          "License, specialty, shift pattern",
+          "Prioritizing under pressure"
+        ],
+        [
+          "CNA or care aide",
+          "Certification, availability",
+          "Responding to a distressed patient"
+        ],
+        [
+          "Allied health",
+          "Credential, equipment experience",
+          "Explaining a procedure to a nervous patient"
+        ],
+        [
+          "Patient access",
+          "Schedule, system experience",
+          "Handling a frustrated caller"
+        ]
+      ],
+      "note": "Sample questions are illustrations. Your team sets the real questions for each role.",
+      "alt": "Example gate and scored questions for registered nurse, CNA, allied health and patient access roles, from license checks to handling a frustrated caller"
+    }
+  }
+}

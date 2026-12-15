@@ -78,6 +78,10 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 OUT_JSON = REPO_ROOT / "src" / "content" / "blog" / "posts.json"
 OUT_IMAGES = REPO_ROOT / "public" / "blog" / "images"
 PUBLIC_IMAGE_PREFIX = "/blog/images/"
+# Redesigned covers and charts (scripts/blog-graphics). An image whose name is
+# listed here is replaced by the designed graphic instead of the WordPress file.
+GRAPHICS_MANIFEST = REPO_ROOT / "src" / "content" / "blog" / "graphics.json"
+GRAPHICS = json.loads(GRAPHICS_MANIFEST.read_text(encoding="utf-8")) if GRAPHICS_MANIFEST.exists() else {}
 
 SITE_HOSTS = {"merithyre.ai", "www.merithyre.ai"}
 UPLOADS_PATH = "/wp-content/uploads/"
@@ -1461,9 +1465,14 @@ def convert_post(ctx: Context, post: dict) -> dict:
         raise ConversionError(f"{slug}: no featured image and no lead image")
     if post.get("featured_media") == SHARED_FEATURED_MEDIA and lead is None:
         notes.append(f"no lead image in the body: reusing shared featured image {SHARED_FEATURED_MEDIA}")
-    cover_url, cover_data = pick_source(ctx, slug, candidates, ratio)
-    cover_src, cover_w, cover_h = write_web_image(ctx, cover_data, f"{short}-cover", cover_url)
-    image = {"src": cover_src, "width": cover_w, "height": cover_h, "alt": alt_for(ctx, slug, cover_url, wp_alt)}
+    designed = GRAPHICS.get(f"{short}-cover")
+    if designed:
+        image = {k: designed[k] for k in ("src", "width", "height", "alt")}
+        cover_url = "designed graphic"
+    else:
+        cover_url, cover_data = pick_source(ctx, slug, candidates, ratio)
+        cover_src, cover_w, cover_h = write_web_image(ctx, cover_data, f"{short}-cover", cover_url)
+        image = {"src": cover_src, "width": cover_w, "height": cover_h, "alt": alt_for(ctx, slug, cover_url, wp_alt)}
 
     # 3. Widgets and paste artefacts (needs the Elementor markup).
     faq = convert_accordions(soup)
@@ -1517,14 +1526,20 @@ def convert_post(ctx: Context, post: dict) -> dict:
     by_source = {}
     for img in root.find_all("img"):
         src = img.get("src", "")
-        source_url, data = pick_source(ctx, slug, image_candidates(img), displayed_ratio(img))
-        if source_url not in by_source:
+        candidates = image_candidates(img)
+        key = upload_key(candidates[0]) if candidates else src
+        if key not in by_source:
             inline_index += 1
-            by_source[source_url] = write_web_image(ctx, data, f"{short}-{inline_index}", source_url)
-        public_src, w, h = by_source[source_url]
+            designed = GRAPHICS.get(f"{short}-{inline_index}")
+            if designed:
+                by_source[key] = (designed["src"], designed["width"], designed["height"], designed["alt"])
+            else:
+                source_url, data = pick_source(ctx, slug, candidates, displayed_ratio(img))
+                by_source[key] = (*write_web_image(ctx, data, f"{short}-{inline_index}", source_url), alt_for(ctx, slug, source_url, img.get("alt", "")))
+        public_src, w, h, alt = by_source[key]
         img.attrs = {
             "src": public_src,
-            "alt": alt_for(ctx, slug, source_url, img.get("alt", "")),
+            "alt": alt,
             "width": str(w),
             "height": str(h),
             "loading": "lazy",

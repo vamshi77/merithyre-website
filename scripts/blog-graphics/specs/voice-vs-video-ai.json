@@ -1,0 +1,82 @@
+{
+  "post": "voice-vs-video-ai-interviews-for-healthcare-roles",
+  "graphics": {
+    "voice-vs-video-ai-cover": {
+      "template": "cover",
+      "title": "Voice vs video AI interviews: pick the format that fits",
+      "highlight": "that fits",
+      "kicker": "Same questions. Same scoring. A format candidates can finish.",
+      "motif": {
+        "type": "formats",
+        "sub": "Healthcare AI interview",
+        "heading": "Best fit by format",
+        "items": [
+          {
+            "icon": "mic",
+            "label": "Voice",
+            "sub": "Shift, high-volume roles"
+          },
+          {
+            "icon": "video",
+            "label": "Video",
+            "sub": "Presence matters"
+          },
+          {
+            "icon": "message-square",
+            "label": "Text",
+            "sub": "Own pace, low bandwidth"
+          }
+        ]
+      },
+      "pill": {
+        "text": "Same five-level scoring",
+        "tone": "gold",
+        "icon": "gauge"
+      },
+      "alt": "Cover: voice vs video AI interviews for healthcare roles, with voice for shift and high-volume roles, video where presence matters and text at the candidate's own pace"
+    },
+    "voice-vs-video-ai-1": {
+      "template": "html",
+      "eyebrow": "Starting points",
+      "title": "Which format to ==start with, by role==",
+      "subtitle": "Illustrations to pilot, not rules. Offer a choice where you can.",
+      "html": "<div style=\"display:grid;grid-template-columns:188px 178px 1fr;gap:14px;padding:0 17px 8px;font-size:11px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle)\"><span>Role</span><span>Start with</span><span>Why</span></div><div class=\"grid\" style=\"gap:9px\"><div class=\"card\" style=\"display:grid;grid-template-columns:188px 178px 1fr;gap:14px;align-items:center;padding:12px 16px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:heart-handshake:16}}</div><div class=\"h\" style=\"font-size:15px\">CNA / care aide</div></div><div class=\"row\" style=\"align-items:center;gap:7px\"><span class=\"chip g\" style=\"height:26px;font-size:12px;font-weight:600;padding:0 9px\">{{icon:mic:13}}Voice</span></div><div style=\"font-size:12.5px;line-height:1.4;color:var(--muted)\">Often between shifts, on a phone</div></div><div class=\"card\" style=\"display:grid;grid-template-columns:188px 178px 1fr;gap:14px;align-items:center;padding:12px 16px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:moon:16}}</div><div class=\"h\" style=\"font-size:15px\">Night-shift RN</div></div><div class=\"row\" style=\"align-items:center;gap:7px\"><span class=\"chip g\" style=\"height:26px;font-size:12px;font-weight:600;padding:0 9px\">{{icon:mic:13}}Voice</span><span style=\"font-size:12px;color:var(--subtle)\">or</span><span class=\"chip \" style=\"height:26px;font-size:12px;font-weight:600;padding:0 9px\">{{icon:message-square:13}}Text</span></div><div style=\"font-size:12.5px;line-height:1.4;color:var(--muted)\">Applies after a shift, any hour</div></div><div class=\"card\" style=\"display:grid;grid-template-columns:188px 178px 1fr;gap:14px;align-items:center;padding:12px 16px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:clipboard-list:16}}</div><div class=\"h\" style=\"font-size:15px\">Patient access</div></div><div class=\"row\" style=\"align-items:center;gap:7px\"><span class=\"chip g\" style=\"height:26px;font-size:12px;font-weight:600;padding:0 9px\">{{icon:mic:13}}Voice</span><span style=\"font-size:12px;color:var(--subtle)\">or</span><span class=\"chip \" style=\"height:26px;font-size:12px;font-weight:600;padding:0 9px\">{{icon:video:13}}Video</span></div><div style=\"font-size:12.5px;line-height:1.4;color:var(--muted)\">Phone-heavy, front-facing work</div></div><div class=\"card\" style=\"display:grid;grid-template-columns:188px 178px 1fr;gap:14px;align-items:center;padding:12px 16px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:users:16}}</div><div class=\"h\" style=\"font-size:15px\">Nurse manager</div></div><div class=\"row\" style=\"align-items:center;gap:7px\"><span class=\"chip g\" style=\"height:26px;font-size:12px;font-weight:600;padding:0 9px\">{{icon:video:13}}Video</span></div><div style=\"font-size:12.5px;line-height:1.4;color:var(--muted)\">Leadership and presence matter</div></div><div class=\"card\" style=\"display:grid;grid-template-columns:188px 178px 1fr;gap:14px;align-items:center;padding:12px 16px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:file-text:16}}</div><div class=\"h\" style=\"font-size:15px\">Admin / billing</div></div><div class=\"row\" style=\"align-items:center;gap:7px\"><span class=\"chip g\" style=\"height:26px;font-size:12px;font-weight:600;padding:0 9px\">{{icon:message-square:13}}Text</span><span style=\"font-size:12px;color:var(--subtle)\">or</span><span class=\"chip \" style=\"height:26px;font-size:12px;font-weight:600;padding:0 9px\">{{icon:mic:13}}Voice</span></div><div style=\"font-size:12.5px;line-height:1.4;color:var(--muted)\">Written work, flexible hours</div></div></div>",
+      "alt": "Which interview format to start with by role: voice for CNAs, voice or text for night-shift RNs, voice or video for patient access, video for nurse managers, text or voice for admin"
+    },
+    "voice-vs-video-ai-2": {
+      "template": "cards",
+      "columns": 2,
+      "eyebrow": "How to choose",
+      "title": "Four questions before ==you pick==",
+      "subtitle": "Then let the numbers decide.",
+      "items": [
+        {
+          "title": "Where do candidates apply from?",
+          "body": "Phone, between shifts: lean voice.",
+          "icon": "smartphone",
+          "tag": "01"
+        },
+        {
+          "title": "Does presence matter on day one?",
+          "body": "Patient-facing or leadership: consider video.",
+          "icon": "video",
+          "tag": "02"
+        },
+        {
+          "title": "Is bandwidth or privacy a barrier?",
+          "body": "Offer text or voice as a fallback.",
+          "icon": "wifi-off",
+          "tag": "03"
+        },
+        {
+          "title": "What does your first pilot show?",
+          "body": "Compare completion and time to shortlist.",
+          "icon": "chart-no-axes-column",
+          "tag": "04",
+          "highlight": true
+        }
+      ],
+      "alt": "Four questions to ask before picking an interview format: where candidates apply from, whether presence matters, bandwidth or privacy barriers and what your first pilot shows"
+    }
+  }
+}

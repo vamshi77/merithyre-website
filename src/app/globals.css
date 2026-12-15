@@ -42,6 +42,7 @@
   --animate-marquee: marquee 42s linear infinite;
   --animate-beam: beam 3.6s cubic-bezier(0.45, 0, 0.25, 1) infinite;
   --animate-float: float-y 7s ease-in-out infinite;
+  --animate-dash-flow: dash-flow 1.4s linear infinite;
 
   @keyframes float-y {
     0%, 100% { transform: translateY(0); }
@@ -59,6 +60,9 @@
   @keyframes marquee {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
+  }
+  @keyframes dash-flow {
+    to { stroke-dashoffset: -24; }
   }
   @keyframes beam {
     0% { transform: translateX(-120%); opacity: 0; }
@@ -233,7 +237,7 @@
     color: var(--color-ink);
   }
   .article blockquote > * + * { margin-top: 0.6em; }
-  .article img { width: 100%; height: auto; border-radius: 18px; }
+  .article img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 0 0 1px rgb(15 17 16 / 0.06), 0 18px 40px -30px rgb(15 17 16 / 0.35); }
   .article figcaption { margin-top: 0.6em; text-align: center; font-size: 0.85rem; color: var(--color-ink-subtle); }
   .article .table-scroll {
     overflow-x: auto;

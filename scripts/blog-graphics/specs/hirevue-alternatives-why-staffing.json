@@ -1,0 +1,142 @@
+{
+  "post": "hirevue-alternatives-why-staffing-agencies-look-at-merithyre-ai",
+  "graphics": {
+    "hirevue-alternatives-why-staffing-cover": {
+      "template": "cover",
+      "title": "HireVue alternatives for staffing agencies",
+      "highlight": "staffing agencies",
+      "kicker": "Two platforms built for two different hiring needs.",
+      "motif": {
+        "type": "vs",
+        "a": "HireVue",
+        "aSub": "Enterprise, one-way video, annual contract",
+        "aIcon": "building-2",
+        "b": "MeritHyre AI",
+        "bSub": "Agencies, voice, video or text, $99/recruiter"
+      },
+      "pill": {
+        "text": "From $99 per recruiter",
+        "tone": "gold",
+        "icon": "badge-dollar-sign"
+      },
+      "alt": "Cover: HireVue alternatives for staffing agencies, comparing HireVue's enterprise video platform with MeritHyre AI for agencies"
+    },
+    "hirevue-alternatives-why-staffing-1": {
+      "template": "bars",
+      "eyebrow": "Annual cost",
+      "title": "A 10-recruiter MeritHyre desk costs about a third of HireVue's entry price",
+      "subtitle": "Annual cost in US dollars. HireVue publishes no prices, so its figures are third-party estimates.",
+      "max": 52000,
+      "ticks": [
+        0,
+        10000,
+        20000,
+        30000,
+        40000,
+        50000
+      ],
+      "tickFormat": "$k",
+      "items": [
+        {
+          "label": "MeritHyre, 10 recruiters",
+          "sub": "$99 x 10 x 12 months, published price",
+          "value": 11880,
+          "display": "$11,880",
+          "highlight": true
+        },
+        {
+          "label": "HireVue reported entry price",
+          "sub": "G2 listing",
+          "value": 35000,
+          "display": "$35,000"
+        },
+        {
+          "label": "HireVue reported average deal",
+          "sub": "Vendr via Pin, small sample",
+          "value": 49855,
+          "display": "$49,855"
+        }
+      ],
+      "source": "Sources: G2, Vendr via Pin (2026), merithyre.ai/pricing",
+      "alt": "Bar chart: a 10-recruiter MeritHyre desk costs $11,880 a year, against HireVue's reported $35,000 entry price and $49,855 average deal"
+    },
+    "hirevue-alternatives-why-staffing-2": {
+      "template": "bars",
+      "eyebrow": "Candidate preference",
+      "title": "Only 17% of job seekers prefer a video interview",
+      "subtitle": "Share of job seekers by preferred interview format",
+      "max": 100,
+      "ticks": [
+        0,
+        25,
+        50,
+        75,
+        100
+      ],
+      "tickFormat": "%",
+      "labelWidth": 170,
+      "items": [
+        {
+          "label": "In person",
+          "value": 70,
+          "display": "70%"
+        },
+        {
+          "label": "Video",
+          "value": 17,
+          "display": "17%",
+          "tone": "gold"
+        },
+        {
+          "label": "Phone call",
+          "value": 9,
+          "display": "9%"
+        }
+      ],
+      "note": "Hourly and temp applicants often prefer a format they can do from a phone, which is why MeritHyre offers voice and text as well as video.",
+      "source": "Source: survey data cited in the article",
+      "alt": "Bar chart of preferred interview formats: 70% of job seekers prefer in person, 17% video and 9% a phone call"
+    },
+    "hirevue-alternatives-why-staffing-3": {
+      "template": "steps",
+      "eyebrow": "Agency workflow",
+      "title": "From job order to client submittal in five steps",
+      "subtitle": "The agency workflow an AI interviewer has to fit",
+      "items": [
+        {
+          "title": "Job order",
+          "body": "Client role and criteria set",
+          "icon": "clipboard-list"
+        },
+        {
+          "title": "Interview",
+          "body": "Voice, video or text, 24/7",
+          "icon": "mic"
+        },
+        {
+          "title": "Report",
+          "body": "Scores plus strengths and gaps",
+          "icon": "file-text"
+        },
+        {
+          "title": "ATS sync",
+          "body": "Scores and report synced",
+          "icon": "refresh-cw",
+          "highlight": true
+        },
+        {
+          "title": "Submittal",
+          "body": "Sent to the client",
+          "icon": "send",
+          "highlight": true
+        }
+      ],
+      "bracket": {
+        "from": 4,
+        "to": 5,
+        "label": "Where agencies need the platform to fit"
+      },
+      "alt": "Five-step agency workflow from job order to client submittal: job order, interview, report, ATS sync and submittal"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "post": "healthcare-hiring-metrics-that-ai-interviewing-improves",
+  "graphics": {
+    "healthcare-hiring-metrics-that-cover": {
+      "template": "cover",
+      "title": "Healthcare hiring metrics AI interviewing improves",
+      "highlight": "AI interviewing improves",
+      "kicker": "Six numbers to baseline, pilot and compare.",
+      "motif": {
+        "type": "scorecard",
+        "heading": "First-round scorecard",
+        "sub": "Pilot readout",
+        "meta": "6 metrics",
+        "items": [
+          {
+            "label": "Time to first interview",
+            "value": "Shorter"
+          },
+          {
+            "label": "Completion rate",
+            "value": "Rising"
+          },
+          {
+            "label": "Time to shortlist",
+            "value": "Faster"
+          },
+          {
+            "label": "Recruiter hours",
+            "value": "Fewer"
+          },
+          {
+            "label": "Consistency",
+            "value": "Same scale"
+          },
+          {
+            "label": "Time to fill",
+            "value": "Downstream",
+            "good": false
+          }
+        ]
+      },
+      "alt": "Cover: healthcare hiring metrics AI interviewing improves, with a scorecard of six metrics from time to first interview to time to fill"
+    },
+    "healthcare-hiring-metrics-that-1": {
+      "template": "stats",
+      "eyebrow": "Nurse hiring in numbers",
+      "title": "The cost of a slow start",
+      "subtitle": "Why the first round of RN hiring deserves its own numbers",
+      "columns": 3,
+      "items": [
+        {
+          "value": "78",
+          "label": "days to recruit an experienced RN",
+          "source": "NSI 2026 average"
+        },
+        {
+          "value": "17.6%",
+          "label": "RN turnover in 2025",
+          "source": "NSI 2026"
+        },
+        {
+          "value": "$60,090",
+          "label": "average cost of one RN turnover",
+          "source": "NSI 2026"
+        }
+      ],
+      "source": "Source: NSI 2026 National Health Care Retention & RN Staffing Report",
+      "alt": "Three nurse hiring figures from NSI 2026: 78 days to recruit an experienced RN, 17.6% RN turnover in 2025 and $60,090 average cost of one RN turnover"
+    },
+    "healthcare-hiring-metrics-that-2": {
+      "template": "cards",
+      "eyebrow": "The six metrics",
+      "title": "What to measure, and what AI interviewing changes",
+      "subtitle": "Define each clock before you compare anything.",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "clock",
+          "tag": "01",
+          "title": "Time to first interview",
+          "body": "Application to first completed interview.\n==AI: invites go out at once, any hour=="
+        },
+        {
+          "icon": "circle-check",
+          "tag": "02",
+          "title": "Interview completion rate",
+          "body": "Completed interviews divided by invitations.\n==AI: short gates, choice of format=="
+        },
+        {
+          "icon": "list-checks",
+          "tag": "03",
+          "title": "Time to shortlist",
+          "body": "Application to an approved shortlist.\n==AI: scores and transcripts ready=="
+        },
+        {
+          "icon": "timer",
+          "tag": "04",
+          "title": "Recruiter hours per shortlist",
+          "body": "Screening time to reach a shortlist.\n==AI: reports replace repeat phone screens=="
+        },
+        {
+          "icon": "scale",
+          "tag": "05",
+          "title": "Screening consistency",
+          "body": "Same questions, same scoring for everyone.\n==AI: five anchored scoring levels=="
+        },
+        {
+          "icon": "calendar-check",
+          "tag": "06",
+          "title": "Time to fill",
+          "body": "Requisition open to accepted offer.\n==AI: shortens the early stage=="
+        }
+      ],
+      "alt": "Six healthcare hiring metrics and what AI interviewing changes: time to first interview, completion rate, time to shortlist, recruiter hours, consistency and time to fill"
+    },
+    "healthcare-hiring-metrics-that-3": {
+      "template": "steps",
+      "eyebrow": "How to test it",
+      "title": "Baseline, pilot, compare, then decide",
+      "subtitle": "Run it on one role family beside your current process.",
+      "items": [
+        {
+          "icon": "gauge",
+          "title": "Baseline",
+          "body": "Measure the six metrics on your current process for a few weeks."
+        },
+        {
+          "icon": "flask-conical",
+          "title": "Pilot",
+          "body": "Run AI interviews for two to four weeks on one role family.",
+          "highlight": true
+        },
+        {
+          "icon": "columns-2",
+          "title": "Compare",
+          "body": "Look at each metric and at the shortlists side by side."
+        },
+        {
+          "icon": "circle-check-big",
+          "title": "Decide",
+          "body": "Keep, change or scale, with recruiters in charge of every decision.",
+          "highlight": true
+        }
+      ],
+      "alt": "Four-step test for AI interviewing: baseline the six metrics, pilot for two to four weeks on one role family, compare side by side, then decide"
+    }
+  }
+}

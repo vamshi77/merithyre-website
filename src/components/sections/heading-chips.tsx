@@ -158,7 +158,7 @@ export function SolutionsChips() {
         <span className={`${iconBox} bg-white/[0.06] text-mh-300`}>
           <RefreshCw className="size-[18px]" />
         </span>
-        <ChipText top="Bullhorn" bottom="Synced · 2 min ago" />
+        <ChipText top="Your ATS" bottom="Synced · 2 min ago" />
       </FloatChip>
       <FloatChip className="left-4 -bottom-9" shape="pill" angle={-3} delay={3.4}>
         <span className={`${pillIcon} bg-mh-400/15 text-mh-300`}>

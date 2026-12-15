@@ -7,6 +7,7 @@ import { Testimonials } from "@/components/sections/testimonials";
 import { Usp } from "@/components/home/usp";
 import { LatestPosts } from "@/components/home/latest-posts";
 import { Compliance } from "@/components/sections/compliance";
+import { Integrations } from "@/components/sections/integrations";
 import { FounderNote } from "@/components/home/founder-note";
 import { CtaBand } from "@/components/sections/cta-band";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -84,6 +85,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <Integrations />
 
       <Testimonials eyebrow="Results" title="Recruiting teams that made the switch." items={homeQuotes} />
 

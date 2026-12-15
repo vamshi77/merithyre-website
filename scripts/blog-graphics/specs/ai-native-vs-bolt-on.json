@@ -1,0 +1,25 @@
+{
+  "post": "ai-native-vs-bolt-on-ai-recruiting-whats-actually-different",
+  "graphics": {
+    "ai-native-vs-bolt-on-cover": {
+      "template": "cover",
+      "title": "AI-native vs bolt-on AI recruiting",
+      "highlight": "bolt-on AI recruiting",
+      "kicker": "What is actually different under the hood.",
+      "motif": {
+        "type": "vs",
+        "a": "Bolt-on AI tools",
+        "aSub": "AI wrapped around a legacy ATS, days to weeks to shortlist",
+        "aIcon": "plug",
+        "b": "MeritHyre AI",
+        "bSub": "AI-native: one model-first pipeline, hours to shortlist"
+      },
+      "pill": {
+        "text": "Hours, not weeks, to a shortlist",
+        "tone": "mint",
+        "icon": "zap"
+      },
+      "alt": "Cover: AI-native vs bolt-on AI recruiting, comparing bolt-on tools that take days to weeks to shortlist with an AI-native pipeline that takes hours"
+    }
+  }
+}

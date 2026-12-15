@@ -1,0 +1,94 @@
+{
+  "post": "from-job-order-to-ranked-shortlist-the-ai-native-staffing-workflow-us-agencies-are-adopting",
+  "graphics": {
+    "job-order-to-shortlist-cover": {
+      "template": "cover",
+      "title": "From job order to ranked shortlist",
+      "highlight": "ranked shortlist",
+      "kicker": "The AI-native staffing workflow US agencies are adopting.",
+      "motif": {
+        "type": "ranked",
+        "sub": "Ranked by fit",
+        "meta": "Illustrative",
+        "heading": "Top candidates",
+        "rows": [
+          {
+            "name": "Maya R.",
+            "score": 96
+          },
+          {
+            "name": "Daniel K.",
+            "score": 92
+          },
+          {
+            "name": "Priya S.",
+            "score": 88
+          },
+          {
+            "name": "Marcus T.",
+            "score": 85
+          }
+        ]
+      },
+      "pill": {
+        "text": "Job order to shortlist in hours",
+        "tone": "gold",
+        "icon": "zap"
+      },
+      "alt": "Cover: from job order to ranked shortlist, the AI-native staffing workflow, beside a ranked list of top candidates with illustrative fit scores from 96 to 85"
+    },
+    "job-order-to-shortlist-1": {
+      "template": "steps",
+      "eyebrow": "Of 5 job-order-to-shortlist stages",
+      "title": "Where AI automation fits in the workflow",
+      "subtitle": "80% of the pipeline runs before a recruiter ever touches it.",
+      "items": [
+        {
+          "title": "Job order intake",
+          "body": "Requirements parsed into criteria",
+          "icon": "clipboard-list",
+          "highlight": true
+        },
+        {
+          "title": "Sourcing",
+          "body": "Runs around the clock",
+          "icon": "search",
+          "highlight": true
+        },
+        {
+          "title": "Screening",
+          "body": "AI interviews by voice, video or text",
+          "icon": "mic",
+          "highlight": true
+        },
+        {
+          "title": "Ranking",
+          "body": "Scored with a clear rationale",
+          "icon": "list-ordered",
+          "highlight": true
+        },
+        {
+          "title": "Decision",
+          "body": "Recruiter reviews and moves top names",
+          "icon": "user-check",
+          "tag": "Human"
+        }
+      ],
+      "bracket": {
+        "from": 1,
+        "to": 4,
+        "label": "AI-run: 4 of 5 stages, 80% of the pipeline"
+      },
+      "source": "Source: MeritHyre workflow model",
+      "alt": "Five-stage job-order-to-shortlist pipeline: AI runs intake, sourcing, screening and ranking, 80% of stages, and a recruiter makes the final decision"
+    },
+    "job-order-to-shortlist-2": {
+      "template": "html",
+      "eyebrow": "2026 GRID data, US staffing firms",
+      "title": "Why agencies are moving now",
+      "html": "<div style=\"display:grid;grid-template-columns:200px 1fr;gap:30px;align-items:center\"><div class=\"card hi\" style=\"padding:20px 18px\"><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;letter-spacing:-0.035em;line-height:1;font-size:54px;color:var(--g700)\">69%</div><div style=\"margin-top:10px;font-size:13.5px;line-height:1.45;font-weight:550\">more likely to report revenue gains when backfill workload is reduced</div></div><div style=\"display:grid;gap:18px\"><div><div style=\"display:flex;justify-content:space-between;align-items:baseline;gap:10px\"><div><div style=\"font-size:14px;font-weight:650\">AI-adopting firms</div><div style=\"font-size:11.5px;color:var(--subtle);margin-top:2px\">Backfill workload reduced through automation</div></div><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;letter-spacing:-0.035em;line-height:1;font-size:18px;color:var(--g700)\">1.69x</div></div><div style=\"margin-top:8px;height:28px;border-radius:9px;background:var(--paper)\"><div style=\"height:100%;width:100%;border-radius:9px;background:linear-gradient(90deg,#0b9a61,#34e39c);box-shadow:0 8px 18px -10px rgb(11 154 97 / 0.7)\"></div></div></div><div><div style=\"display:flex;justify-content:space-between;align-items:baseline;gap:10px\"><div><div style=\"font-size:14px;font-weight:550\">Manual-process firms</div><div style=\"font-size:11.5px;color:var(--subtle);margin-top:2px\">Baseline</div></div><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;letter-spacing:-0.035em;line-height:1;font-size:18px;color:var(--ink)\">1x</div></div><div style=\"margin-top:8px;height:28px;border-radius:9px;background:var(--paper)\"><div style=\"height:100%;width:59.2%;border-radius:9px;background:#d9d5ca;\"></div></div></div><div style=\"font-size:11.5px;color:var(--subtle)\">Likelihood of reporting revenue gains, relative to manual-process firms</div></div></div>",
+      "source": "Source: Bullhorn 2026 GRID Report",
+      "alt": "Chart from the 2026 GRID report: staffing firms that cut backfill workload with automation are 69% more likely (1.69x) than manual-process firms to report revenue gains"
+    }
+  }
+}

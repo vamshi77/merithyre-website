@@ -23,8 +23,8 @@ export const usps = [
     proof: "Permanent audit trail",
   },
   {
-    title: "Keeps the ATS you already use",
-    body: "Two-way sync with Bullhorn, Greenhouse and Tellent, or run it standalone. No migration project.",
+    title: "Works with any tool you already use",
+    body: "Connects to any ATS, CRM, HRIS, job board or calendar on the market, or runs standalone. No migration project.",
     proof: "Live in under a day",
   },
   {

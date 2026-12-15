@@ -1,0 +1,184 @@
+{
+  "post": "what-is-an-ai-interviewer-and-how-does-it-work-voice-video-and-text-explained",
+  "graphics": {
+    "ai-interviewer-and-how-cover": {
+      "template": "cover",
+      "title": "What is an AI interviewer and how does it work?",
+      "highlight": "how does it work?",
+      "kicker": "Voice, video and text interviews explained.",
+      "motif": {
+        "type": "formats",
+        "sub": "AI interview",
+        "heading": "Candidate's choice of format",
+        "items": [
+          {
+            "icon": "mic",
+            "label": "Voice",
+            "sub": "Phone or browser call"
+          },
+          {
+            "icon": "video",
+            "label": "Video",
+            "sub": "Recorded or live"
+          },
+          {
+            "icon": "message-square",
+            "label": "Text",
+            "sub": "SMS, WhatsApp, chat"
+          }
+        ]
+      },
+      "pill": {
+        "text": "Any hour, from any phone",
+        "tone": "mint",
+        "icon": "smartphone"
+      },
+      "alt": "Cover: what is an AI interviewer and how does it work, with voice, video and text as the three interview formats a candidate can choose"
+    },
+    "ai-interviewer-and-how-1": {
+      "template": "html",
+      "eyebrow": "AI interviewer",
+      "title": "Every candidate interviewed, at any hour, on their phone",
+      "subtitle": "Structured first-round interviews by voice, video or text, scored and ranked for your recruiters by morning",
+      "html": "<div style=\"display:flex;gap:22px;align-items:center\">\n  <div style=\"width:268px;flex:none;border-radius:30px;padding:8px;background:#0f1110;box-shadow:0 24px 40px -22px rgb(15 17 16 / 0.6)\">\n  <div style=\"border-radius:23px;overflow:hidden;background:#fff\">\n    <div style=\"padding:13px 14px 11px;background:linear-gradient(160deg,#13311f,#0d1c14);color:#fff;display:flex;align-items:center;gap:9px\">\n      <div style=\"width:28px;height:28px;border-radius:9px;background:#166534;display:grid;place-items:center;color:#a6f5cd\">{{icon:message-square:15}}</div>\n      <div style=\"flex:1\"><div style=\"font-size:12.5px;font-weight:650\">AI interviewer</div><div style=\"font-size:10.5px;color:#b9c4bc\">Forklift operator, night shift</div></div>\n      <span style=\"font-size:10px;color:#34e39c\">● Live</span>\n    </div>\n    <div style=\"padding:12px 11px 14px;display:flex;flex-direction:column;gap:7px\">\n      <div style=\"text-align:center;font-size:10px;color:var(--subtle)\">11:40 PM</div>\n      <div style=\"max-width:84%;padding:8px 11px;border-radius:13px 13px 13px 4px;background:#f4f2ec;font-size:11.5px;line-height:1.4;color:var(--ink)\">Thanks for applying! Can you work overnight shifts?</div>\n      <div style=\"max-width:80%;margin-left:auto;padding:8px 11px;border-radius:13px 13px 4px 13px;background:linear-gradient(180deg,#178a4f,#166534);font-size:11.5px;line-height:1.4;color:#fff\">Yes, I work nights now.</div>\n      <div style=\"max-width:84%;padding:8px 11px;border-radius:13px 13px 13px 4px;background:#f4f2ec;font-size:11.5px;line-height:1.4;color:var(--ink)\">Do you hold a current forklift certification?</div>\n      <div style=\"max-width:80%;margin-left:auto;padding:8px 11px;border-radius:13px 13px 4px 13px;background:linear-gradient(180deg,#178a4f,#166534);font-size:11.5px;line-height:1.4;color:#fff\">Yes, sit-down and reach truck.</div>\n      <div style=\"max-width:84%;padding:8px 11px;border-radius:13px 13px 13px 4px;background:#f4f2ec;font-size:11.5px;line-height:1.4;color:var(--ink)\">Tell me about a time you handled an unsafe situation at work.</div>\n      <div style=\"max-width:80%;margin-left:auto;padding:8px 11px;border-radius:13px 13px 4px 13px;background:linear-gradient(180deg,#178a4f,#166534);font-size:11.5px;line-height:1.4;color:#fff\">A pallet was leaning in aisle 4. I blocked the aisle, told my lead, and we restacked it.</div>\n    </div>\n  </div>\n</div>\n  <div style=\"flex:1;display:flex;flex-direction:column;gap:10px\">\n    <div class=\"card\" style=\"padding:12px 14px;display:flex;gap:12px;align-items:flex-start\">\n  <div class=\"badge\" style=\"width:34px;height:34px\">{{icon:message-square:16}}</div>\n  <div style=\"flex:1\"><div style=\"display:flex;align-items:baseline;gap:8px\"><span class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:17px;letter-spacing:-0.02em;color:var(--g700)\">11:40 PM</span><span class=\"h\" style=\"font-size:14.5px\">Text</span></div><div class=\"p\" style=\"margin-top:3px;font-size:12.5px\">A forklift operator answers screening questions from his phone in the break room.</div></div>\n</div>\n    <div class=\"card\" style=\"padding:12px 14px;display:flex;gap:12px;align-items:flex-start\">\n  <div class=\"badge\" style=\"width:34px;height:34px\">{{icon:mic:16}}</div>\n  <div style=\"flex:1\"><div style=\"display:flex;align-items:baseline;gap:8px\"><span class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:17px;letter-spacing:-0.02em;color:var(--g700)\">2:00 AM</span><span class=\"h\" style=\"font-size:14.5px\">Voice</span></div><div class=\"p\" style=\"margin-top:3px;font-size:12.5px\">A nurse on a night rotation completes a voice interview on her drive home.</div></div>\n</div>\n    <div class=\"card hi\" style=\"padding:12px 14px;display:flex;gap:12px;align-items:flex-start\">\n  <div class=\"badge dark\" style=\"width:34px;height:34px\">{{icon:list-ordered:16}}</div>\n  <div style=\"flex:1\"><div style=\"display:flex;align-items:baseline;gap:8px\"><span class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:17px;letter-spacing:-0.02em;color:var(--g700)\">8:00 AM</span><span class=\"h\" style=\"font-size:14.5px\">Shortlist</span></div><div class=\"p\" style=\"margin-top:3px;font-size:12.5px\">The recruiter opens a ranked shortlist with scores, transcripts and a summary.</div></div>\n</div>\n    <div style=\"display:flex;gap:6px;margin-top:2px\"><span class=\"chip g\">{{icon:mic:12}} Voice</span><span class=\"chip g\">{{icon:video:12}} Video</span><span class=\"chip g\">{{icon:message-square:12}} Text</span></div>\n  </div>\n</div>",
+      "alt": "A text AI interview on a phone at 11:40 PM, a voice interview at 2 AM and a ranked shortlist ready for the recruiter at 8 AM"
+    },
+    "ai-interviewer-and-how-2": {
+      "template": "steps",
+      "eyebrow": "The process",
+      "title": "How an AI interviewer works",
+      "subtitle": "Six steps from application to ranked shortlist. Steps 2 to 5 run automatically, 24/7.",
+      "layout": "grid",
+      "columns": 3,
+      "items": [
+        {
+          "title": "Recruiter sets up the interview",
+          "body": "Role template, must-have gate questions and a scoring rubric.",
+          "icon": "settings-2",
+          "tag": "Recruiter"
+        },
+        {
+          "title": "Candidate is invited",
+          "body": "Automatically on application, by text, email or WhatsApp.",
+          "icon": "send",
+          "tag": "Automated",
+          "highlight": true
+        },
+        {
+          "title": "Candidate picks time and channel",
+          "body": "Voice, video or text, from a phone, any hour.",
+          "icon": "smartphone",
+          "tag": "Automated",
+          "highlight": true
+        },
+        {
+          "title": "AI runs the conversation",
+          "body": "Asks questions, follows up, checks must-haves first.",
+          "icon": "message-square",
+          "tag": "Automated",
+          "highlight": true
+        },
+        {
+          "title": "AI scores the answers",
+          "body": "Rubric score, transcript, strengths and gaps.",
+          "icon": "gauge",
+          "tag": "Automated",
+          "highlight": true
+        },
+        {
+          "title": "Recruiter reviews the shortlist",
+          "body": "Reads evidence, overrides scores, calls top candidates.",
+          "icon": "user-check",
+          "tag": "Recruiter"
+        }
+      ],
+      "alt": "Six-step AI interview process: recruiter setup, automatic invite, candidate picks a channel, AI interview, AI scoring and recruiter review of the shortlist"
+    },
+    "ai-interviewer-and-how-3": {
+      "template": "compare",
+      "eyebrow": "Formats",
+      "title": "Voice vs video vs text AI interviews",
+      "subtitle": "Match the format to the role and the candidate",
+      "panels": [
+        {
+          "name": "Voice",
+          "tagline": "Phone or browser call",
+          "icon": "mic",
+          "items": [
+            {
+              "label": "Best for",
+              "value": "Hourly, frontline, call center roles"
+            },
+            {
+              "label": "Shows",
+              "value": "Verbal communication, clarity"
+            },
+            {
+              "label": "Equipment",
+              "value": "Any phone"
+            },
+            {
+              "label": "Friction",
+              "value": "Low"
+            }
+          ]
+        },
+        {
+          "name": "Video",
+          "tagline": "Recorded or live on camera",
+          "icon": "video",
+          "items": [
+            {
+              "label": "Best for",
+              "value": "Customer-facing, sales, professional roles"
+            },
+            {
+              "label": "Shows",
+              "value": "Communication, presentation"
+            },
+            {
+              "label": "Equipment",
+              "value": "Camera, quiet space"
+            },
+            {
+              "label": "Friction",
+              "value": "Medium to high"
+            }
+          ]
+        },
+        {
+          "name": "Text",
+          "tagline": "SMS, WhatsApp or web chat",
+          "icon": "message-square",
+          "items": [
+            {
+              "label": "Best for",
+              "value": "High-volume roles, busy candidates"
+            },
+            {
+              "label": "Shows",
+              "value": "Written communication, reasoning"
+            },
+            {
+              "label": "Equipment",
+              "value": "Any phone"
+            },
+            {
+              "label": "Friction",
+              "value": "Lowest"
+            }
+          ]
+        }
+      ],
+      "alt": "Voice, video and text AI interviews compared on best-fit roles, what each shows, equipment needed and candidate friction, from low to lowest"
+    },
+    "ai-interviewer-and-how-4": {
+      "template": "html",
+      "eyebrow": "Sample report",
+      "title": "How an AI interview scores a candidate",
+      "subtitle": "Gate questions, weighted competencies and the evidence behind each score",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:220px 1fr;gap:14px;align-items:stretch\">\n  <div class=\"card dark\" style=\"padding:18px\">\n    <div class=\"h\" style=\"font-size:17px\">Candidate 0291</div>\n    <div class=\"p\" style=\"margin-top:2px;font-size:12px\">Warehouse associate, night shift</div>\n    <div style=\"font-size:11px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:#8d978f;margin-top:16px\">Overall score</div>\n    <div style=\"display:flex;align-items:baseline;gap:3px;margin-top:4px\"><span class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:52px;letter-spacing:-0.04em;line-height:1;color:#34e39c\">84</span><span style=\"font-size:16px;color:#8d978f\">/100</span></div>\n    <div style=\"margin-top:8px\"><span class=\"chip\" style=\"background:rgb(52 227 156 / 0.14);border-color:rgb(52 227 156 / 0.3);color:#a6f5cd\">Ranked #2 of 148</span></div>\n    <div style=\"font-size:11px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:#8d978f;margin-top:18px\">Pass or fail gates</div>\n    <div style=\"display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12.5px;color:#e8ebe8\"><span style=\"width:18px;height:18px;border-radius:99px;display:grid;place-items:center;background:rgb(52 227 156 / 0.16);color:#34e39c;flex:none\">{{icon:check:11}}</span>Available for overnight shifts</div>\n    <div style=\"display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12.5px;color:#e8ebe8\"><span style=\"width:18px;height:18px;border-radius:99px;display:grid;place-items:center;background:rgb(52 227 156 / 0.16);color:#34e39c;flex:none\">{{icon:check:11}}</span>Current forklift certification</div>\n    <div style=\"display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12.5px;color:#e8ebe8\"><span style=\"width:18px;height:18px;border-radius:99px;display:grid;place-items:center;background:rgb(52 227 156 / 0.16);color:#34e39c;flex:none\">{{icon:check:11}}</span>Reliable transportation</div>\n    <div style=\"display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12.5px;color:#e8ebe8\"><span style=\"width:18px;height:18px;border-radius:99px;display:grid;place-items:center;background:rgb(52 227 156 / 0.16);color:#34e39c;flex:none\">{{icon:check:11}}</span>Can start this week</div>\n  </div>\n  <div class=\"card\" style=\"padding:16px 18px\">\n    <div style=\"font-size:11px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--g600)\">Competency scores</div>\n    <div style=\"margin-top:12px\">\n  <div style=\"display:flex;align-items:baseline;gap:8px\"><span style=\"font-size:13.5px;font-weight:600;color:var(--ink)\">Safety awareness</span><span style=\"font-size:11px;color:var(--subtle)\">weight 35%</span><span class=\"num\" style=\"margin-left:auto;font-family:'Bricolage';font-weight:700;font-size:15px\">9/10</span></div>\n  <div style=\"margin-top:6px;height:8px;border-radius:99px;background:var(--paper-2);overflow:hidden\"><div style=\"width:90%;height:100%;border-radius:99px;background:linear-gradient(90deg,#0b9a61,#34e39c)\"></div></div>\n</div>\n    <div style=\"margin-top:12px\">\n  <div style=\"display:flex;align-items:baseline;gap:8px\"><span style=\"font-size:13.5px;font-weight:600;color:var(--ink)\">Reliability</span><span style=\"font-size:11px;color:var(--subtle)\">weight 30%</span><span class=\"num\" style=\"margin-left:auto;font-family:'Bricolage';font-weight:700;font-size:15px\">8/10</span></div>\n  <div style=\"margin-top:6px;height:8px;border-radius:99px;background:var(--paper-2);overflow:hidden\"><div style=\"width:80%;height:100%;border-radius:99px;background:linear-gradient(90deg,#0b9a61,#34e39c)\"></div></div>\n</div>\n    <div style=\"margin-top:12px\">\n  <div style=\"display:flex;align-items:baseline;gap:8px\"><span style=\"font-size:13.5px;font-weight:600;color:var(--ink)\">Equipment experience</span><span style=\"font-size:11px;color:var(--subtle)\">weight 20%</span><span class=\"num\" style=\"margin-left:auto;font-family:'Bricolage';font-weight:700;font-size:15px\">9/10</span></div>\n  <div style=\"margin-top:6px;height:8px;border-radius:99px;background:var(--paper-2);overflow:hidden\"><div style=\"width:90%;height:100%;border-radius:99px;background:linear-gradient(90deg,#0b9a61,#34e39c)\"></div></div>\n</div>\n    <div style=\"margin-top:12px\">\n  <div style=\"display:flex;align-items:baseline;gap:8px\"><span style=\"font-size:13.5px;font-weight:600;color:var(--ink)\">Teamwork</span><span style=\"font-size:11px;color:var(--subtle)\">weight 15%</span><span class=\"num\" style=\"margin-left:auto;font-family:'Bricolage';font-weight:700;font-size:15px\">7/10</span></div>\n  <div style=\"margin-top:6px;height:8px;border-radius:99px;background:var(--paper-2);overflow:hidden\"><div style=\"width:70%;height:100%;border-radius:99px;background:linear-gradient(90deg,#0b9a61,#34e39c)\"></div></div>\n</div>\n    <div style=\"font-size:11px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--g600);margin-top:18px\">Evidence: safety awareness</div>\n    <div style=\"margin-top:8px;padding:10px 12px;border-left:3px solid var(--g500);border-radius:4px 10px 10px 4px;background:var(--g50);font-size:12.5px;line-height:1.5;color:var(--ink)\">\n      <strong>Candidate said:</strong> \"A pallet was leaning in aisle 4. I blocked the aisle, told my lead, and we restacked it before anyone used it.\"<br>\n      <strong>Why 9/10:</strong> Names the hazard, the action taken and the outcome.\n    </div>\n  </div>\n</div>",
+      "alt": "Sample AI interview scorecard: 84/100, ranked 2 of 148, four gates passed and weighted competency scores of 9, 8, 9 and 7 out of 10 with evidence"
+    }
+  }
+}

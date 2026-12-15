@@ -1,0 +1,104 @@
+{
+  "post": "ai-screening-healthcare-fairness",
+  "graphics": {
+    "ai-screening-healthcare-fairness-cover": {
+      "template": "cover",
+      "title": "Can AI screen healthcare candidates fairly?",
+      "highlight": "fairly?",
+      "kicker": "Bias risks, testing methods and 2026 hiring rules explained.",
+      "motif": {
+        "type": "checklist",
+        "heading": "Fair screening checks",
+        "sub": "Healthcare screening",
+        "items": [
+          "Job-related criteria",
+          "Same questions for all",
+          "No proxies such as ZIP code",
+          "Accessible routes to apply",
+          "Outcomes tested by group",
+          "A person makes the decision"
+        ]
+      },
+      "pill": {
+        "text": "Four-fifths rule tested",
+        "tone": "mint",
+        "icon": "scale"
+      },
+      "alt": "Cover: can AI screen healthcare candidates fairly, with a checklist of six fairness checks from job-related criteria to a human decision"
+    },
+    "ai-screening-healthcare-fairness-1": {
+      "template": "stats",
+      "eyebrow": "Healthcare hiring",
+      "title": "Why healthcare hiring pressure is high",
+      "subtitle": "Registered nurse hiring and turnover in US acute care hospitals",
+      "items": [
+        {
+          "value": "78",
+          "label": "days to recruit an experienced RN"
+        },
+        {
+          "value": "8.6%",
+          "label": "RN vacancy",
+          "source": "Hospital average"
+        },
+        {
+          "value": "17.6%",
+          "label": "RN turnover",
+          "source": "Staff RNs, 2025"
+        },
+        {
+          "value": "$60,090",
+          "label": "per departure",
+          "source": "Bedside RN turnover cost",
+          "highlight": true
+        }
+      ],
+      "source": "Source: 2026 NSI National Health Care Retention & RN Staffing Report (US acute care hospitals)",
+      "alt": "Healthcare hiring pressure in four figures: 78 days to recruit an RN, 8.6% RN vacancy, 17.6% RN turnover and $60,090 per departure"
+    },
+    "ai-screening-healthcare-fairness-2": {
+      "template": "checklist",
+      "eyebrow": "Fairness checklist",
+      "title": "Six fairness checks for healthcare screening",
+      "tone": "number",
+      "columns": 2,
+      "items": [
+        {
+          "title": "Job-related criteria",
+          "body": "Every score traces to a duty, license or competency"
+        },
+        {
+          "title": "Same questions",
+          "body": "Candidates for one role get one structured set"
+        },
+        {
+          "title": "No proxies",
+          "body": "Review ZIP code, school, gaps and accent effects"
+        },
+        {
+          "title": "Accessible routes",
+          "body": "Voice, video or text, plus a human alternative"
+        },
+        {
+          "title": "Outcome testing",
+          "body": "Compare selection rates by group at every stage"
+        },
+        {
+          "title": "Human decision",
+          "body": "A named person reviews, overrides and signs off"
+        }
+      ],
+      "note": "A practical checklist, not a legal certification.",
+      "alt": "Six fairness checks for healthcare screening: job-related criteria, the same questions, no proxies, accessible routes, outcome testing and a human decision"
+    },
+    "ai-screening-healthcare-fairness-3": {
+      "template": "html",
+      "eyebrow": "Adverse impact test",
+      "title": "Four-fifths rule: a worked example",
+      "subtitle": "Share of each group that advances past one screening stage",
+      "html": "<div style=\"position:relative\">\n  <div style=\"position:absolute;left:186px;right:0;top:-6px;bottom:-30px;pointer-events:none;z-index:2\">\n    <div style=\"position:absolute;left:66.67%;top:0;bottom:24px;border-left:2px dashed var(--ink);z-index:2\"></div>\n    <div style=\"position:absolute;left:66.67%;bottom:0;transform:translateX(-50%);white-space:nowrap;font-size:11.5px;font-weight:650;color:var(--ink);background:#fff;padding:2px 8px;border-radius:99px;border:1px solid var(--line)\">80% of Group A = 40%</div>\n  </div>\n  <div style=\"display:flex;align-items:center;gap:16px;height:58px\">\n  <div style=\"width:170px;flex:none\"><div class=\"h\" style=\"font-size:16px\">Group A</div><div style=\"font-size:12px;color:var(--subtle);margin-top:3px\">100 applicants, 50 advance</div></div>\n  <div style=\"flex:1;position:relative;height:34px\">\n    <div style=\"position:absolute;left:0;top:0;height:34px;width:83.33%;border-radius:9px;background:linear-gradient(90deg,#0b9a61,#34e39c);box-shadow:0 8px 18px -10px rgb(11 154 97 / 0.7)\"></div>\n    <div class=\"num\" style=\"position:absolute;top:0;height:34px;display:flex;align-items:center;justify-content:flex-end;padding-right:12px;left:0;width:83.33%;font-family:'Bricolage';font-weight:700;font-size:19px;letter-spacing:-0.02em;color:#fff\">50%</div>\n  </div>\n</div>\n  <div style=\"height:10px\"></div>\n  <div style=\"display:flex;align-items:center;gap:16px;height:58px\">\n  <div style=\"width:170px;flex:none\"><div class=\"h\" style=\"font-size:16px\">Group B</div><div style=\"font-size:12px;color:var(--subtle);margin-top:3px\">80 applicants, 28 advance</div></div>\n  <div style=\"flex:1;position:relative;height:34px\">\n    <div style=\"position:absolute;left:0;top:0;height:34px;width:58.33%;border-radius:9px;background:linear-gradient(90deg,#f0a63a,#fbcf7e);box-shadow:0 8px 18px -10px rgb(240 166 58 / 0.7)\"></div>\n    <div class=\"num\" style=\"position:absolute;top:0;height:34px;display:flex;align-items:center;justify-content:flex-end;padding-right:12px;left:0;width:58.33%;font-family:'Bricolage';font-weight:700;font-size:19px;letter-spacing:-0.02em;color:#3b2604\">35%</div>\n  </div>\n</div>\n</div>\n<div class=\"card warn\" style=\"margin-top:46px;display:flex;align-items:center;gap:14px;padding:14px 16px\">\n  <div class=\"badge gold\">{{icon:scale:16}}</div>\n  <div style=\"flex:1\"><div class=\"h num\" style=\"font-size:17px\">35 ÷ 50 = 0.70, below 0.80</div><div class=\"p\" style=\"margin-top:3px\">Group B's rate is under four-fifths of Group A's, so investigate this stage.</div></div>\n  <span class=\"chip gold\">Investigate</span>\n</div>",
+      "source": "Hypothetical numbers. A rule of thumb under 29 CFR 1607.4(D), not a verdict either way.",
+      "alt": "Worked four-fifths rule example: Group B advances at 35% against Group A's 50%, a ratio of 0.70, below 0.80, so the stage needs a closer look"
+    }
+  }
+}

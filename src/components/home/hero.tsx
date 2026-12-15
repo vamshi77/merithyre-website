@@ -1,4 +1,4 @@
-import { RefreshCw, ShieldCheck, UsersRound } from "lucide-react";
+import { Blocks, ShieldCheck, UsersRound } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button";
 import { Swash } from "@/components/ui/swash";
 import { Stats } from "@/components/sections/stats";
@@ -6,7 +6,7 @@ import { site } from "@/content/site";
 import { DemoStage } from "./demo-stage";
 
 const badges = [
-  { icon: RefreshCw, text: "Bullhorn & Greenhouse sync" },
+  { icon: Blocks, text: "Works with any tool" },
   { icon: ShieldCheck, text: "Built for NYC LL144" },
   { icon: UsersRound, text: "Founded by recruiters" },
 ];

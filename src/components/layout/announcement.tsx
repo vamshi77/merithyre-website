@@ -8,7 +8,7 @@ const items: { text: string; href?: string }[] = [
   },
   { text: "Plans from $99/month. No contract." },
   { text: "Live in under a day." },
-  { text: "Two-way sync with Bullhorn, Greenhouse and Tellent." },
+  { text: "Works with any ATS, CRM or HRIS you already use." },
   { text: "Built by recruiters with 20 years in staffing." },
 ];
 

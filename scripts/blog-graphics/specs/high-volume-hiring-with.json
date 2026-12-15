@@ -1,0 +1,112 @@
+{
+  "post": "high-volume-hiring-with-ai-interviews-complete-guide",
+  "graphics": {
+    "high-volume-hiring-with-cover": {
+      "template": "cover",
+      "title": "High-volume hiring with AI interviews",
+      "highlight": "AI interviews",
+      "kicker": "Interview every applicant by voice, video or text. Your recruiter approves the shortlist.",
+      "motif": {
+        "type": "steps",
+        "sub": "AI interview flow",
+        "heading": "From applicants to a shortlist",
+        "items": [
+          {
+            "label": "Hundreds apply",
+            "icon": "users"
+          },
+          {
+            "label": "Instant AI invite",
+            "icon": "send"
+          },
+          {
+            "label": "Voice, video or text",
+            "icon": "mic"
+          },
+          {
+            "label": "Scored and ranked by fit",
+            "icon": "list-ordered"
+          },
+          {
+            "label": "Recruiter approves",
+            "icon": "user-check"
+          }
+        ]
+      },
+      "pill": {
+        "text": "Nothing advances without approval",
+        "tone": "mint",
+        "icon": "shield-check"
+      },
+      "alt": "Cover: high-volume hiring with AI interviews, a five-step flow from hundreds of applicants to an instant invite, any-hour interviews, ranking and recruiter approval"
+    },
+    "high-volume-hiring-with-1": {
+      "template": "compare",
+      "eyebrow": "Before and after",
+      "title": "Cut the wait without losing the human decision",
+      "panels": [
+        {
+          "name": "Before",
+          "tagline": "Manual first round",
+          "icon": "hourglass",
+          "items": [
+            "Applications wait for a free recruiter hour",
+            "Phone screens booked around shifts",
+            "Same basic questions asked again and again",
+            "Strong candidates drift to faster employers"
+          ]
+        },
+        {
+          "name": "With MeritHyre AI",
+          "tagline": "AI interviews the first round",
+          "logo": true,
+          "highlight": true,
+          "items": [
+            "Interview invite goes out in minutes",
+            "Interview runs when the candidate is free",
+            "Same questions, same scoring anchors",
+            "Recruiter reviews a ranked report"
+          ]
+        }
+      ],
+      "vs": true,
+      "alt": "Before and after: applications waiting for a recruiter and phone screens around shifts, against invites in minutes, any-hour interviews and a ranked report"
+    },
+    "high-volume-hiring-with-2": {
+      "template": "steps",
+      "eyebrow": "Measure time-to-hire",
+      "title": "Where AI interviews act",
+      "subtitle": "Track these four dates on a few roles before and after.",
+      "items": [
+        {
+          "title": "Application received",
+          "body": "Candidate applies",
+          "icon": "file-text"
+        },
+        {
+          "title": "First interview completed",
+          "body": "AI interview by voice, video or text",
+          "icon": "mic",
+          "highlight": true
+        },
+        {
+          "title": "Shortlist approved",
+          "body": "Recruiter approves the ranked list",
+          "icon": "user-check",
+          "highlight": true
+        },
+        {
+          "title": "Candidate submitted",
+          "body": "Sent to the client",
+          "icon": "send"
+        }
+      ],
+      "bracket": {
+        "from": 1,
+        "to": 3,
+        "label": "The gap between dates 1 and 3 is where the first round lives"
+      },
+      "alt": "Four dates to track time-to-hire: application received, first interview completed, shortlist approved and candidate submitted; AI interviews act between dates 1 and 3"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "post": "high-volume-hiring-how-to-screen-500-applicants-without-burning-out-your-recruiters",
+  "graphics": {
+    "high-volume-hiring-how-cover": {
+      "template": "cover",
+      "title": "Screen 500 applicants without burning out",
+      "highlight": "burning out",
+      "kicker": "Screen in layers so people review the right candidates.",
+      "motif": {
+        "type": "bars",
+        "sub": "Illustrative funnel, one role",
+        "heading": "From 500 to 5",
+        "items": [
+          {
+            "label": "Applications in",
+            "value": 500
+          },
+          {
+            "label": "Knockout check",
+            "value": 200,
+            "display": "~200"
+          },
+          {
+            "label": "Structured screen",
+            "value": 50,
+            "display": "~50"
+          },
+          {
+            "label": "Shortlist review",
+            "value": 15,
+            "display": "~15",
+            "highlight": true
+          },
+          {
+            "label": "Interviews",
+            "value": 5,
+            "display": "~5",
+            "highlight": true
+          }
+        ]
+      },
+      "pill": {
+        "text": "500 resumes = 16+ hours of reading",
+        "tone": "gold",
+        "icon": "hourglass"
+      },
+      "alt": "Cover: Screen 500 applicants without burning out, with an illustrative funnel from 500 applications to about 200, 50, 15 and 5 interviews"
+    }
+  }
+}

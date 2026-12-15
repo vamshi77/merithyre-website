@@ -1,0 +1,288 @@
+{
+  "post": "cost-per-hire-for-nurses-where-ai-interviewing-saves-the-most-money",
+  "graphics": {
+    "cost-per-hire-for-cover": {
+      "template": "cover",
+      "title": "Cost per hire for nurses: where AI saves most",
+      "highlight": "where AI saves most",
+      "kicker": "Where nurse hiring dollars leak, and where AI interviewing recovers them.",
+      "motif": {
+        "type": "bars",
+        "heading": "Recruiter screening cost",
+        "sub": "Illustrative, 100 RN applicants",
+        "items": [
+          {
+            "label": "Manual phone screens",
+            "value": 2250,
+            "display": "$2,250"
+          },
+          {
+            "label": "AI report review",
+            "value": 150,
+            "display": "$150",
+            "highlight": true
+          }
+        ]
+      },
+      "pill": {
+        "text": "About $2,100 saved per 100 applicants",
+        "tone": "gold",
+        "icon": "piggy-bank"
+      },
+      "alt": "Cover: nurse cost per hire and where AI saves the most, with an illustrative $2,250 manual screening cost against $150 for AI interview review"
+    },
+    "cost-per-hire-for-1": {
+      "template": "donut",
+      "eyebrow": "Hypothetical data, for illustration",
+      "title": "Anatomy of nurse cost per hire",
+      "subtitle": "Where recruiting spend sits, and why it is only one line of the bill",
+      "palette": [
+        "#166534",
+        "#0b9a61",
+        "#34e39c",
+        "#a6f5cd",
+        "#f4ae45",
+        "#d9d5ca"
+      ],
+      "segments": [
+        {
+          "label": "Recruiter and coordinator time",
+          "value": 2550,
+          "display": "$2,550 (30%)"
+        },
+        {
+          "label": "Agency or contract fees",
+          "value": 1870,
+          "display": "$1,870 (22%)"
+        },
+        {
+          "label": "Advertising and job boards",
+          "value": 1530,
+          "display": "$1,530 (18%)"
+        },
+        {
+          "label": "Scheduling and no-shows",
+          "value": 1020,
+          "display": "$1,020 (12%)"
+        },
+        {
+          "label": "Sign-on and referral bonuses",
+          "value": 1020,
+          "display": "$1,020 (12%)"
+        },
+        {
+          "label": "Onboarding administration",
+          "value": 510,
+          "display": "$510 (6%)"
+        }
+      ],
+      "center": {
+        "value": "$8,500",
+        "label": "hypothetical cost\nper RN hire"
+      },
+      "aside": {
+        "title": "Verified benchmarks to compare against",
+        "items": [
+          {
+            "label": "Average cost per hire, all roles (SHRM)",
+            "value": "$4,700"
+          },
+          {
+            "label": "Cost of one bedside RN turnover (NSI)",
+            "value": "$60,090"
+          },
+          {
+            "label": "Time to recruit an experienced RN (NSI)",
+            "value": "78 days"
+          }
+        ]
+      },
+      "source": "Component mix is a hypothetical illustration, not measured data. Verified figures: SHRM benchmarking (all roles); NSI 2026 National Health Care Retention & RN Staffing Report.",
+      "alt": "Donut chart of a hypothetical $8,500 cost per RN hire, led by recruiter time at $2,550 (30%), beside benchmarks of $4,700, $60,090 and 78 days"
+    },
+    "cost-per-hire-for-2": {
+      "template": "steps",
+      "layout": "grid",
+      "columns": 3,
+      "eyebrow": "AI interview pipeline",
+      "title": "From application to ranked shortlist",
+      "subtitle": "The AI interview pipeline and the cost each stage removes",
+      "items": [
+        {
+          "icon": "file-user",
+          "title": "Application",
+          "body": "Nurse applies. The interview link goes out by text, WhatsApp or voice within minutes."
+        },
+        {
+          "icon": "smartphone",
+          "title": "AI interview",
+          "body": "Completed on a phone, at any hour, including after a night shift."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Gate questions",
+          "body": "Pass/fail: license status, compact eligibility, shift availability, specialty."
+        },
+        {
+          "icon": "list-checks",
+          "title": "Scoring",
+          "body": "Same structured questions for every candidate, scored against one scorecard."
+        },
+        {
+          "icon": "user-check",
+          "title": "Ranked shortlist",
+          "body": "Insight report with strengths and gaps. A recruiter reviews first.",
+          "highlight": true
+        },
+        {
+          "icon": "refresh-cw",
+          "title": "ATS sync",
+          "body": "Scores and reports sync to your ATS.",
+          "highlight": true
+        }
+      ],
+      "note": "**Human review before every advancement.** AI ranks and summarizes. People decide.",
+      "source": "Illustrative workflow for AI-assisted nurse screening. Features and channels vary by platform and configuration.",
+      "alt": "Six-stage AI nurse interview pipeline: application, AI interview, gate questions, scoring, ranked shortlist and ATS sync, with human review before every advancement"
+    },
+    "cost-per-hire-for-3": {
+      "template": "funnel",
+      "eyebrow": "Illustrative model, before platform cost",
+      "title": "Where the dollars leak",
+      "subtitle": "Recruiter screening time per 100 RN applicants",
+      "panels": [
+        {
+          "name": "Manual screening",
+          "icon": "phone",
+          "stages": [
+            {
+              "label": "Applicants",
+              "value": "100"
+            },
+            {
+              "label": "Phone screens",
+              "value": "100"
+            },
+            {
+              "label": "Each screen",
+              "value": "30 min"
+            },
+            {
+              "label": "Shortlist",
+              "value": "Manual"
+            }
+          ],
+          "result": "50 hours, about $2,250 at $45 an hour"
+        },
+        {
+          "name": "AI interviewing",
+          "logo": true,
+          "highlight": true,
+          "stages": [
+            {
+              "label": "Applicants",
+              "value": "100"
+            },
+            {
+              "label": "AI interviews",
+              "value": "100"
+            },
+            {
+              "label": "Gates, scoring",
+              "value": "Auto"
+            },
+            {
+              "label": "Reviewed",
+              "value": "Top 25"
+            }
+          ],
+          "result": "3.3 hours, about $150 at $45 an hour"
+        }
+      ],
+      "note": "**About 46 hours and $2,100 saved per 100 applicants**, before platform cost.",
+      "source": "Assumptions: 30 minutes per manual screen (including scheduling and no-shows), top 25 AI reports reviewed at 8 minutes each, $45 an hour loaded recruiter cost. Excludes platform fee.",
+      "alt": "Two funnels for 100 RN applicants: manual phone screening takes 50 hours and about $2,250, while reviewing 25 AI interview reports takes 3.3 hours and about $150"
+    },
+    "cost-per-hire-for-4": {
+      "template": "bars",
+      "eyebrow": "Qualitative ranking",
+      "title": "Where AI interviewing saves the most",
+      "subtitle": "Nurse hiring segments ranked by savings potential",
+      "max": 100,
+      "labelWidth": 230,
+      "valueWidth": 110,
+      "items": [
+        {
+          "label": "High-volume RN requisitions",
+          "value": 98,
+          "display": "High",
+          "highlight": true
+        },
+        {
+          "label": "Night and weekend shift roles",
+          "value": 95,
+          "display": "High",
+          "highlight": true
+        },
+        {
+          "label": "Per diem nurse pipelines",
+          "value": 92,
+          "display": "High",
+          "highlight": true
+        },
+        {
+          "label": "Travel nurse pipelines",
+          "value": 78,
+          "display": "Medium-high",
+          "highlight": true
+        },
+        {
+          "label": "LPN and CNA screening",
+          "value": 64,
+          "display": "Medium",
+          "tone": "gold"
+        },
+        {
+          "label": "Multi-hospital standardization",
+          "value": 58,
+          "display": "Medium",
+          "tone": "gold"
+        }
+      ],
+      "note": "**78 days:** average time to recruit an experienced RN (NSI 2026, range 56 to 102 days).",
+      "source": "Ranking is qualitative, based on where volume, shift timing and speed concentrate, not on measured savings. Time to recruit: NSI 2026 National Health Care Retention & RN Staffing Report.",
+      "alt": "Nurse hiring segments ranked by AI interviewing savings: high for high-volume RN, night and weekend, and per diem; medium-high for travel; medium for LPN, CNA and multi-hospital"
+    },
+    "cost-per-hire-for-5": {
+      "template": "checklist",
+      "eyebrow": "Compliance",
+      "title": "Five safeguards for compliant AI nurse screening",
+      "subtitle": "Confirm these before launching AI interviews",
+      "columns": 1,
+      "items": [
+        {
+          "title": "Explainable scoring",
+          "body": "Every ranking has a visible reason a recruiter can read."
+        },
+        {
+          "title": "Human review on every advancement",
+          "body": "AI ranks and summarizes. People decide."
+        },
+        {
+          "title": "Audit trail",
+          "body": "A record of what was asked, how it was scored and who reviewed it."
+        },
+        {
+          "title": "ADA accommodations",
+          "body": "Voice, video and text options so candidates choose what works."
+        },
+        {
+          "title": "Bias audits",
+          "body": "Regular adverse impact testing, with notice to candidates where required."
+        }
+      ],
+      "source": "Not legal advice. Review your configuration with counsel against EEOC guidance and applicable state and local laws.",
+      "alt": "Five safeguards to confirm before AI nurse screening: explainable scoring, human review on every advancement, an audit trail, ADA accommodations and bias audits"
+    }
+  }
+}

@@ -125,16 +125,19 @@ function GateVisual() {
 }
 
 function SyncVisual() {
+  const kinds = ["ATS", "CRM", "HRIS", "Job boards", "Calendar", "+ more"];
   return (
     <div aria-hidden className="relative flex items-center justify-between gap-4 rounded-2xl bg-white/[0.04] px-5 py-6">
       <LogoMark size={44} />
       <div className="relative h-px flex-1 overflow-hidden bg-white/15">
         <span className="animate-beam absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-white to-transparent" />
       </div>
-      <ul className="space-y-1.5 font-display text-[15px] font-semibold tracking-[-0.02em] text-white/60 transition-colors duration-300 group-hover:text-white">
-        <li>Bullhorn</li>
-        <li>Greenhouse</li>
-        <li>Tellent</li>
+      <ul className="grid grid-cols-2 gap-1.5 text-[12px] font-medium">
+        {kinds.map((k) => (
+          <li key={k} className="rounded-full border border-white/12 px-2.5 py-1 text-center text-white/65 transition-colors duration-300 group-hover:border-mh-400/40 group-hover:text-white">
+            {k}
+          </li>
+        ))}
       </ul>
     </div>
   );
@@ -175,7 +178,7 @@ export function Features() {
             <GateVisual />
           </Card>
           <Card className="reveal flex flex-col justify-between gap-8 p-6 sm:p-8">
-            <CardText kicker="Integrations" title="Keep your ATS" body="Two-way sync with Bullhorn, Greenhouse and Tellent, or run standalone." />
+            <CardText kicker="Integrations" title="Works with any tool" body="Connects to the ATS, CRM and HRIS you already use, or runs standalone." />
             <SyncVisual />
           </Card>
         </div>

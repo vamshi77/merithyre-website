@@ -1,0 +1,46 @@
+{
+  "post": "how-to-write-job-descriptions-that-attract-the-right-candidates-and-pass-ai-screening",
+  "graphics": {
+    "job-descriptions-cover": {
+      "template": "cover",
+      "title": "Job descriptions that attract the right candidates",
+      "highlight": "right candidates",
+      "kicker": "Write for people first, then make it clear for AI screening.",
+      "motif": {
+        "type": "scorecard",
+        "sub": "Job post check",
+        "meta": "Before you publish",
+        "heading": "Ready to post?",
+        "items": [
+          {
+            "label": "Title people search for",
+            "value": "Pass"
+          },
+          {
+            "label": "Clear opening",
+            "value": "Pass"
+          },
+          {
+            "label": "Requirements ranked",
+            "value": "Pass"
+          },
+          {
+            "label": "Pay range listed",
+            "value": "Missing",
+            "good": false
+          },
+          {
+            "label": "Plain, inclusive language",
+            "value": "Pass"
+          }
+        ]
+      },
+      "pill": {
+        "text": "Write for people first",
+        "tone": "glass",
+        "icon": "pen-line"
+      },
+      "alt": "Cover: Job descriptions that attract the right candidates, with a job post check that passes title, opening, requirements and language but flags missing pay"
+    }
+  }
+}

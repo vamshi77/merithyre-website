@@ -1,0 +1,27 @@
+{
+  "post": "why-ai-native-beats-ai-powered-the-architecture-difference-that-changes-everything-2",
+  "graphics": {
+    "ai-native-beats-ai-powered-cover": {
+      "template": "cover",
+      "title": "Why AI-native beats AI-powered",
+      "highlight": "AI-powered",
+      "kicker": "The architecture difference that changes everything.",
+      "motif": {
+        "type": "stack",
+        "layers": [
+          "Recruiter decides",
+          "Instant report",
+          "AI interview",
+          "Auto screening",
+          "Continuous sourcing"
+        ]
+      },
+      "pill": {
+        "text": "60% of the workday needs no recruiter",
+        "tone": "gold",
+        "icon": "clock"
+      },
+      "alt": "Cover: Why AI-native beats AI-powered, with a stack where AI runs sourcing, screening, interviews and reports so the recruiter makes the decision"
+    }
+  }
+}

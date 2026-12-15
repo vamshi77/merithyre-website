@@ -1,0 +1,23 @@
+{
+  "post": "best-ai-hiring-tools-in-2027-how-to-choose-the-right-automation-platform-for-your-team",
+  "graphics": {
+    "best-ai-hiring-tools-cover": {
+      "template": "cover",
+      "title": "Best AI hiring tools in 2027",
+      "highlight": "in 2027",
+      "kicker": "How to choose the right automation platform for your team.",
+      "motif": {
+        "type": "chat",
+        "sub": "Buyer's guide",
+        "question": "Which AI hiring tool should we pick?",
+        "answer": "Name your bottleneck first. Then price it at your real volume, pilot it with real candidates and check compliance."
+      },
+      "pill": {
+        "text": "73% of recruiters already use AI",
+        "tone": "gold",
+        "icon": "users"
+      },
+      "alt": "Cover: Best AI hiring tools in 2027, with an assistant chat advising buyers to name the bottleneck, price at real volume, pilot and check compliance"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "post": "automate-hiring-without-losing-the-human-touch-30-day-plan",
+  "graphics": {
+    "automate-hiring-without-losing-cover": {
+      "template": "cover",
+      "title": "Automate hiring without losing the human touch",
+      "highlight": "human touch",
+      "kicker": "Automate the logistics. Keep people on the judgment calls.",
+      "motif": {
+        "type": "steps",
+        "sub": "30-day plan",
+        "heading": "One fix per week",
+        "items": [
+          {
+            "label": "Audit messages",
+            "icon": "search"
+          },
+          {
+            "label": "Rewrite templates",
+            "icon": "pen-line"
+          },
+          {
+            "label": "Close the loops",
+            "icon": "message-circle"
+          },
+          {
+            "label": "Measure and adjust",
+            "icon": "heart-handshake"
+          }
+        ]
+      },
+      "pill": {
+        "text": "81% want someone to contact",
+        "tone": "glass",
+        "icon": "message-square"
+      },
+      "alt": "Cover: Automate hiring without losing the human touch, with a 30-day plan to audit, rewrite, close loops and measure candidate experience"
+    }
+  }
+}

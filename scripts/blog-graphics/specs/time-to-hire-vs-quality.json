@@ -1,0 +1,28 @@
+{
+  "post": "time-to-hire-vs-quality-of-hire-which-metric-should-you-actually-track",
+  "graphics": {
+    "time-to-hire-vs-quality-cover": {
+      "template": "cover",
+      "title": "Time-to-hire vs quality-of-hire",
+      "highlight": "quality-of-hire",
+      "kicker": "Quality is the goal. Speed is the guardrail.",
+      "motif": {
+        "type": "stat",
+        "sub": "Quality-of-hire",
+        "value": "3 to 12",
+        "label": "months to read quality for one hire. Time-to-hire: weekly.",
+        "items": [
+          "Manager rating at 90 days",
+          "Retention at 6 and 12 months",
+          "First-year performance"
+        ]
+      },
+      "pill": {
+        "text": "Track both metrics",
+        "tone": "mint",
+        "icon": "gauge"
+      },
+      "alt": "Cover: Time-to-hire vs quality-of-hire, noting quality takes 3 to 12 months per hire to measure, through manager ratings, retention and performance"
+    }
+  }
+}

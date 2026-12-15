@@ -1,0 +1,28 @@
+{
+  "post": "prove-your-ai-recruiting-roi-kpis-charts-hidden-costs",
+  "graphics": {
+    "prove-your-ai-recruiting-cover": {
+      "template": "cover",
+      "title": "Prove your AI recruiting ROI",
+      "highlight": "recruiting ROI",
+      "kicker": "KPIs, charts and the hidden costs finance will ask about.",
+      "motif": {
+        "type": "stat",
+        "sub": "Worked example, first year",
+        "value": "267%",
+        "label": "ROI for 30 hires a year on a $99/month tool",
+        "items": [
+          "$21,750 in benefits",
+          "$5,928 in total costs",
+          "Pays back in month two"
+        ]
+      },
+      "pill": {
+        "text": "Baseline first, then measure",
+        "tone": "gold",
+        "icon": "chart-line"
+      },
+      "alt": "Cover: Prove your AI recruiting ROI, with a worked example showing 267% first-year ROI from $21,750 in benefits against $5,928 in total costs"
+    }
+  }
+}

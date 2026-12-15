@@ -122,7 +122,7 @@ export default function AboutPage() {
             <ArrowRight aria-hidden className="mx-auto size-5 rotate-90 text-mh-400 sm:rotate-0" />
             <div className="flex-1 rounded-2xl border border-white/10 bg-white/[0.02] p-5 text-center transition-[translate,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-white/25 hover:bg-white/[0.04]">
               <p className="text-xs text-subtle">Your ATS</p>
-              <p className="mt-1.5 font-semibold text-fg">Bullhorn · Greenhouse · Tellent</p>
+              <p className="mt-1.5 font-semibold text-fg">Any ATS, CRM or HRIS</p>
             </div>
           </div>
         </div>

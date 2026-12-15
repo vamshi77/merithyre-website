@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { breadcrumbSchema, graph, webPageSchema } from "@/lib/schema";
 
 const description =
-  "Start a free MeritHyre trial with your work email. Verify it from the link we send and your trial is approved automatically. From $99/month after, no contract.";
+  "Try MeritHyre free for one month on up to 3 job orders. Sign up with your work email, verify it from the link we send, and your trial is approved automatically.";
 
 export const metadata: Metadata = pageMetadata({
   title: "Start a Free Trial",
@@ -24,7 +24,7 @@ const steps = [
   {
     icon: MousePointerClick,
     title: "Approved automatically",
-    body: "Your trial is approved the moment your email is verified. Run it on a real role.",
+    body: "Your trial is approved the moment your email is verified. Run it on up to 3 job orders for a month.",
   },
 ];
 
@@ -47,7 +47,7 @@ export default function StartFreeTrialPage() {
             See MeritHyre <Swash>in real time.</Swash>
           </>
         }
-        body="Start a free trial with your work email. Verify it from the link we send and your trial is approved automatically."
+        body="Free for one month on up to 3 of your job orders. Sign up with your work email, verify it from the link we send, and your trial is approved automatically."
       />
       <section className="relative px-5 pb-24 sm:px-6 sm:pb-32">
         <Glow color="teal" className="right-0 top-10 h-[520px] w-[720px]" />

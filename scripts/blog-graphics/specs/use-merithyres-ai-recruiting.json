@@ -1,0 +1,148 @@
+{
+  "post": "how-to-use-merithyres-ai-recruiting-assistant",
+  "graphics": {
+    "use-merithyres-ai-recruiting-cover": {
+      "template": "cover",
+      "title": "Ask your hiring data anything",
+      "highlight": "anything",
+      "kicker": "How to use MeritHyre's AI recruiting assistant, step by step.",
+      "motif": {
+        "type": "chat",
+        "question": "Which candidates scored highest on communication this month?",
+        "answer": "Top 3 by communication score:",
+        "rows": [
+          {
+            "name": "Candidate 1",
+            "score": 92
+          },
+          {
+            "name": "Candidate 2",
+            "score": 86
+          },
+          {
+            "name": "Candidate 3",
+            "score": 79
+          }
+        ]
+      },
+      "pill": {
+        "text": "Type it or say it",
+        "tone": "mint",
+        "icon": "mic"
+      },
+      "alt": "Cover: ask your hiring data anything, with the AI recruiting assistant ranking the top three candidates on communication at 92, 86 and 79"
+    },
+    "use-merithyres-ai-recruiting-1": {
+      "template": "table",
+      "eyebrow": "Manual search vs assistant",
+      "title": "Manual search vs the AI recruiting assistant",
+      "subtitle": "Same hiring question. Two very different ways to get the answer.",
+      "columns": [
+        "",
+        "Manual search and filters",
+        "MeritHyre AI recruiting assistant"
+      ],
+      "highlightColumn": 2,
+      "widths": [
+        "175px",
+        "36%",
+        "auto"
+      ],
+      "rows": [
+        [
+          "How you ask",
+          "Pick fields, set filters, sort columns",
+          "Type or say the question in plain English"
+        ],
+        [
+          "Combining criteria",
+          "One filter at a time",
+          "Skills, experience and location in one sentence"
+        ],
+        [
+          "Interview results",
+          "Open each candidate record",
+          "Scores and rankings returned with the list"
+        ],
+        [
+          "Campaign health",
+          "Build a report or count by hand",
+          "Ask \"How is the night shift CNA campaign doing?\""
+        ],
+        [
+          "Follow-up questions",
+          "Start over",
+          "Ask a follow-up in the same conversation"
+        ]
+      ],
+      "note": "Recruiters still review every shortlist.",
+      "alt": "Table comparing manual search and filters with MeritHyre's AI recruiting assistant on how you ask, combining criteria, interview results, campaign health and follow-ups"
+    },
+    "use-merithyres-ai-recruiting-2": {
+      "template": "html",
+      "eyebrow": "Six ways to use it",
+      "title": "Six ways to use MeritHyre's AI recruiting assistant",
+      "subtitle": "Type or speak a question. Get the answer from your own hiring data.",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:1fr 1fr\"><div class=\"card\" style=\"display:flex;flex-direction:column;gap:10px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:search:16}}</div><div class=\"h\" style=\"font-size:15px;flex:1\">Find candidates in plain English</div><span class=\"idx\">01</span></div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:9px 11px\"><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--subtle)\">Ask</div><div style=\"font-size:13px;line-height:1.4;color:var(--ink);margin-top:3px\">&ldquo;Find CDL Class A drivers with 3+ years within 30 miles of Dallas.&rdquo;</div></div><div style=\"display:flex;gap:8px;font-size:12.5px;line-height:1.45;color:var(--muted)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:corner-down-right:14}}</span><span><strong style=\"color:var(--g700)\">You get</strong> Matching candidates with location, experience and status.</span></div></div><div class=\"card\" style=\"display:flex;flex-direction:column;gap:10px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:activity:16}}</div><div class=\"h\" style=\"font-size:15px;flex:1\">Check campaign progress and dropout rates</div><span class=\"idx\">02</span></div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:9px 11px\"><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--subtle)\">Ask</div><div style=\"font-size:13px;line-height:1.4;color:var(--ink);margin-top:3px\">&ldquo;How is the night shift CNA campaign doing?&rdquo;</div></div><div style=\"display:flex;gap:8px;font-size:12.5px;line-height:1.45;color:var(--muted)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:corner-down-right:14}}</span><span><strong style=\"color:var(--g700)\">You get</strong> Invited, started, completed and dropped out, plus the dropout rate.</span></div></div><div class=\"card\" style=\"display:flex;flex-direction:column;gap:10px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:list-ordered:16}}</div><div class=\"h\" style=\"font-size:15px;flex:1\">View interview scores and rankings</div><span class=\"idx\">03</span></div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:9px 11px\"><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--subtle)\">Ask</div><div style=\"font-size:13px;line-height:1.4;color:var(--ink);margin-top:3px\">&ldquo;Top 10 leasing consultant candidates, ranked by score.&rdquo;</div></div><div style=\"display:flex;gap:8px;font-size:12.5px;line-height:1.45;color:var(--muted)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:corner-down-right:14}}</span><span><strong style=\"color:var(--g700)\">You get</strong> A ranked list with each overall interview score.</span></div></div><div class=\"card\" style=\"display:flex;flex-direction:column;gap:10px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:calendar-check:16}}</div><div class=\"h\" style=\"font-size:15px;flex:1\">Look up human-led interviews and feedback</div><span class=\"idx\">04</span></div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:9px 11px\"><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--subtle)\">Ask</div><div style=\"font-size:13px;line-height:1.4;color:var(--ink);margin-top:3px\">&ldquo;Which interviews this week still need feedback?&rdquo;</div></div><div style=\"display:flex;gap:8px;font-size:12.5px;line-height:1.45;color:var(--muted)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:corner-down-right:14}}</span><span><strong style=\"color:var(--g700)\">You get</strong> Upcoming human-led interviews and pending feedback.</span></div></div><div class=\"card\" style=\"display:flex;flex-direction:column;gap:10px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:file-text:16}}</div><div class=\"h\" style=\"font-size:15px;flex:1\">Browse templates, stages and questions</div><span class=\"idx\">05</span></div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:9px 11px\"><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--subtle)\">Ask</div><div style=\"font-size:13px;line-height:1.4;color:var(--ink);margin-top:3px\">&ldquo;What is in the Junior Java Developer template?&rdquo;</div></div><div style=\"display:flex;gap:8px;font-size:12.5px;line-height:1.45;color:var(--muted)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:corner-down-right:14}}</span><span><strong style=\"color:var(--g700)\">You get</strong> Each stage of the template and the questions in it.</span></div></div><div class=\"card\" style=\"display:flex;flex-direction:column;gap:10px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:mic:16}}</div><div class=\"h\" style=\"font-size:15px;flex:1\">Use voice input and saved history</div><span class=\"idx\">06</span></div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:9px 11px\"><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--subtle)\">Say it</div><div style=\"font-size:13px;line-height:1.4;color:var(--ink);margin-top:3px\">&ldquo;Show yesterday's warehouse shortlist again.&rdquo;</div></div><div style=\"display:flex;gap:8px;font-size:12.5px;line-height:1.45;color:var(--muted)\"><span style=\"color:var(--g600);margin-top:2px\">{{icon:corner-down-right:14}}</span><span><strong style=\"color:var(--g700)\">You get</strong> Your saved conversation, ready for a follow-up question.</span></div></div></div>",
+      "note": "The assistant reads your data. Recruiters make every call.",
+      "alt": "Six ways to use the AI recruiting assistant, each with a sample question: find candidates, check dropout rates, view scores, track feedback, browse templates and use voice"
+    },
+    "use-merithyres-ai-recruiting-3": {
+      "template": "steps",
+      "layout": "column",
+      "eyebrow": "Example workflow",
+      "title": "One job order, ==9 am to noon==",
+      "subtitle": "How a staffing recruiter fills a forklift order with the AI recruiting assistant",
+      "items": [
+        {
+          "title": "Job order arrives",
+          "body": "Client needs 3 forklift operators.",
+          "icon": "clipboard-list",
+          "tag": "9:00 am"
+        },
+        {
+          "title": "Ask the assistant",
+          "body": "Pre-screened forklift operators within 20 miles with a passing score.",
+          "icon": "message-square",
+          "tag": "Search"
+        },
+        {
+          "title": "Top 5 by score",
+          "body": "Ranked by AI interview score in one answer.",
+          "icon": "list-ordered",
+          "tag": "Rank"
+        },
+        {
+          "title": "Pending feedback",
+          "body": "Confirm no human-led interview feedback is still open.",
+          "icon": "calendar-check",
+          "tag": "Check"
+        },
+        {
+          "title": "Read the reports",
+          "body": "Open each interview report before deciding.",
+          "icon": "file-text",
+          "tag": "Review"
+        },
+        {
+          "title": "3 candidates submitted",
+          "body": "Recruiter-reviewed shortlist sent to the client.",
+          "icon": "send",
+          "tag": "12:00 pm",
+          "highlight": true
+        }
+      ],
+      "note": "Example workflow. Recruiters make every shortlisting decision.",
+      "alt": "Timeline of one forklift job order from 9:00 am to 12:00 pm: ask the assistant, rank the top 5, check feedback, read reports, then submit 3 candidates"
+    },
+    "use-merithyres-ai-recruiting-4": {
+      "template": "html",
+      "eyebrow": "Prompt library",
+      "title": "Everyday prompts for ==recruiters==",
+      "subtitle": "Copy these into the AI recruiting assistant. Swap in your own roles and places.",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:1fr 1fr\"><div class=\"card\" style=\"display:flex;flex-direction:column;gap:8px\"><div class=\"row\" style=\"align-items:center;gap:10px;margin-bottom:2px\"><div class=\"badge\">{{icon:briefcase:16}}</div><div class=\"h\">Staffing</div></div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:8px 11px;font-size:12.5px;line-height:1.4;color:var(--ink)\">&ldquo;Find forklift operators within 20 miles of Columbus who passed their AI interview.&rdquo;</div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:8px 11px;font-size:12.5px;line-height:1.4;color:var(--ink)\">&ldquo;Top 5 candidates for the Acme warehouse campaign, ranked by score.&rdquo;</div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:8px 11px;font-size:12.5px;line-height:1.4;color:var(--ink)\">&ldquo;Compare dropout rates across my active campaigns this month.&rdquo;</div></div><div class=\"card\" style=\"display:flex;flex-direction:column;gap:8px\"><div class=\"row\" style=\"align-items:center;gap:10px;margin-bottom:2px\"><div class=\"badge\">{{icon:stethoscope:16}}</div><div class=\"h\">Healthcare</div></div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:8px 11px;font-size:12.5px;line-height:1.4;color:var(--ink)\">&ldquo;How many night shift CNA candidates completed their interview this week?&rdquo;</div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:8px 11px;font-size:12.5px;line-height:1.4;color:var(--ink)\">&ldquo;Rank RN candidates for the ICU campaign by interview score.&rdquo;</div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:8px 11px;font-size:12.5px;line-height:1.4;color:var(--ink)\">&ldquo;Which nurse manager interviews are still waiting on feedback?&rdquo;</div></div><div class=\"card\" style=\"display:flex;flex-direction:column;gap:8px\"><div class=\"row\" style=\"align-items:center;gap:10px;margin-bottom:2px\"><div class=\"badge\">{{icon:building:16}}</div><div class=\"h\">Property management</div></div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:8px 11px;font-size:12.5px;line-height:1.4;color:var(--ink)\">&ldquo;Community manager candidates with 3+ years in multifamily near Phoenix.&rdquo;</div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:8px 11px;font-size:12.5px;line-height:1.4;color:var(--ink)\">&ldquo;What questions are in the Maintenance Technician template?&rdquo;</div></div><div class=\"card\" style=\"display:flex;flex-direction:column;gap:8px\"><div class=\"row\" style=\"align-items:center;gap:10px;margin-bottom:2px\"><div class=\"badge\">{{icon:clock:16}}</div><div class=\"h\">Hourly hiring</div></div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:8px 11px;font-size:12.5px;line-height:1.4;color:var(--ink)\">&ldquo;What is the dropout rate on the retail associate campaign?&rdquo;</div><div style=\"background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:8px 11px;font-size:12.5px;line-height:1.4;color:var(--ink)\">&ldquo;What human-led interviews are scheduled for tomorrow?&rdquo;</div></div></div><div class=\"card hi\" style=\"margin-top:12px;display:flex;gap:12px;align-items:center;padding:13px 16px\"><div class=\"badge dark\">{{icon:lightbulb:16}}</div><div style=\"font-size:13px;line-height:1.45;color:var(--muted)\"><strong style=\"color:var(--g700)\">Tip:</strong> ask one follow-up at a time. &ldquo;Now only the ones within 10 miles&rdquo; narrows a list faster than rewriting the question.</div></div>",
+      "note": "Type it or say it. Saved history lets you pick up later.",
+      "alt": "Everyday prompts for the AI recruiting assistant grouped by staffing, healthcare, property management and hourly hiring, plus a tip to ask one follow-up at a time"
+    }
+  }
+}

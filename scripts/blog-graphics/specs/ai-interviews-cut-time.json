@@ -1,0 +1,93 @@
+{
+  "post": "how-ai-interviews-cut-time-to-hire-for-healthcare-industries",
+  "graphics": {
+    "ai-interviews-cut-time-cover": {
+      "template": "cover",
+      "title": "How AI interviews cut healthcare time-to-hire",
+      "highlight": "time-to-hire",
+      "kicker": "Screening and the first interview are where AI interviews win back days.",
+      "motif": {
+        "type": "stat",
+        "sub": "NSI 2026",
+        "value": "78 days",
+        "label": "Average time to recruit an experienced RN",
+        "items": [
+          "Faster screening",
+          "Faster first interview"
+        ]
+      },
+      "pill": {
+        "text": "Interviews at any hour",
+        "tone": "gold",
+        "icon": "clock"
+      },
+      "alt": "Cover: how AI interviews cut time-to-hire in healthcare, with the 78-day average to recruit an experienced RN and AI speeding up screening and first interviews"
+    },
+    "ai-interviews-cut-time-1": {
+      "template": "compare",
+      "eyebrow": "Before and after",
+      "title": "Before and after AI interviews",
+      "panels": [
+        {
+          "name": "Without AI",
+          "tagline": "Recruiter-run first round",
+          "icon": "phone-off",
+          "items": [
+            "Phone tag to schedule",
+            "Different questions each time",
+            "Notes scattered across inboxes",
+            "Recruiter reviews every resume"
+          ]
+        },
+        {
+          "name": "With MeritHyre AI",
+          "tagline": "AI-run first round",
+          "logo": true,
+          "highlight": true,
+          "items": [
+            "Candidates interview any hour",
+            "Same questions for every candidate",
+            "Scored insights report per candidate",
+            "Ranked shortlist, recruiter approves"
+          ]
+        }
+      ],
+      "vs": true,
+      "note": "**AI handles the first round. People make the hiring decision.**",
+      "alt": "Before and after AI interviews: phone tag, varying questions and scattered notes give way to any-hour interviews, the same questions and a ranked shortlist"
+    },
+    "ai-interviews-cut-time-2": {
+      "template": "steps",
+      "eyebrow": "Measure your time-to-hire",
+      "title": "Track four dates",
+      "subtitle": "Compare the gaps between them before and after AI interviews.",
+      "items": [
+        {
+          "title": "Application received",
+          "body": "Candidate applies.",
+          "icon": "file-text"
+        },
+        {
+          "title": "AI interview completed",
+          "body": "Candidate finishes the interview.",
+          "icon": "mic",
+          "tag": "Days to interview",
+          "highlight": true
+        },
+        {
+          "title": "Recruiter approval",
+          "body": "Shortlist approved.",
+          "icon": "user-check",
+          "tag": "Days to approval"
+        },
+        {
+          "title": "Offer accepted",
+          "body": "Candidate says yes.",
+          "icon": "handshake",
+          "tag": "Days to offer"
+        }
+      ],
+      "alt": "Four dates that measure time-to-hire: application received, AI interview completed, recruiter approval and offer accepted, with days to interview, approval and offer"
+    }
+  }
+}

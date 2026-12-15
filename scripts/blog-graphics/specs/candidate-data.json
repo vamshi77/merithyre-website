@@ -1,0 +1,29 @@
+{
+  "post": "who-owns-candidate-data-in-ai-recruiting-contract-clauses-to-check",
+  "graphics": {
+    "candidate-data-cover": {
+      "template": "cover",
+      "title": "Who owns candidate data in AI recruiting?",
+      "highlight": "AI recruiting?",
+      "kicker": "Eight contract clauses to check before you sign a vendor.",
+      "motif": {
+        "type": "checklist",
+        "sub": "Contract clauses",
+        "heading": "Key clauses to check",
+        "items": [
+          "Ownership and license",
+          "Model training",
+          "Retention and deletion",
+          "Subprocessors and transfers",
+          "Exit and portability"
+        ]
+      },
+      "pill": {
+        "text": "Only 26% trust AI to be fair",
+        "tone": "gold",
+        "icon": "shield-alert"
+      },
+      "alt": "Cover: Who owns candidate data in AI recruiting, with a checklist of key contract clauses: ownership, model training, retention, subprocessors and exit"
+    }
+  }
+}

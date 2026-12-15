@@ -1,0 +1,29 @@
+{
+  "post": "nyc-local-law-144-compliance-checklist-for-ai-hiring-tools-2026",
+  "graphics": {
+    "nyc-local-law-144-cover": {
+      "template": "cover",
+      "title": "NYC Local Law 144 compliance checklist",
+      "highlight": "compliance checklist",
+      "kicker": "What employers owe when using AI hiring tools in 2026.",
+      "motif": {
+        "type": "checklist",
+        "sub": "Employer duties",
+        "heading": "Local Law 144 in five steps",
+        "items": [
+          "Map tools and NYC roles",
+          "Independent bias audit",
+          "Publish the audit summary",
+          "10 business-day notice",
+          "Data and accommodation"
+        ]
+      },
+      "pill": {
+        "text": "Fines of $500 to $1,500 per violation",
+        "tone": "gold",
+        "icon": "scale"
+      },
+      "alt": "Cover: NYC Local Law 144 compliance checklist covering tool mapping, bias audit, published summary, 10-day candidate notice, and fines of $500 to $1,500"
+    }
+  }
+}

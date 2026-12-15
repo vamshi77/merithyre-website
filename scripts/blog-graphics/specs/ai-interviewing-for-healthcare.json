@@ -1,0 +1,110 @@
+{
+  "post": "ai-interviewing-for-healthcare-hiring-complete-guide-2027",
+  "graphics": {
+    "ai-interviewing-for-healthcare-cover": {
+      "template": "cover",
+      "title": "AI interviewing for healthcare hiring",
+      "highlight": "healthcare hiring",
+      "kicker": "Complete guide (2027): formats, workflow, scoring and compliance.",
+      "motif": {
+        "type": "formats",
+        "sub": "AI interview, 24/7",
+        "heading": "The right format for each role",
+        "items": [
+          {
+            "icon": "mic",
+            "label": "Voice",
+            "sub": "CNAs, aides"
+          },
+          {
+            "icon": "video",
+            "label": "Video",
+            "sub": "RNs, therapists"
+          },
+          {
+            "icon": "message-square",
+            "label": "Text",
+            "sub": "Per diem staff"
+          }
+        ]
+      },
+      "pill": {
+        "text": "Every applicant interviewed within hours",
+        "tone": "gold",
+        "icon": "clock"
+      },
+      "alt": "Cover: AI interviewing for healthcare hiring, complete guide for 2027, matching voice to CNAs and aides, video to RNs and therapists and text to per diem staff"
+    },
+    "ai-interviewing-for-healthcare-1": {
+      "template": "html",
+      "eyebrow": "Healthcare hiring by the numbers",
+      "title": "Why the first interview round matters so much",
+      "subtitle": "US nurse and caregiver hiring in 2025 and 2026.",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card\" style=\"padding:18px 16px\"><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;letter-spacing:-0.035em;line-height:1;font-size:30px;color:var(--g700)\">78 days</div><div style=\"margin-top:10px;font-size:13px;line-height:1.4;font-weight:550\">Average time to recruit an experienced RN</div><div style=\"margin-top:6px;font-size:11px;color:var(--subtle)\">NSI 2026</div></div><div class=\"card\" style=\"padding:18px 16px\"><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;letter-spacing:-0.035em;line-height:1;font-size:30px;color:var(--g700)\">43</div><div style=\"margin-top:10px;font-size:13px;line-height:1.4;font-weight:550\">Unfilled RN positions at the average US hospital</div><div style=\"margin-top:6px;font-size:11px;color:var(--subtle)\">NSI 2026</div></div><div class=\"card\" style=\"padding:18px 16px\"><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;letter-spacing:-0.035em;line-height:1;font-size:30px;color:#b45309\">$60,090</div><div style=\"margin-top:10px;font-size:13px;line-height:1.4;font-weight:550\">Average cost of losing one bedside RN</div><div style=\"margin-top:6px;font-size:11px;color:var(--subtle)\">NSI 2026</div></div><div class=\"card\" style=\"padding:18px 16px\"><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;letter-spacing:-0.035em;line-height:1;font-size:30px;color:var(--g700)\">189,100</div><div style=\"margin-top:10px;font-size:13px;line-height:1.4;font-weight:550\">RN openings projected every year through 2034</div><div style=\"margin-top:6px;font-size:11px;color:var(--subtle)\">U.S. Bureau of Labor Statistics</div></div><div class=\"card\" style=\"padding:18px 16px\"><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;letter-spacing:-0.035em;line-height:1;font-size:30px;color:var(--g700)\">211,800</div><div style=\"margin-top:10px;font-size:13px;line-height:1.4;font-weight:550\">Nursing assistant and orderly openings projected every year</div><div style=\"margin-top:6px;font-size:11px;color:var(--subtle)\">U.S. Bureau of Labor Statistics</div></div><div class=\"card hi\" style=\"padding:16px 16px\"><div style=\"font-size:13px;font-weight:650\">Predicting job performance</div><div style=\"margin-top:12px;display:flex;align-items:center;gap:8px\"><div style=\"height:12px;width:84%;border-radius:6px;background:linear-gradient(90deg,#0b9a61,#34e39c)\"></div><span class=\"num\" style=\"font-family:'Bricolage';font-weight:700;letter-spacing:-0.035em;line-height:1;font-size:15px;color:var(--g700)\">.42</span></div><div style=\"font-size:11.5px;color:var(--muted);margin-top:3px\">Structured interviews</div><div style=\"margin-top:9px;display:flex;align-items:center;gap:8px\"><div style=\"height:12px;width:38%;border-radius:6px;background:#d9d5ca\"></div><span class=\"num\" style=\"font-family:'Bricolage';font-weight:700;letter-spacing:-0.035em;line-height:1;font-size:15px\">.19</span></div><div style=\"font-size:11.5px;color:var(--muted);margin-top:3px\">Unstructured interviews</div><div style=\"margin-top:8px;font-size:11px;color:var(--subtle)\">Sackett et al., 2022, via SIOP</div></div></div>",
+      "note": "Structured AI interviews bring the strongest predictor to every applicant, at any hour.",
+      "source": "Sources: NSI National Health Care Retention & RN Staffing Report 2026; U.S. Bureau of Labor Statistics; Sackett et al. (2022) via SIOP",
+      "alt": "Healthcare hiring stats: 78 days to recruit an RN, 43 unfilled RN posts per hospital, $60,090 per RN lost, 189,100 RN and 211,800 aide openings a year"
+    },
+    "ai-interviewing-for-healthcare-2": {
+      "template": "html",
+      "eyebrow": "AI interviewing for healthcare hiring",
+      "title": "Which AI interview format fits which healthcare role?",
+      "subtitle": "Match the format to how your applicants actually live and work.",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card\" style=\"display:flex;flex-direction:column;padding:18px 16px\"><div style=\"display:flex;align-items:center;gap:10px\"><div class=\"badge dark\" style=\"width:36px;height:36px;border-radius:12px\">{{icon:phone:18}}</div><div><div class=\"h\" style=\"font-size:18px\">Voice</div><div style=\"font-size:12px;color:var(--subtle);margin-top:2px\">By phone</div></div></div><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle);margin-top:12px\">Best for</div><div class=\"p\" style=\"margin-top:3px\">Fast screening, no stable internet needed</div><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle);margin-top:12px\">Candidate effort</div><div class=\"p\" style=\"margin-top:3px\">Low: one phone call, any time</div><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle);margin-top:12px\">Roles</div><div style=\"display:flex;flex-wrap:wrap;gap:5px;margin-top:6px\"><span class=\"chip\" style=\"height:22px;font-size:11px\">CNAs</span><span class=\"chip\" style=\"height:22px;font-size:11px\">Home health aides</span><span class=\"chip\" style=\"height:22px;font-size:11px\">Caregivers</span><span class=\"chip\" style=\"height:22px;font-size:11px\">Transporters</span></div></div><div class=\"card\" style=\"display:flex;flex-direction:column;padding:18px 16px\"><div style=\"display:flex;align-items:center;gap:10px\"><div class=\"badge dark\" style=\"width:36px;height:36px;border-radius:12px\">{{icon:video:18}}</div><div><div class=\"h\" style=\"font-size:18px\">Video</div><div style=\"font-size:12px;color:var(--subtle);margin-top:2px\">On camera</div></div></div><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle);margin-top:12px\">Best for</div><div class=\"p\" style=\"margin-top:3px\">Roles where communication and presence matter</div><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle);margin-top:12px\">Candidate effort</div><div class=\"p\" style=\"margin-top:3px\">Medium: camera and quiet space</div><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle);margin-top:12px\">Roles</div><div style=\"display:flex;flex-wrap:wrap;gap:5px;margin-top:6px\"><span class=\"chip\" style=\"height:22px;font-size:11px\">RNs</span><span class=\"chip\" style=\"height:22px;font-size:11px\">Therapists</span><span class=\"chip\" style=\"height:22px;font-size:11px\">Front desk</span><span class=\"chip\" style=\"height:22px;font-size:11px\">Patient-facing</span></div></div><div class=\"card\" style=\"display:flex;flex-direction:column;padding:18px 16px\"><div style=\"display:flex;align-items:center;gap:10px\"><div class=\"badge dark\" style=\"width:36px;height:36px;border-radius:12px\">{{icon:message-square:18}}</div><div><div class=\"h\" style=\"font-size:18px\">Text</div><div style=\"font-size:12px;color:var(--subtle);margin-top:2px\">SMS and WhatsApp</div></div></div><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle);margin-top:12px\">Best for</div><div class=\"p\" style=\"margin-top:3px\">Mobile-first applicants, quick knockout questions</div><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle);margin-top:12px\">Candidate effort</div><div class=\"p\" style=\"margin-top:3px\">Lowest: reply between shifts</div><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle);margin-top:12px\">Roles</div><div style=\"display:flex;flex-wrap:wrap;gap:5px;margin-top:6px\"><span class=\"chip\" style=\"height:22px;font-size:11px\">Per diem</span><span class=\"chip\" style=\"height:22px;font-size:11px\">Entry-level</span><span class=\"chip\" style=\"height:22px;font-size:11px\">High-volume</span></div></div></div>",
+      "note": "All three formats use the same structured scoring, so results stay comparable.",
+      "alt": "AI interview formats by healthcare role: voice for CNAs and home health aides, video for RNs and therapists, text and WhatsApp for per diem and high-volume roles"
+    },
+    "ai-interviewing-for-healthcare-3": {
+      "template": "timeline",
+      "eyebrow": "How to fill night shift CNA positions faster",
+      "title": "From 11 PM application to morning shortlist",
+      "subtitle": "A 24/7 AI interview means no candidate waits for business hours.",
+      "items": [
+        {
+          "time": "11:00 PM",
+          "title": "CNA applies after a shift",
+          "body": "The application link opens the AI interview right away, on any phone.",
+          "tag": "Candidate"
+        },
+        {
+          "time": "11:05 PM",
+          "title": "15-minute AI interview",
+          "body": "Role questions, real-time follow-ups, gate questions for shift and certification.",
+          "tag": "AI interviewer",
+          "highlight": true
+        },
+        {
+          "time": "11:20 PM",
+          "title": "Scored and ranked",
+          "body": "Same criteria for every candidate, with a strengths and gaps report.",
+          "tag": "MeritHyre AI",
+          "highlight": true
+        },
+        {
+          "time": "8:00 AM",
+          "title": "Recruiter reviews the shortlist",
+          "body": "Top candidates move forward. No voicemails to return.",
+          "tag": "Recruiter"
+        },
+        {
+          "time": "Same week",
+          "title": "Human-led interview",
+          "body": "A nurse manager from the Interviewer Pool makes the call.",
+          "tag": "Hiring manager"
+        }
+      ],
+      "note": "**AI handles the volume in steps 2 and 3. People make the decision in steps 4 and 5.**",
+      "source": "Times are illustrative of a typical after-hours applicant.",
+      "alt": "Night-shift CNA timeline: applies at 11 PM, AI interview at 11:05, scored and ranked by 11:20, recruiter review at 8 AM and a human-led interview the same week"
+    },
+    "ai-interviewing-for-healthcare-4": {
+      "template": "html",
+      "eyebrow": "Compliance, fairness and privacy",
+      "title": "What a compliant AI interview setup requires",
+      "subtitle": "A checklist for US healthcare employers.",
+      "html": "<div style=\"display:grid;grid-template-columns:1fr 1fr;gap:22px\"><div><div style=\"font-size:11.5px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle);margin-bottom:12px\">Your checklist</div><div style=\"display:grid;gap:13px\"><div style=\"display:flex;gap:11px;align-items:flex-start\"><div style=\"width:24px;height:24px;border-radius:8px;flex:none;display:grid;place-items:center;background:var(--g700);color:#fff;margin-top:1px\">{{icon:check:14}}</div><div><div class=\"h\" style=\"font-size:14.5px\">Candidate notice and consent</div><div class=\"p\" style=\"font-size:12px;margin-top:2px\">Say an AI interviewer is used, what it evaluates and how to request an alternative.</div></div></div><div style=\"display:flex;gap:11px;align-items:flex-start\"><div style=\"width:24px;height:24px;border-radius:8px;flex:none;display:grid;place-items:center;background:var(--g700);color:#fff;margin-top:1px\">{{icon:check:14}}</div><div><div class=\"h\" style=\"font-size:14.5px\">Bias audits</div><div class=\"p\" style=\"font-size:12px;margin-top:2px\">Test outcomes for adverse impact at least yearly and after template changes.</div></div></div><div style=\"display:flex;gap:11px;align-items:flex-start\"><div style=\"width:24px;height:24px;border-radius:8px;flex:none;display:grid;place-items:center;background:var(--g700);color:#fff;margin-top:1px\">{{icon:check:14}}</div><div><div class=\"h\" style=\"font-size:14.5px\">Explainable scores</div><div class=\"p\" style=\"font-size:12px;margin-top:2px\">Every score traces back to specific answers and criteria.</div></div></div><div style=\"display:flex;gap:11px;align-items:flex-start\"><div style=\"width:24px;height:24px;border-radius:8px;flex:none;display:grid;place-items:center;background:var(--g700);color:#fff;margin-top:1px\">{{icon:check:14}}</div><div><div class=\"h\" style=\"font-size:14.5px\">Human review</div><div class=\"p\" style=\"font-size:12px;margin-top:2px\">A person reviews results before anyone advances or is rejected.</div></div></div><div style=\"display:flex;gap:11px;align-items:flex-start\"><div style=\"width:24px;height:24px;border-radius:8px;flex:none;display:grid;place-items:center;background:var(--g700);color:#fff;margin-top:1px\">{{icon:check:14}}</div><div><div class=\"h\" style=\"font-size:14.5px\">Data security</div><div class=\"p\" style=\"font-size:12px;margin-top:2px\">Encryption, access controls, retention rules and clear data ownership.</div></div></div></div></div><div><div style=\"font-size:11.5px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--subtle);margin-bottom:12px\">Rules to know</div><div style=\"display:grid;gap:8px\"><div class=\"card\" style=\"padding:10px 12px;border-left:4px solid #0f1110;border-radius:10px\"><div style=\"font-size:13px;font-weight:650\">Federal: Title VII and ADA</div><div style=\"font-size:11.5px;line-height:1.4;color:var(--muted);margin-top:2px\">Apply to every hiring tool. Accommodations may mean an alternative format.</div></div><div class=\"card\" style=\"padding:10px 12px;border-left:4px solid #0b9a61;border-radius:10px\"><div style=\"font-size:13px;font-weight:650\">New York City: Local Law 144</div><div style=\"font-size:11.5px;line-height:1.4;color:var(--muted);margin-top:2px\">Annual bias audit, published summary, advance notice.</div></div><div class=\"card\" style=\"padding:10px 12px;border-left:4px solid #34e39c;border-radius:10px\"><div style=\"font-size:13px;font-weight:650\">Illinois: AI Video Interview Act</div><div style=\"font-size:11.5px;line-height:1.4;color:var(--muted);margin-top:2px\">Notice, explanation and consent before AI video analysis.</div></div><div class=\"card\" style=\"padding:10px 12px;border-left:4px solid #f4ae45;border-radius:10px\"><div style=\"font-size:13px;font-weight:650\">California: FEHA rules (Oct 2025)</div><div style=\"font-size:11.5px;line-height:1.4;color:var(--muted);margin-top:2px\">No discriminatory automated systems. Keep records 4 years.</div></div><div class=\"card\" style=\"padding:10px 12px;border-left:4px solid #c2410c;border-radius:10px\"><div style=\"font-size:13px;font-weight:650\">Colorado: SB 26-189 (Jan 2027)</div><div style=\"font-size:11.5px;line-height:1.4;color:var(--muted);margin-top:2px\">Pre-use notice, adverse action process, record retention.</div></div></div></div></div>",
+      "source": "General information, not legal advice. Review your setup with employment counsel.",
+      "alt": "Compliant AI interview checklist: notice and consent, bias audits, explainable scores, human review and data security, beside federal, NYC, Illinois, California and Colorado rules"
+    }
+  }
+}

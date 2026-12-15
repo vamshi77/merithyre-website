@@ -1,0 +1,45 @@
+{
+  "post": "structured-interview-scorecards_-templates-and-best-practices-guide",
+  "graphics": {
+    "interview-scorecards-cover": {
+      "template": "cover",
+      "title": "Structured interview scorecards",
+      "highlight": "interview scorecards",
+      "kicker": "Templates and best practices for consistent, defensible hiring.",
+      "motif": {
+        "type": "scorecard",
+        "sub": "Interview scorecard",
+        "meta": "Weight",
+        "heading": "Software engineer",
+        "items": [
+          {
+            "label": "Technical problem solving",
+            "value": "30%"
+          },
+          {
+            "label": "System design",
+            "value": "25%"
+          },
+          {
+            "label": "Ownership",
+            "value": "20%"
+          },
+          {
+            "label": "Collaboration",
+            "value": "15%"
+          },
+          {
+            "label": "Learning agility",
+            "value": "10%"
+          }
+        ]
+      },
+      "pill": {
+        "text": "Validity 0.42 vs 0.19 unstructured",
+        "tone": "mint",
+        "icon": "target"
+      },
+      "alt": "Cover: Structured interview scorecards, with a software engineer template weighting problem solving 30%, system design 25%, ownership 20%"
+    }
+  }
+}

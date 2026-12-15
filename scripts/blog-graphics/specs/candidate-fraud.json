@@ -1,0 +1,46 @@
+{
+  "post": "candidate-fraud-in-hiring-spot-fake-profiles-and-proxies",
+  "graphics": {
+    "candidate-fraud-cover": {
+      "template": "cover",
+      "title": "Spot fake profiles and proxy interviews",
+      "highlight": "proxy interviews",
+      "kicker": "Red flags to watch, and how transcripts build real evidence.",
+      "motif": {
+        "type": "bars",
+        "sub": "Checkr survey of US hiring managers",
+        "heading": "Fraud is reaching the interview",
+        "items": [
+          {
+            "label": "Suspected a proxy, 2026",
+            "value": 67,
+            "display": "67%",
+            "highlight": true
+          },
+          {
+            "label": "Suspected a proxy, 2025",
+            "value": 35,
+            "display": "35%"
+          },
+          {
+            "label": "Met a fake identity, 2026",
+            "value": 40,
+            "display": "40%",
+            "highlight": true
+          },
+          {
+            "label": "Met a fake identity, 2025",
+            "value": 31,
+            "display": "31%"
+          }
+        ]
+      },
+      "pill": {
+        "text": "Verify identity before the first call",
+        "tone": "gold",
+        "icon": "shield-check"
+      },
+      "alt": "Cover: Spot fake profiles and proxy interviews, with Checkr data: 67% of managers suspected a proxy in 2026, up from 35%, and 40% met a fake identity"
+    }
+  }
+}

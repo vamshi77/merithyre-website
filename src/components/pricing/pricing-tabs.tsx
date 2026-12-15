@@ -1,9 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { Check } from "lucide-react";
+import { BriefcaseBusiness, Check, Gift } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button";
-import { agencyPlan, inHousePlans, type Plan } from "@/content/pricing";
+import { agencyPlan, inHousePlans, trialPlan, type Plan } from "@/content/pricing";
 import { site } from "@/content/site";
 import { cn } from "@/lib/cn";
 
@@ -14,15 +14,14 @@ const tabs = [
 type TabId = (typeof tabs)[number]["id"];
 
 function PlanCard({ plan, dark }: { plan: Plan; dark?: boolean }) {
+  if (plan.trial) return <TrialCard plan={plan} />;
   return (
     <article
       className={cn(
         "relative flex flex-col rounded-[22px] border p-7 transition-[translate,border-color] duration-300 hover:-translate-y-1 hover:border-white/30 sm:p-8",
         plan.featured
           ? "border-white/30 bg-panel-2 shadow-[0_40px_90px_-50px_rgb(0_0_0/0.9)]"
-          : dark
-            ? "border-white/[0.14] bg-[#0e100f]/85 shadow-[0_40px_90px_-50px_rgb(0_0_0/0.9)] backdrop-blur-md"
-            : "border-white/[0.14] bg-[#0e100f]/85 shadow-[0_40px_90px_-50px_rgb(0_0_0/0.9)] backdrop-blur-md",
+          : "border-white/[0.14] bg-[#0e100f]/85 shadow-[0_40px_90px_-50px_rgb(0_0_0/0.9)] backdrop-blur-md",
       )}
     >
       {plan.tag && (
@@ -35,21 +34,72 @@ function PlanCard({ plan, dark }: { plan: Plan; dark?: boolean }) {
       </p>
       <p className="mt-4 min-h-[44px] text-[15px] leading-relaxed text-muted">{plan.blurb}</p>
       <ButtonLink
-        href={`${site.demoHref}&plan=${plan.segment}`}
+        href={plan.href ?? `${site.demoHref}&plan=${plan.segment}`}
         variant={plan.featured || dark ? "primary" : "secondary"}
         className="mt-6 w-full"
         arrow={plan.featured || dark}
       >
         {plan.cta}
       </ButtonLink>
-      <ul className="mt-8 space-y-3 border-t border-white/[0.07] pt-7">
-        {plan.features.map((f) => (
-          <li key={f} className="flex gap-3 text-[15px] leading-snug text-fg/90">
-            <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-mh-400" />
-            {f}
-          </li>
-        ))}
-      </ul>
+      <FeatureList features={plan.features} />
+    </article>
+  );
+}
+
+function FeatureList({ features, className }: { features: string[]; className?: string }) {
+  return (
+    <ul className={cn("mt-8 space-y-3 border-t border-white/[0.07] pt-7", className)}>
+      {features.map((f) => (
+        <li key={f} className="flex gap-3 text-[15px] leading-snug text-fg/90">
+          <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-mh-400" />
+          {f}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** The free trial: a lit card with three job-order slots, so "3 job orders" reads at a glance. */
+function TrialCard({ plan }: { plan: Plan }) {
+  return (
+    <article className="group relative flex flex-col rounded-[22px] border border-sun-300/40 p-7 shadow-[0_40px_90px_-50px_rgb(0_0_0/0.9)] transition-[translate,border-color] duration-300 hover:-translate-y-1 hover:border-sun-300/70 sm:p-8">
+      {plan.tag && (
+        <span className="absolute -top-3 left-7 z-10 rotate-[-3deg] rounded-md bg-sun-400 px-2.5 py-1 text-[11px] font-bold text-[#2a1a02]">{plan.tag}</span>
+      )}
+      <div aria-hidden className="bg-backdrop absolute inset-0 rounded-[22px] opacity-90" />
+      <div aria-hidden className="absolute inset-0 rounded-[22px] bg-[linear-gradient(180deg,rgb(9_9_10/0.35),rgb(9_9_10/0.82)_55%)]" />
+      <div className="relative flex flex-1 flex-col">
+        <h3 className="flex items-center gap-2 text-lg font-semibold tracking-[-0.02em] text-white">
+          <Gift aria-hidden className="size-[18px] text-sun-300" />
+          {plan.name}
+        </h3>
+        <p className="mt-5 flex items-baseline gap-1.5">
+          <span className="text-[52px] font-semibold leading-none tracking-[-0.05em] text-white">${plan.price}</span>
+          <span className="text-sm text-white/75">{plan.unit}</span>
+        </p>
+        <p className="mt-4 min-h-[44px] text-[15px] leading-relaxed text-white/80">{plan.blurb}</p>
+        <div aria-hidden className="mt-5 grid grid-cols-3 gap-2">
+          {[1, 2, 3].map((n) => (
+            <span
+              key={n}
+              className="flex flex-col gap-2 rounded-xl border border-white/15 bg-black/30 p-2.5 backdrop-blur-sm transition-colors duration-300 group-hover:border-mh-400/40"
+              style={{ transitionDelay: `${n * 60}ms` }}
+            >
+              <span className="flex items-center justify-between">
+                <BriefcaseBusiness className="size-3.5 text-mh-300" />
+                <span className="grid size-4 place-items-center rounded-full bg-mh-400 text-[#062012]">
+                  <Check className="size-2.5" strokeWidth={3.5} />
+                </span>
+              </span>
+              <span className="text-[11px] font-medium leading-tight text-white/85">Job order {n}</span>
+            </span>
+          ))}
+        </div>
+        <ButtonLink href={plan.href ?? site.trialHref} variant="primary" className="mt-6 w-full" arrow>
+          {plan.cta}
+        </ButtonLink>
+        <FeatureList features={plan.features} className="border-white/15" />
+      </div>
     </article>
   );
 }
@@ -59,7 +109,7 @@ function SeatCalculator() {
   const total = seats * agencyPlan.price;
   const pct = ((seats - 1) / 49) * 100;
   return (
-    <div className="flex flex-col rounded-[22px] border border-white/[0.14] bg-[#0e100f]/85 p-7 shadow-[0_40px_90px_-50px_rgb(0_0_0/0.9)] backdrop-blur-md sm:p-8">
+    <div className="flex flex-col rounded-[22px] border border-white/[0.14] bg-[#0e100f]/85 p-7 md:col-span-2 lg:col-span-1 shadow-[0_40px_90px_-50px_rgb(0_0_0/0.9)] backdrop-blur-md sm:p-8">
       <label htmlFor="seats" className="text-lg font-semibold tracking-[-0.02em] text-fg">
         How many recruiters on your desk?
       </label>
@@ -143,21 +193,22 @@ export function PricingTabs() {
       </div>
 
       <div id="panel-agency" role="tabpanel" aria-labelledby="tab-agency" hidden={tab !== "agency"} className="mt-12">
-        <div className="mx-auto grid max-w-[980px] grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
+        <div className="mx-auto grid max-w-[1180px] grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <PlanCard plan={trialPlan} />
           <PlanCard plan={agencyPlan} dark />
           <SeatCalculator />
         </div>
       </div>
 
       <div id="panel-inhouse" role="tabpanel" aria-labelledby="tab-inhouse" hidden={tab !== "inhouse"} className="mt-12">
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
-          {inHousePlans.map((p) => (
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
+          {[trialPlan, ...inHousePlans].map((p) => (
             <PlanCard key={p.name} plan={p} />
           ))}
         </div>
       </div>
 
-      <p className="mt-10 text-center text-sm text-subtle">Prices in USD · <span className="whitespace-nowrap">No per-role or per-hire fees</span> · <span className="whitespace-nowrap">No long-term contract</span></p>
+      <p className="mt-10 text-center text-sm text-subtle">Prices in USD · <span className="whitespace-nowrap">Free for 1 month on 3 job orders</span> · <span className="whitespace-nowrap">No per-role or per-hire fees</span> · <span className="whitespace-nowrap">No long-term contract</span></p>
     </div>
   );
 }

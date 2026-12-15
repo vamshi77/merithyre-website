@@ -1,0 +1,41 @@
+{
+  "post": "ai-resume-screening-vs-keyword-matching-which-wins",
+  "graphics": {
+    "ai-resume-screening-cover": {
+      "template": "cover",
+      "title": "AI resume screening vs keyword matching",
+      "highlight": "keyword matching",
+      "kicker": "Where each method wins, and why weights beat exact words.",
+      "motif": {
+        "type": "ranked",
+        "sub": "Weighted AI screen",
+        "meta": "SQL 30%",
+        "heading": "Senior data analyst",
+        "rows": [
+          {
+            "name": "Candidate A",
+            "score": 92
+          },
+          {
+            "name": "Candidate B",
+            "score": 88
+          },
+          {
+            "name": "Candidate C",
+            "score": 85
+          },
+          {
+            "name": "Candidate D",
+            "score": 71
+          }
+        ]
+      },
+      "pill": {
+        "text": "88% say qualified people get filtered out",
+        "tone": "glass",
+        "icon": "search-x"
+      },
+      "alt": "Cover: AI resume screening vs keyword matching, with a weighted shortlist for a senior data analyst scoring candidates 92, 88, 85 and 71"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "post": "ai-recruitment-automation-the-complete-guide-to-fixing-hiring-bottlenecks",
+  "graphics": {
+    "ai-recruitment-automation-cover": {
+      "template": "cover",
+      "title": "AI recruitment automation for hiring bottlenecks",
+      "highlight": "hiring bottlenecks",
+      "kicker": "Where hiring slows down, and how AI-native automation fixes it.",
+      "motif": {
+        "type": "steps",
+        "sub": "Seven steps, one pipeline",
+        "heading": "No hand-offs to wait on",
+        "items": [
+          {
+            "label": "Source and screen",
+            "icon": "search"
+          },
+          {
+            "label": "Rank and shortlist",
+            "icon": "list-ordered"
+          },
+          {
+            "label": "Schedule",
+            "icon": "calendar"
+          },
+          {
+            "label": "AI interview",
+            "icon": "mic"
+          },
+          {
+            "label": "Insights report",
+            "icon": "file-text"
+          }
+        ]
+      },
+      "pill": {
+        "text": "244 applications per job",
+        "tone": "gold",
+        "icon": "inbox"
+      },
+      "alt": "Cover: AI recruitment automation for hiring bottlenecks, with a seven-step pipeline from source, screen and rank to AI interview and insights report"
+    }
+  }
+}

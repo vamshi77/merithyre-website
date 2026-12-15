@@ -1,0 +1,89 @@
+{
+  "post": "structured-interview-questions-for-healthcare-roles",
+  "graphics": {
+    "structured-interview-questions-for-cover": {
+      "template": "cover",
+      "title": "Structured interview questions for healthcare roles",
+      "highlight": "healthcare roles",
+      "kicker": "Templates, samples and scoring you can edit for any role.",
+      "motif": {
+        "type": "scorecard",
+        "heading": "Night-shift RN",
+        "sub": "Structured interview",
+        "meta": "Sample",
+        "items": [
+          {
+            "label": "Gate: license active",
+            "value": "Pass"
+          },
+          {
+            "label": "Gate: nights open",
+            "value": "Pass"
+          },
+          {
+            "label": "Patient condition changes",
+            "value": "4/5"
+          },
+          {
+            "label": "End-of-night handoff",
+            "value": "5/5"
+          },
+          {
+            "label": "Recruiter review",
+            "value": "Pending",
+            "good": false
+          }
+        ]
+      },
+      "pill": {
+        "text": "Validity .42 vs .19 unstructured",
+        "tone": "gold",
+        "icon": "scale"
+      },
+      "alt": "Cover: structured interview questions for healthcare roles, with a sample night-shift RN scorecard showing two passed gates and scores of 4 and 5 out of 5"
+    },
+    "structured-interview-questions-for-1": {
+      "template": "cards",
+      "columns": 2,
+      "eyebrow": "The structure",
+      "title": "Four parts of a ==structured interview==",
+      "subtitle": "Same questions, same scoring, same evidence for every candidate.",
+      "items": [
+        {
+          "title": "Gate questions",
+          "body": "Pass or fail facts: license, shift, location, start date.",
+          "icon": "list-checks",
+          "tag": "Keep to 3 to 5"
+        },
+        {
+          "title": "Scored questions",
+          "body": "Open situations that show how someone handles the work.",
+          "icon": "message-square",
+          "tag": "Same for every candidate"
+        },
+        {
+          "title": "Anchored scoring",
+          "body": "Define what each of five levels looks like before you start.",
+          "icon": "gauge",
+          "tag": "Written first"
+        },
+        {
+          "title": "Recruiter review",
+          "body": "Read the report and transcript, then decide.",
+          "icon": "user-check",
+          "tag": "Human decision",
+          "highlight": true
+        }
+      ],
+      "alt": "The four parts of a structured interview: 3 to 5 gate questions, scored situation questions, five anchored scoring levels and a recruiter review"
+    },
+    "structured-interview-questions-for-2": {
+      "template": "html",
+      "eyebrow": "Sample questions",
+      "title": "One gate and one scored question ==per role==",
+      "subtitle": "Illustrations to adapt, not a fixed question bank.",
+      "html": "<div class=\"row\" style=\"gap:16px;margin-bottom:12px;font-size:12px;color:var(--subtle)\"><span style=\"display:inline-flex;align-items:center;gap:6px\"><span class=\"chip \" style=\"height:20px;font-size:10px;font-weight:650;letter-spacing:0.06em;text-transform:uppercase;padding:0 8px\">Gate</span> Pass or fail fact</span><span style=\"display:inline-flex;align-items:center;gap:6px\"><span class=\"chip g\" style=\"height:20px;font-size:10px;font-weight:650;letter-spacing:0.06em;text-transform:uppercase;padding:0 8px\">Scored</span> Rated on five anchored levels</span></div><div class=\"grid\" style=\"gap:10px\"><div class=\"card\" style=\"display:grid;grid-template-columns:168px 1fr 1.2fr;gap:16px;align-items:center;padding:14px 16px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:heart-handshake:16}}</div><div class=\"h\" style=\"font-size:15px\">CNA / care aide</div></div><div><span class=\"chip \" style=\"height:20px;font-size:10px;font-weight:650;letter-spacing:0.06em;text-transform:uppercase;padding:0 8px\">Gate</span><div style=\"font-size:13px;line-height:1.4;color:var(--muted);margin-top:6px\">Can you work the shifts on offer?</div></div><div style=\"border-left:1px dashed var(--line);padding-left:16px\"><span class=\"chip g\" style=\"height:20px;font-size:10px;font-weight:650;letter-spacing:0.06em;text-transform:uppercase;padding:0 8px\">Scored</span><div style=\"font-size:13px;line-height:1.4;color:var(--ink);margin-top:6px\">Tell us about a time a patient was upset and how you responded.</div></div></div><div class=\"card\" style=\"display:grid;grid-template-columns:168px 1fr 1.2fr;gap:16px;align-items:center;padding:14px 16px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:moon:16}}</div><div class=\"h\" style=\"font-size:15px\">Night-shift RN</div></div><div><span class=\"chip \" style=\"height:20px;font-size:10px;font-weight:650;letter-spacing:0.06em;text-transform:uppercase;padding:0 8px\">Gate</span><div style=\"font-size:13px;line-height:1.4;color:var(--muted);margin-top:6px\">Is your license active and are nights open?</div></div><div style=\"border-left:1px dashed var(--line);padding-left:16px\"><span class=\"chip g\" style=\"height:20px;font-size:10px;font-weight:650;letter-spacing:0.06em;text-transform:uppercase;padding:0 8px\">Scored</span><div style=\"font-size:13px;line-height:1.4;color:var(--ink);margin-top:6px\">A patient condition changes <span style=\"white-space:nowrap\">mid-shift.</span> What do you do first?</div></div></div><div class=\"card\" style=\"display:grid;grid-template-columns:168px 1fr 1.2fr;gap:16px;align-items:center;padding:14px 16px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:clipboard-list:16}}</div><div class=\"h\" style=\"font-size:15px\">Patient access</div></div><div><span class=\"chip \" style=\"height:20px;font-size:10px;font-weight:650;letter-spacing:0.06em;text-transform:uppercase;padding:0 8px\">Gate</span><div style=\"font-size:13px;line-height:1.4;color:var(--muted);margin-top:6px\">Are you available weekdays?</div></div><div style=\"border-left:1px dashed var(--line);padding-left:16px\"><span class=\"chip g\" style=\"height:20px;font-size:10px;font-weight:650;letter-spacing:0.06em;text-transform:uppercase;padding:0 8px\">Scored</span><div style=\"font-size:13px;line-height:1.4;color:var(--ink);margin-top:6px\">How do you stay accurate with a long line waiting?</div></div></div><div class=\"card\" style=\"display:grid;grid-template-columns:168px 1fr 1.2fr;gap:16px;align-items:center;padding:14px 16px\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\">{{icon:users:16}}</div><div class=\"h\" style=\"font-size:15px\">Nurse manager</div></div><div><span class=\"chip \" style=\"height:20px;font-size:10px;font-weight:650;letter-spacing:0.06em;text-transform:uppercase;padding:0 8px\">Gate</span><div style=\"font-size:13px;line-height:1.4;color:var(--muted);margin-top:6px\">Do you hold the required credentials?</div></div><div style=\"border-left:1px dashed var(--line);padding-left:16px\"><span class=\"chip g\" style=\"height:20px;font-size:10px;font-weight:650;letter-spacing:0.06em;text-transform:uppercase;padding:0 8px\">Scored</span><div style=\"font-size:13px;line-height:1.4;color:var(--ink);margin-top:6px\">Describe how you coached a team through a hard week.</div></div></div></div>",
+      "alt": "One gate question and one scored question each for a CNA, a night-shift RN, a patient access role and a nurse manager, such as license and nights for the RN"
+    }
+  }
+}

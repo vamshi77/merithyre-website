@@ -1,0 +1,164 @@
+{
+  "post": "converzai-vs-merithyreai",
+  "graphics": {
+    "converzai-vs-merithyreai-cover": {
+      "template": "cover",
+      "title": "ConverzAI vs MeritHyre AI: one format or three",
+      "highlight": "or three",
+      "kicker": "Voice-only screening against voice, video and text interviews.",
+      "motif": {
+        "type": "vs",
+        "a": "ConverzAI",
+        "aSub": "Voice-first screening calls, pricing after a demo",
+        "aIcon": "phone",
+        "b": "MeritHyre AI",
+        "bSub": "Voice, video or text, from $99/recruiter"
+      },
+      "pill": {
+        "text": "78% of candidates apply on mobile",
+        "tone": "glass",
+        "icon": "smartphone"
+      },
+      "alt": "Cover: ConverzAI vs MeritHyre AI, comparing ConverzAI's voice-first screening calls with MeritHyre's voice, video or text interviews"
+    },
+    "converzai-vs-merithyreai-1": {
+      "template": "compare",
+      "eyebrow": "Interview format",
+      "title": "ConverzAI vs MeritHyre AI: one interview format or three",
+      "subtitle": "How each platform runs the first-round interview",
+      "vs": true,
+      "panels": [
+        {
+          "name": "ConverzAI",
+          "tagline": "Voice-first screening",
+          "icon": "bot",
+          "icons": [
+            "phone"
+          ],
+          "items": [
+            "Calls, texts and emails lead to a call",
+            "The screening interview runs as a call"
+          ],
+          "footer": "One format: voice"
+        },
+        {
+          "name": "MeritHyre AI",
+          "tagline": "Voice, video or text interviews",
+          "logo": true,
+          "icons": [
+            "mic",
+            "video",
+            "message-square"
+          ],
+          "items": [
+            "Candidates pick a format they can finish",
+            "All three formats in one campaign"
+          ],
+          "footer": "Three formats: voice, video, text",
+          "highlight": true
+        }
+      ],
+      "alt": "Comparison: ConverzAI runs voice-first screening calls, while MeritHyre AI lets each candidate pick a voice, video or text interview"
+    },
+    "converzai-vs-merithyreai-2": {
+      "template": "bars",
+      "eyebrow": "Candidate channels",
+      "title": "Recruiting texts get opened 98% of the time, emails 20%",
+      "subtitle": "Share of candidates or messages, %",
+      "max": 100,
+      "ticks": [
+        0,
+        25,
+        50,
+        75,
+        100
+      ],
+      "tickFormat": "%",
+      "items": [
+        {
+          "label": "Recruiting texts opened",
+          "sub": "Jobvite Job Seeker Nation",
+          "value": 98,
+          "display": "98%",
+          "highlight": true
+        },
+        {
+          "label": "Recruiting emails opened",
+          "sub": "Jobvite Job Seeker Nation",
+          "value": 20,
+          "display": "20%",
+          "tone": "gold"
+        },
+        {
+          "label": "Candidates who apply on mobile",
+          "sub": "Indeed, via Phenom",
+          "value": 78,
+          "display": "78%"
+        },
+        {
+          "label": "Job seekers who want jobs by text",
+          "sub": "Nexxt, via HR Executive",
+          "value": 73,
+          "display": "73%"
+        },
+        {
+          "label": "Find recruiter texts acceptable",
+          "sub": "Software Advice, via Ideal",
+          "value": 66,
+          "display": "66%"
+        },
+        {
+          "label": "Comfortable with AI first questions",
+          "sub": "Allegis, via Ideal",
+          "value": 58,
+          "display": "58%"
+        }
+      ],
+      "source": "Sources: Jobvite, Indeed via Phenom, Nexxt via HR Executive, Software Advice and Allegis via Ideal",
+      "alt": "Bar chart: recruiting texts are opened 98% of the time against 20% for emails, 78% of candidates apply on mobile and 73% want jobs by text",
+      "labelWidth": 260
+    },
+    "converzai-vs-merithyreai-3": {
+      "template": "compare",
+      "eyebrow": "Pricing model",
+      "title": "MeritHyre publishes its price; ConverzAI quotes after a demo",
+      "subtitle": "Pricing model as listed on each vendor's site, December 2026",
+      "panels": [
+        {
+          "name": "ConverzAI",
+          "tagline": "Quote after a demo",
+          "icon": "lock",
+          "items": [
+            "Pricing not published",
+            "Demo required to get a quote",
+            "Outcome-based, pay-for-placement fees",
+            "Fees and minimums undisclosed"
+          ]
+        },
+        {
+          "name": "MeritHyre AI",
+          "tagline": "Published pricing",
+          "logo": true,
+          "items": [
+            "**$99 per recruiter per month** (Staffing)",
+            "$199/month SMB, $299/month Enterprise",
+            "Published on merithyre.ai/pricing",
+            "No contract required"
+          ],
+          "highlight": true
+        }
+      ],
+      "note": "**Example:** 5 recruiters x $99 = ==$495/month ($5,940/year)==, flat at any applicant volume.",
+      "source": "Sources: converzai.com, herohunt.ai, merithyre.ai/pricing",
+      "alt": "Pricing compared: ConverzAI quotes after a demo with undisclosed fees, while MeritHyre publishes $99 per recruiter per month, so 5 recruiters cost $495 a month"
+    },
+    "converzai-vs-merithyreai-4": {
+      "template": "html",
+      "eyebrow": "Decision framework",
+      "title": "Three steps pick the right AI interviewer for your agency",
+      "subtitle": "Start with your candidates, then let a pilot decide",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card\"><div class=\"row\" style=\"align-items:center;justify-content:space-between\"><div class=\"badge\">{{icon:users:16}}</div><span class=\"idx\">01</span></div><div class=\"h\" style=\"margin-top:12px\">Know your candidates</div><div class=\"p\">Mobile, hourly, shift work, or desk-based and reachable</div></div><div class=\"card\"><div class=\"row\" style=\"align-items:center;justify-content:space-between\"><div class=\"badge\">{{icon:wallet:16}}</div><span class=\"idx\">02</span></div><div class=\"h\" style=\"margin-top:12px\">Set your buying needs</div><div class=\"p\">Published price, fast setup, or enterprise case studies</div></div><div class=\"card\"><div class=\"row\" style=\"align-items:center;justify-content:space-between\"><div class=\"badge\">{{icon:flask-conical:16}}</div><span class=\"idx\">03</span></div><div class=\"h\" style=\"margin-top:12px\">Pilot for 30 days</div><div class=\"p\">Track completion, drop-off and time to submittal</div></div></div><div style=\"display:flex;align-items:center;gap:10px;margin:16px 0 14px;color:var(--g600);font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase\"><div style=\"flex:1;height:1px;background:var(--line)\"></div>{{icon:git-fork:15}}Results decide<div style=\"flex:1;height:1px;background:var(--line)\"></div></div><div class=\"grid\" style=\"grid-template-columns:1fr 1fr\"><div class=\"card hi\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge dark\">{{icon:check:16}}</div><div class=\"h\">Choose MeritHyre AI</div></div><div class=\"p\" style=\"margin-top:10px\">Mobile or shift-based applicants<br>Want published pricing and no contract</div></div><div class=\"card\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\" style=\"background:var(--paper);color:var(--muted);border-color:var(--line)\">{{icon:phone:16}}</div><div class=\"h\">Choose ConverzAI</div></div><div class=\"p\" style=\"margin-top:10px\">Candidates reliably take calls<br>Enterprise volume, custom contract</div></div></div>",
+      "alt": "Decision flow for choosing an AI interviewer: know your candidates, set your buying needs, pilot for 30 days, then choose MeritHyre AI or ConverzAI based on results"
+    }
+  }
+}

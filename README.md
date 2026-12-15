@@ -52,6 +52,7 @@ The 12 posts from the WordPress site were migrated into `src/content/blog/posts.
 table of contents, reading time) with their images converted to WebP in `public/blog/images/`.
 
 - **Re-import from WordPress:** `scripts/import-wordpress-posts.py` (requirements are listed at the top of the script).
+- **Blog covers and charts:** designed from data in `scripts/blog-graphics/specs/` and rendered with `node scripts/blog-graphics/render.mjs` (see `scripts/blog-graphics/README.md`). The import uses them in place of the WordPress images.
   Hand-made corrections live in the script's `EDITORIAL` and `RETOUCH` tables, so a re-import keeps them: a fixed title,
   two swapped charts, in-body calls to action pointed at the demo/pricing pages, and the "Read the Full Blog" button
   removed from the time-to-hire cover artwork.

@@ -1,0 +1,116 @@
+{
+  "post": "ai-interviews-shift-workers-healthcare",
+  "graphics": {
+    "ai-interviews-shift-workers-cover": {
+      "template": "cover",
+      "title": "24/7 AI interviews for night and weekend shifts",
+      "highlight": "weekend shifts",
+      "kicker": "How healthcare teams can screen candidates around their shifts.",
+      "motif": {
+        "type": "clock",
+        "time": "2:14",
+        "ampm": "AM",
+        "label": "RN interview",
+        "sub": "Completed after a shift"
+      },
+      "alt": "Cover: 24/7 AI interviews for night and weekend shift hiring, with a clock showing a night RN interview completed at 2:14 AM"
+    },
+    "ai-interviews-shift-workers-1": {
+      "template": "hours",
+      "eyebrow": "The scheduling gap",
+      "title": "One week: 168 hours, 40 of them in office hours",
+      "subtitle": "A recruiter working Monday to Friday, 9 to 5, covers less than a quarter of the week.",
+      "office": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "from": 9,
+        "to": 17
+      },
+      "legend": [
+        "Mon to Fri, 9 to 5: 40 hours (24%)",
+        "Everything else: 128 hours (76%)"
+      ],
+      "source": "Calendar arithmetic, assuming a 40-hour recruiter week.",
+      "alt": "Week grid showing that only 40 of 168 hours (24%) fall in Monday to Friday office hours, leaving 128 hours (76%) outside them"
+    },
+    "ai-interviews-shift-workers-2": {
+      "template": "stats",
+      "eyebrow": "Platform data",
+      "title": "When candidates take AI interviews",
+      "columns": 4,
+      "items": [
+        {
+          "value": "44%",
+          "label": "evenings and weekends",
+          "source": "Tengai, Sweden"
+        },
+        {
+          "value": "~15%",
+          "label": "at weekends",
+          "source": "Tengai, Sweden"
+        },
+        {
+          "value": "60.1%",
+          "label": "outside weekday office hours",
+          "source": "Flowmingo"
+        },
+        {
+          "value": "24%",
+          "label": "between 10 pm and 2 am",
+          "source": "Ribbon"
+        }
+      ],
+      "note": "Vendor platform data, 2025 to 2026, with different definitions and not healthcare-only. Do not average them.",
+      "source": "Sources: Tengai (20,291 interviews), Flowmingo (68,363 completed interviews), Ribbon via WIRED",
+      "alt": "Vendor figures on when candidates take AI interviews: 44% evenings and weekends and about 15% at weekends (Tengai), 60.1% outside 9 to 5 (Flowmingo), 24% from 10 pm to 2 am (Ribbon)"
+    },
+    "ai-interviews-shift-workers-3": {
+      "template": "steps",
+      "layout": "column",
+      "eyebrow": "How 24/7 AI interviews work",
+      "title": "From night-shift application to morning review",
+      "items": [
+        {
+          "icon": "user-plus",
+          "title": "Apply",
+          "body": "A nurse applies after a night shift ends."
+        },
+        {
+          "icon": "send",
+          "title": "Invite",
+          "body": "The interview link goes out without a calendar slot."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Gate questions",
+          "body": "License, certification and shift availability: pass or fail."
+        },
+        {
+          "icon": "mic",
+          "title": "AI interview",
+          "body": "Voice, video or text, at the time the candidate picks.",
+          "tag": "Any hour"
+        },
+        {
+          "icon": "file-text",
+          "title": "Report",
+          "body": "Transcript, competency scores, strengths and gaps."
+        },
+        {
+          "icon": "user-check",
+          "title": "Recruiter decides",
+          "body": "Reviews, then books the human conversation.",
+          "tag": "Office hours",
+          "highlight": true
+        }
+      ],
+      "note": "Illustrative workflow. A person approves every advance.",
+      "alt": "Six steps from a night-shift application to morning review: apply, invite, gate questions, AI interview at any hour, report, and the recruiter's decision"
+    }
+  }
+}
