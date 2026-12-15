@@ -13,7 +13,7 @@ const description =
   "Try MeritHyre free for one month on up to 3 job orders. Sign up with your work email, verify it from the link we send, and your trial is approved automatically.";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Start a Free Trial",
+  title: "Free Trial: AI Recruiting Software for 1 Month",
   description,
   path: "/start-free-trial/",
 });

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://merithyre.ai/</loc>
     <lastmod>2026-12-15</lastmod>
@@ -65,209 +65,319 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/alex-ai-vs-merithyre-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/hirevue-alternatives-why-staffing-agencies-look-at-merithyre-ai/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/hirevue-alternatives-why-staffing-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/hirevue-alternatives-why-staffing-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/hirevue-alternatives-why-staffing-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/hirevue-alternatives-why-staffing-3.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/converzai-vs-merithyreai/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/converzai-vs-merithyreai-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/converzai-vs-merithyreai-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/converzai-vs-merithyreai-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/converzai-vs-merithyreai-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/converzai-vs-merithyreai-4.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/how-to-use-merithyres-ai-recruiting-assistant/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/use-merithyres-ai-recruiting-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/use-merithyres-ai-recruiting-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/use-merithyres-ai-recruiting-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/use-merithyres-ai-recruiting-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/use-merithyres-ai-recruiting-4.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/structured-interview-questions-for-healthcare-roles/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/structured-interview-questions-for-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/structured-interview-questions-for-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/structured-interview-questions-for-2.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/how-to-reduce-healthcare-candidate-drop-off-with-ai/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/reduce-healthcare-candidate-drop-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/reduce-healthcare-candidate-drop-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/reduce-healthcare-candidate-drop-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/reduce-healthcare-candidate-drop-3.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/voice-vs-video-ai-interviews-for-healthcare-roles/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/voice-vs-video-ai-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/voice-vs-video-ai-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/voice-vs-video-ai-2.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/healthcare-hiring-metrics-that-ai-interviewing-improves/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/healthcare-hiring-metrics-that-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/healthcare-hiring-metrics-that-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/healthcare-hiring-metrics-that-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/healthcare-hiring-metrics-that-3.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/heymilo-vs-merithyre-ai-pricing-comparison/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/heymilo-vs-merithyre-ai-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/heymilo-vs-merithyre-ai-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/heymilo-vs-merithyre-ai-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/heymilo-vs-merithyre-ai-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/heymilo-vs-merithyre-ai-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/heymilo-vs-merithyre-ai-5.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/cost-per-hire-for-nurses-where-ai-interviewing-saves-the-most-money/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/cost-per-hire-for-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/cost-per-hire-for-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/cost-per-hire-for-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/cost-per-hire-for-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/cost-per-hire-for-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/cost-per-hire-for-5.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/ai-interviews-shift-workers-healthcare/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviews-shift-workers-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviews-shift-workers-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviews-shift-workers-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviews-shift-workers-3.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/ai-screening-healthcare-fairness/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-screening-healthcare-fairness-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-screening-healthcare-fairness-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-screening-healthcare-fairness-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-screening-healthcare-fairness-3.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/ai-candidate-screening-for-healthcare-how-it-works/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-candidate-screening-for-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-candidate-screening-for-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-candidate-screening-for-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-candidate-screening-for-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-candidate-screening-for-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-candidate-screening-for-5.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/best-ai-recruiting-software-for-healthcare-in-2026/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/best-ai-recruiting-software-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/best-ai-recruiting-software-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/best-ai-recruiting-software-2.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/what-is-an-ai-interviewer-and-how-does-it-work-voice-video-and-text-explained/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviewer-and-how-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviewer-and-how-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviewer-and-how-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviewer-and-how-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviewer-and-how-4.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/hiring-tool-for-staffing-agencies-the-2027-tech-stack-from-ats-to-ai-interviews/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/hiring-tool-for-staffing-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/hiring-tool-for-staffing-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/hiring-tool-for-staffing-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/hiring-tool-for-staffing-3.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/high-volume-hiring-with-ai-interviews-complete-guide/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/high-volume-hiring-with-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/high-volume-hiring-with-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/high-volume-hiring-with-2.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/how-ai-interviews-cut-time-to-hire-for-healthcare-industries/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviews-cut-time-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviews-cut-time-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviews-cut-time-2.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/best-ai-hiring-tools-in-2027-how-to-choose-the-right-automation-platform-for-your-team/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/best-ai-hiring-tools-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/best-ai-hiring-tools-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/images/best-ai-hiring-tools-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/images/best-ai-hiring-tools-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/images/best-ai-hiring-tools-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/images/best-ai-hiring-tools-5.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/images/best-ai-hiring-tools-6.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/images/best-ai-hiring-tools-7.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/images/best-ai-hiring-tools-8.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/images/best-ai-hiring-tools-9.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/images/best-ai-hiring-tools-10.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/ai-interviewing-for-healthcare-hiring-complete-guide-2027/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviewing-for-healthcare-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviewing-for-healthcare-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviewing-for-healthcare-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviewing-for-healthcare-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-interviewing-for-healthcare-4.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/automate-hiring-without-losing-the-human-touch-30-day-plan/</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/automate-hiring-without-losing-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/high-volume-hiring-how-to-screen-500-applicants-without-burning-out-your-recruiters/</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/high-volume-hiring-how-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/how-to-write-job-descriptions-that-attract-the-right-candidates-and-pass-ai-screening/</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/job-descriptions-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/prove-your-ai-recruiting-roi-kpis-charts-hidden-costs/</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/prove-your-ai-recruiting-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/time-to-hire-vs-quality-of-hire-which-metric-should-you-actually-track/</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/time-to-hire-vs-quality-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/candidate-fraud-in-hiring-spot-fake-profiles-and-proxies/</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/candidate-fraud-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/ai-resume-screening-vs-keyword-matching-which-wins/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-resume-screening-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/who-owns-candidate-data-in-ai-recruiting-contract-clauses-to-check/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/candidate-data-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/structured-interview-scorecards_-templates-and-best-practices-guide/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/interview-scorecards-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/ai-recruitment-automation-the-complete-guide-to-fixing-hiring-bottlenecks/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-recruitment-automation-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/nyc-local-law-144-compliance-checklist-for-ai-hiring-tools-2026/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/nyc-local-law-144-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/ai-native-vs-bolt-on-ai-recruiting-whats-actually-different/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-native-vs-bolt-on-cover.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/from-job-order-to-ranked-shortlist-the-ai-native-staffing-workflow-us-agencies-are-adopting/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/job-order-to-shortlist-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/job-order-to-shortlist-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/job-order-to-shortlist-2.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/every-recruiter-has-felt-it-you-fill-the-role-and-three-months-later-youre-starting-the-exact-same-search-from-zero/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/search-from-zero-cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/search-from-zero-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/search-from-zero-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/search-from-zero-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/search-from-zero-1.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://merithyre.ai/blog/why-ai-native-beats-ai-powered-the-architecture-difference-that-changes-everything-2/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://merithyre.ai/blog/graphics/ai-native-beats-ai-powered-cover.webp</image:loc></image:image>
   </url>
 </urlset>

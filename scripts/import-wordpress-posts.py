@@ -63,7 +63,7 @@ import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, parse_qsl, urlencode, urlsplit
 
 try:
     from bs4 import BeautifulSoup, Comment, NavigableString, Tag
@@ -274,12 +274,55 @@ COPY = {
 # Editorial fixes applied after conversion. Every "replace" pair is an exact substring
 # of the converted body and must match exactly once (the import fails otherwise), so a
 # fix can never silently stop applying after the source changes.
+# Search titles (<title> and share cards). Kept to 60 characters so results don't truncate;
+# the on-page headline stays the full title.
+SEO_TITLES = {
+    'alex-ai-vs-merithyre-for-healthcare-and-nursing-hiring': 'Alex AI vs MeritHyre for Nurse Hiring (2026 Comparison)',
+    'hirevue-alternatives-why-staffing-agencies-look-at-merithyre-ai': 'HireVue Alternatives for Staffing Agencies | MeritHyre',
+    'converzai-vs-merithyreai': 'ConverzAI vs MeritHyre AI: Voice-Only or Voice, Video, Text',
+    'how-to-use-merithyres-ai-recruiting-assistant': "How to Use MeritHyre's AI Recruiting Assistant",
+    'structured-interview-questions-for-healthcare-roles': 'Structured Interview Questions for Healthcare Roles',
+    'how-to-reduce-healthcare-candidate-drop-off-with-ai': 'Reduce Healthcare Candidate Drop-Off With AI | MeritHyre',
+    'voice-vs-video-ai-interviews-for-healthcare-roles': 'Voice vs Video AI Interviews for Healthcare Roles',
+    'healthcare-hiring-metrics-that-ai-interviewing-improves': '6 Healthcare Hiring Metrics AI Interviewing Improves',
+    'heymilo-vs-merithyre-ai-pricing-comparison': 'HeyMilo vs MeritHyre AI: Pricing Comparison (2026)',
+    'cost-per-hire-for-nurses-where-ai-interviewing-saves-the-most-money': 'Cost per Hire for Nurses: Where AI Saves the Most',
+    'ai-interviews-shift-workers-healthcare': '24/7 AI Interviews for Night and Weekend Shift Hiring',
+    'ai-screening-healthcare-fairness': 'Can AI Screen Healthcare Candidates Fairly? 2026 Guide',
+    'ai-candidate-screening-for-healthcare-how-it-works': 'AI Candidate Screening for Healthcare: How It Works',
+    'best-ai-recruiting-software-for-healthcare-in-2026': 'Best AI Recruiting Software for Healthcare (2026)',
+    'what-is-an-ai-interviewer-and-how-does-it-work-voice-video-and-text-explained': 'What Is an AI Interviewer? Voice, Video and Text Explained',
+    'hiring-tool-for-staffing-agencies-the-2027-tech-stack-from-ats-to-ai-interviews': 'Staffing Agency Tech Stack 2027: ATS to AI Interviews',
+    'high-volume-hiring-with-ai-interviews-complete-guide': 'High-Volume Hiring With AI Interviews: Complete Guide',
+    'how-ai-interviews-cut-time-to-hire-for-healthcare-industries': 'How AI Interviews Cut Healthcare Time-to-Hire | MeritHyre',
+    'best-ai-hiring-tools-in-2027-how-to-choose-the-right-automation-platform-for-your-team': 'Best AI Hiring Tools in 2027: How to Choose | MeritHyre',
+    'ai-interviewing-for-healthcare-hiring-complete-guide-2027': 'AI Interviewing for Healthcare Hiring: 2027 Guide',
+    'automate-hiring-without-losing-the-human-touch-30-day-plan': 'Automate Hiring Without Losing the Human Touch',
+    'high-volume-hiring-how-to-screen-500-applicants-without-burning-out-your-recruiters': 'How to Screen 500 Applicants Without Recruiter Burnout',
+    'how-to-write-job-descriptions-that-attract-the-right-candidates-and-pass-ai-screening': 'How to Write Job Descriptions That Pass AI Screening',
+    'prove-your-ai-recruiting-roi-kpis-charts-hidden-costs': 'Prove Your AI Recruiting ROI: KPIs and Hidden Costs',
+    'time-to-hire-vs-quality-of-hire-which-metric-should-you-actually-track': 'Time-to-Hire vs Quality-of-Hire: Which to Track?',
+    'candidate-fraud-in-hiring-spot-fake-profiles-and-proxies': 'Candidate Fraud: Spot Fake Profiles and Proxy Interviews',
+    'ai-resume-screening-vs-keyword-matching-which-wins': 'AI Resume Screening vs Keyword Matching | MeritHyre',
+    'who-owns-candidate-data-in-ai-recruiting-contract-clauses-to-check': 'Who Owns Candidate Data in AI Recruiting? 8 Clauses',
+    'structured-interview-scorecards_-templates-and-best-practices-guide': 'Structured Interview Scorecards: Templates and Tips',
+    'ai-recruitment-automation-the-complete-guide-to-fixing-hiring-bottlenecks': 'AI Recruitment Automation: Fix Hiring Bottlenecks',
+    'nyc-local-law-144-compliance-checklist-for-ai-hiring-tools-2026': 'NYC Local Law 144 Compliance Checklist (2026)',
+    'ai-native-vs-bolt-on-ai-recruiting-whats-actually-different': "AI-Native vs Bolt-On AI Recruiting: What's Different?",
+    'from-job-order-to-ranked-shortlist-the-ai-native-staffing-workflow-us-agencies-are-adopting': 'From Job Order to Ranked Shortlist: AI Staffing Workflow',
+    'every-recruiter-has-felt-it-you-fill-the-role-and-three-months-later-youre-starting-the-exact-same-search-from-zero': 'Why Every Hiring Search Restarts From Zero | MeritHyre',
+    'why-ai-native-beats-ai-powered-the-architecture-difference-that-changes-everything-2': 'Why AI-Native Beats AI-Powered Recruiting | MeritHyre',
+}
+
+
 EDITORIAL = {
     "ai-recruitment-automation-the-complete-guide-to-fixing-hiring-bottlenecks": {
         # The WordPress title is missing the colon the on-page headline has.
         "title": "AI Recruitment Automation: The Complete Guide to Fixing Hiring Bottlenecks",
     },
     "every-recruiter-has-felt-it-you-fill-the-role-and-three-months-later-youre-starting-the-exact-same-search-from-zero": {
+        # The WordPress title is the article's first sentence, not a headline.
+        "title": "Why Every Hiring Search Restarts From Zero (and How to Stop It)",
         # In the WordPress source, charts 1 and 4 sit next to each other's text.
         "swap_images": [("search-from-zero-1", "search-from-zero-4")],
     },
@@ -830,7 +873,10 @@ def rewrite_href(ctx: Context, slug: str, href: str) -> str | None:
     path = parts.path or "/"
     segments = [s for s in path.split("/") if s]
     fragment = f"#{parts.fragment}" if parts.fragment else ""
-    query = f"?{parts.query}" if parts.query else ""
+    # UTM tags on links between our own pages split the page into duplicate URLs and
+    # overwrite the visitor's real traffic source, so internal links drop them.
+    kept = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if not k.lower().startswith("utm_")]
+    query = f"?{urlencode(kept)}" if kept else ""
     if not path.endswith("/") and not (segments and "." in segments[-1]):
         path += "/"
 
@@ -1592,6 +1638,9 @@ def convert_post(ctx: Context, post: dict) -> dict:
         description, excerpt = auto_copy(first_paragraphs, 120, 160), auto_copy(first_paragraphs, 100, 220)
         ctx.warn(slug, "description/excerpt generated automatically; add hand-written copy to COPY")
     title, body, toc = apply_editorial(slug, title, body, toc)
+    seo_title = SEO_TITLES.get(slug, title)
+    if len(seo_title) > 60:
+        ctx.warn(slug, f"search title is {len(seo_title)} chars (want <= 60); add one to SEO_TITLES")
     body, routed = route_ctas(body)
     # Designed graphics carry their own source line, so drop the WordPress
     # caption paragraph that repeated it ("Sources: ...", "Infographic 2: ...").
@@ -1614,6 +1663,7 @@ def convert_post(ctx: Context, post: dict) -> dict:
     return {
         "slug": slug,
         "title": title,
+        "seoTitle": seo_title,
         "description": description,
         "excerpt": excerpt,
         "date": post["date"][:10],

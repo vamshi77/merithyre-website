@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { abs, breadcrumbSchema, graph, organizationId, webPageSchema } from "@/lib/schema";
 
 const description =
-  "Practical guides on AI recruiting, structured interviews, NYC Local Law 144 compliance and staffing workflows, from a team that ran a staffing agency for 20 years.";
+  "Practical guides on AI recruiting, structured interviews, NYC Local Law 144 and staffing workflows, from a team that ran a staffing agency for 20 years.";
 
 export const metadata: Metadata = pageMetadata({
   title: "Blog: AI Recruiting Guides and Hiring Insights",

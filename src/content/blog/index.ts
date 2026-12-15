@@ -7,6 +7,8 @@ import postsData from "./posts.json";
 export type BlogPost = {
   slug: string;
   title: string;
+  /** <title> for search results, at most 60 characters (SEO_TITLES in the importer). */
+  seoTitle: string;
   description: string;
   excerpt: string;
   date: string; // YYYY-MM-DD
@@ -20,7 +22,7 @@ export type BlogPost = {
 };
 
 /** Card-sized view of a post (no body), safe to pass to client components. */
-export type PostSummary = Omit<BlogPost, "html" | "toc">;
+export type PostSummary = Omit<BlogPost, "html" | "toc" | "seoTitle">;
 
 export const posts: BlogPost[] = (postsData as BlogPost[]).slice().sort((a, b) => b.date.localeCompare(a.date));
 

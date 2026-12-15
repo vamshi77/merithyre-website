@@ -7,6 +7,8 @@ import { cn } from "@/lib/cn";
 
 /** Blog card. `feature` = the large horizontal card used for the latest post. */
 export function PostCard({ post, feature, className }: { post: PostSummary; feature?: boolean; className?: string }) {
+  // The feature card sits above the "All articles" heading, so it is a section of its own.
+  const Heading = feature ? "h2" : "h3";
   return (
     <article
       className={cn(
@@ -49,7 +51,7 @@ export function PostCard({ post, feature, className }: { post: PostSummary; feat
       </div>
       <div className={cn("flex flex-1 flex-col", feature ? "p-7 sm:p-10" : "p-6")}>
         <p className="text-[13px] font-medium text-mh-300">{post.category}</p>
-        <h3
+        <Heading
           className={cn(
             "mt-3 font-display font-semibold tracking-[-0.02em] text-fg transition-colors duration-300 group-hover:text-white",
             feature ? "text-[clamp(1.6rem,2.6vw,2.2rem)] leading-[1.12]" : "text-[19px] leading-snug",
@@ -58,7 +60,7 @@ export function PostCard({ post, feature, className }: { post: PostSummary; feat
           <Link href={`/blog/${post.slug}/`} className="after:absolute after:inset-0 focus-visible:outline-none">
             {post.title}
           </Link>
-        </h3>
+        </Heading>
         <p className={cn("mt-3 leading-relaxed text-muted", feature ? "text-[16.5px]" : "line-clamp-3 text-[15px]")}>{post.excerpt}</p>
         <div className="mt-auto flex items-center justify-between gap-4 pt-6 text-[13px] text-subtle">
           <span className="flex items-center gap-3">

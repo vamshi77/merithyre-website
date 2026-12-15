@@ -12,7 +12,7 @@
   --color-panel-2: #16181b;
   --color-fg: #f3f2ee;
   --color-muted: #a9aaa6;
-  --color-subtle: #76786f;
+  --color-subtle: #86887f; /* 4.5:1+ on the dark card backgrounds (WCAG AA) */
   --color-line: rgb(255 255 255 / 0.09);
   --color-line-strong: rgb(255 255 255 / 0.16);
 
@@ -35,7 +35,7 @@
   --color-paper-2: #e9e6dd;
   --color-ink: #0f1110;
   --color-ink-muted: #4a4d46;
-  --color-ink-subtle: #6f726a;
+  --color-ink-subtle: #666961; /* 4.5:1+ on paper */
 
   --animate-wave: wave 1.15s ease-in-out infinite;
   --animate-shimmer: shimmer 2.6s linear infinite;

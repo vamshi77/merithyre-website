@@ -15,7 +15,7 @@ import { Glow } from "@/components/ui/decor";
 import { SolutionsChips } from "@/components/sections/heading-chips";
 import { JsonLd } from "@/components/seo/json-ld";
 import { homeQuotes } from "@/content/testimonials";
-import { agencyPlan, inHousePlans } from "@/content/pricing";
+import { agencyPlan, inHousePlans, trialPlan } from "@/content/pricing";
 import { site } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 import { graph, organizationId, organizationSchema, webPageSchema, websiteSchema } from "@/lib/schema";
@@ -54,13 +54,13 @@ export default function HomePage() {
             description: site.description,
             publisher: { "@id": organizationId },
             featureList: usps.map((u) => u.title),
-            offers: [agencyPlan, ...inHousePlans].map((p) => ({
+            offers: [trialPlan, agencyPlan, ...inHousePlans].map((p) => ({
               "@type": "Offer",
               name: p.name,
               price: String(p.price),
               priceCurrency: "USD",
-              description: p.unit,
-              url: `${site.url}/pricing/`,
+              description: p.trial ? "Free for 1 month on up to 3 job orders" : p.unit,
+              url: `${site.url}${p.href ?? "/pricing/"}`,
             })),
           },
         )}

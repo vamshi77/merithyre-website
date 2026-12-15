@@ -27,7 +27,7 @@ function PlanCard({ plan, dark }: { plan: Plan; dark?: boolean }) {
       {plan.tag && (
         <span className="absolute -top-3 left-7 rotate-[-3deg] rounded-md bg-mh-400 px-2.5 py-1 text-[11px] font-bold text-[#062012]">{plan.tag}</span>
       )}
-      <h3 className="text-lg font-semibold tracking-[-0.02em] text-fg">{plan.name}</h3>
+      <h2 className="text-lg font-semibold tracking-[-0.02em] text-fg">{plan.name}</h2>
       <p className="mt-5 flex items-baseline gap-1.5">
         <span className="text-[52px] font-semibold leading-none tracking-[-0.05em] text-fg">${plan.price}</span>
         <span className="text-sm text-muted">{plan.unit}</span>
@@ -69,10 +69,10 @@ function TrialCard({ plan }: { plan: Plan }) {
       <div aria-hidden className="bg-backdrop absolute inset-0 rounded-[22px] opacity-90" />
       <div aria-hidden className="absolute inset-0 rounded-[22px] bg-[linear-gradient(180deg,rgb(9_9_10/0.35),rgb(9_9_10/0.82)_55%)]" />
       <div className="relative flex flex-1 flex-col">
-        <h3 className="flex items-center gap-2 text-lg font-semibold tracking-[-0.02em] text-white">
+        <h2 className="flex items-center gap-2 text-lg font-semibold tracking-[-0.02em] text-white">
           <Gift aria-hidden className="size-[18px] text-sun-300" />
           {plan.name}
-        </h3>
+        </h2>
         <p className="mt-5 flex items-baseline gap-1.5">
           <span className="text-[52px] font-semibold leading-none tracking-[-0.05em] text-white">${plan.price}</span>
           <span className="text-sm text-white/75">{plan.unit}</span>

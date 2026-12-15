@@ -24,7 +24,8 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   const post = getPost(slug);
   if (!post) return {};
   const path = `/blog/${post.slug}/`;
-  const base = pageMetadata({ title: post.title, description: post.description, path });
+  // Search results get the short seoTitle (<= 60 chars); share cards keep the full headline.
+  const base = pageMetadata({ title: post.seoTitle, description: post.description, path, absoluteTitle: true });
   const image = { url: post.image.src, width: post.image.width, height: post.image.height, alt: post.image.alt };
   return {
     ...base,

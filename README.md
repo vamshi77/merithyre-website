@@ -48,7 +48,7 @@ All copy lives in `src/content/`, separate from layout:
 
 ## Blog
 
-The 12 posts from the WordPress site were migrated into `src/content/blog/posts.json` (sanitised HTML,
+The 35 posts from the WordPress site were migrated into `src/content/blog/posts.json` (sanitised HTML,
 table of contents, reading time) with their images converted to WebP in `public/blog/images/`.
 
 - **Re-import from WordPress:** `scripts/import-wordpress-posts.py` (requirements are listed at the top of the script).
@@ -56,7 +56,10 @@ table of contents, reading time) with their images converted to WebP in `public/
   Hand-made corrections live in the script's `EDITORIAL` and `RETOUCH` tables, so a re-import keeps them: a fixed title,
   two swapped charts, in-body calls to action pointed at the demo/pricing pages, and the "Read the Full Blog" button
   removed from the time-to-hire cover artwork.
-- **Add or edit a post:** edit `posts.json` (keep the same fields). The page, sitemap entry, RSS item and
+- **Search titles:** each post has a `seoTitle` (60 characters or less) for the `<title>` tag, set in the importer's
+  `SEO_TITLES` table; the on-page headline keeps the full title. The importer also strips `utm_` tags from links
+  to our own pages.
+- **Add or edit a post:** edit `posts.json` (keep the same fields, including `seoTitle`). The page, sitemap entry, RSS item and
   structured data are generated from it.
 - Body HTML is restricted to headings, paragraphs, lists, links, quotes, tables and images, and is styled by `.article`
   in `globals.css` (the light reading sheet).

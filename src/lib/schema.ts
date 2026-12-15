@@ -95,7 +95,8 @@ export function blogPostingSchema(post: BlogPost) {
     "@type": "BlogPosting",
     "@id": `${url}#article`,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
-    headline: post.title,
+    // Google shows at most 110 characters of a headline; longer titles use the search title.
+    headline: post.title.length > 110 ? post.seoTitle : post.title,
     description: post.description,
     image: { "@type": "ImageObject", url: abs(post.image.src), width: post.image.width, height: post.image.height },
     datePublished: post.date,

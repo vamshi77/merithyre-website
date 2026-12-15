@@ -61,8 +61,9 @@ export function Footer() {
           <nav aria-label="Footer" className="grid grid-cols-2 gap-8 sm:grid-cols-4">
             {footerNav.map((col) => (
               <div key={col.title}>
-                <h2 className="text-[13px] font-medium text-fg">{col.title}</h2>
-                <ul className="mt-4 space-y-3">
+                {/* Not a heading: footer columns repeat on every page and would crowd the page outline. */}
+                <p className="text-[13px] font-medium text-fg">{col.title}</p>
+                <ul aria-label={col.title} className="mt-4 space-y-3">
                   {col.links.map((l) => (
                     <li key={l.label}>
                       <FooterLink href={l.href}>{l.label}</FooterLink>

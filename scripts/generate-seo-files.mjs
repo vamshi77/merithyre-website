@@ -31,17 +31,27 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, 
 const url = (path) => `${SITE}${path}`;
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${[
   ...pages.map((p) => ({ loc: url(p.path), lastmod: p.lastmod ?? today, changefreq: p.changefreq, priority: p.priority })),
-  ...posts.map((p) => ({ loc: url(`/blog/${p.slug}/`), lastmod: p.modified, changefreq: "monthly", priority: "0.6" })),
+  ...posts.map((p) => ({
+    loc: url(`/blog/${p.slug}/`),
+    lastmod: p.modified,
+    changefreq: "monthly",
+    priority: "0.6",
+    // Every image in the post: the cover first, then the in-article graphics (image search).
+    images: [p.image.src, ...[...p.html.matchAll(/<img[^>]*\ssrc="(\/blog\/[^"]+)"/g)].map((m) => m[1])],
+  })),
 ]
   .map(
     (u) => `  <url>
     <loc>${esc(u.loc)}</loc>
     <lastmod>${u.lastmod}</lastmod>
     <changefreq>${u.changefreq}</changefreq>
-    <priority>${u.priority}</priority>
+    <priority>${u.priority}</priority>${(u.images ?? [])
+      .filter((src, i, all) => all.indexOf(src) === i)
+      .map((src) => `\n    <image:image><image:loc>${esc(url(src))}</image:loc></image:image>`)
+      .join("")}
   </url>`,
   )
   .join("\n")}
