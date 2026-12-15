@@ -82,6 +82,12 @@ PUBLIC_IMAGE_PREFIX = "/blog/images/"
 # listed here is replaced by the designed graphic instead of the WordPress file.
 GRAPHICS_MANIFEST = REPO_ROOT / "src" / "content" / "blog" / "graphics.json"
 GRAPHICS = json.loads(GRAPHICS_MANIFEST.read_text(encoding="utf-8")) if GRAPHICS_MANIFEST.exists() else {}
+# A caption paragraph right after a designed graphic that only repeats its source.
+REDUNDANT_CAPTION = re.compile(
+    r'(<figure>(?:(?!</figure>).)*?src="/blog/graphics/(?:(?!</figure>).)*?</figure>)\s*'
+    r'<p><(strong|em)>(?:Sources?:|Infographic \d|Agency workflow from this)[^<]*</\2></p>',
+    re.S,
+)
 
 SITE_HOSTS = {"merithyre.ai", "www.merithyre.ai"}
 UPLOADS_PATH = "/wp-content/uploads/"
@@ -1587,6 +1593,11 @@ def convert_post(ctx: Context, post: dict) -> dict:
         ctx.warn(slug, "description/excerpt generated automatically; add hand-written copy to COPY")
     title, body, toc = apply_editorial(slug, title, body, toc)
     body, routed = route_ctas(body)
+    # Designed graphics carry their own source line, so drop the WordPress
+    # caption paragraph that repeated it ("Sources: ...", "Infographic 2: ...").
+    body, dropped = REDUNDANT_CAPTION.subn(r"\1", body)
+    if dropped:
+        ctx.log(f"dropped {dropped} caption(s) repeated by designed graphics")
     for label, href in routed.items():
         ctx.log(f"call to action {label!r} -> {href}")
     for name, text in (("title", title), ("description", description), ("excerpt", excerpt), ("body", body)):

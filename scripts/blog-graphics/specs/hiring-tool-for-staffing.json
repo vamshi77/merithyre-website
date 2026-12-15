@@ -1,0 +1,100 @@
+{
+  "post": "hiring-tool-for-staffing-agencies-the-2027-tech-stack-from-ats-to-ai-interviews",
+  "graphics": {
+    "hiring-tool-for-staffing-cover": {
+      "template": "cover",
+      "title": "The 2027 tech stack for staffing agencies",
+      "highlight": "staffing agencies",
+      "kicker": "From ATS to AI interviews, layer by layer.",
+      "motif": {
+        "type": "stack",
+        "layers": [
+          "AI interviews",
+          "Sourcing",
+          "ATS and CRM"
+        ]
+      },
+      "pill": {
+        "text": "Job order to submittal in hours",
+        "tone": "gold",
+        "icon": "zap"
+      },
+      "alt": "Cover: the 2027 tech stack for staffing agencies, with AI interviews and screening layered on sourcing and the ATS and CRM"
+    },
+    "hiring-tool-for-staffing-1": {
+      "template": "html",
+      "eyebrow": "Simple estimate",
+      "title": "The cost of manual first-round screening",
+      "subtitle": "A simple estimate for a 3-recruiter staffing desk",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:1.45fr 1fr;gap:14px;align-items:stretch\">\n  <div class=\"card\" style=\"padding:14px 18px 6px\">\n    <div style=\"font-size:11px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--g600);padding-bottom:8px\">Inputs</div>\n    <div style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink)\"><span>Recruiters on the desk</span><span class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:16px\">3</span></div>\n    <div style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink)\"><span>Phone screens per recruiter per day</span><span class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:16px\">15</span></div>\n    <div style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink)\"><span>Minutes per screen, incl. scheduling and notes</span><span class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:16px\">25</span></div>\n    <div style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink)\"><span>Working days per week</span><span class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:16px\">5</span></div>\n    <div style=\"display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink)\"><span>Median HR specialist wage (BLS, 2024)</span><span class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:16px\">$35.05/hr</span></div>\n  </div>\n  <div style=\"display:flex;flex-direction:column;gap:10px\">\n    <div class=\"card\" style=\"padding:14px 16px\"><div style=\"font-size:12px;color:var(--muted)\">Recruiter hours on screens, per week</div><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:30px;letter-spacing:-0.03em;line-height:1.05;margin-top:5px;color:var(--g700)\">93.75 hrs</div></div>\n    <div class=\"card hi\" style=\"padding:14px 16px\"><div style=\"font-size:12px;color:var(--muted)\">Weekly wage cost</div><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:30px;letter-spacing:-0.03em;line-height:1.05;margin-top:5px;color:var(--g700)\">$3,286</div></div>\n    <div class=\"card dark\" style=\"padding:14px 16px\"><div style=\"font-size:12px;color:#b9c4bc\">Annual wage cost (50 weeks)</div><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:30px;letter-spacing:-0.03em;line-height:1.05;margin-top:5px;color:#34e39c\">$164,300</div></div>\n  </div>\n</div>",
+      "source": "Wages only, excluding benefits and overhead. Source: U.S. Bureau of Labor Statistics, Occupational Outlook Handbook, Human Resources Specialists (median pay, 2024).",
+      "alt": "Manual first-round screening for a 3-recruiter desk: 93.75 recruiter hours a week, $3,286 in weekly wages and $164,300 a year at $35.05 an hour"
+    },
+    "hiring-tool-for-staffing-2": {
+      "template": "html",
+      "eyebrow": "The stack",
+      "title": "The 2027 staffing agency tech stack",
+      "subtitle": "Five layers, from job order to placement",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:1fr 176px;gap:14px;align-items:stretch\">\n  <div style=\"display:flex;flex-direction:column\">\n    <div style=\"display:flex;align-items:center;gap:8px;padding:8px 12px;border:1.5px dashed #c9c5b9;border-radius:12px;font-size:13px;font-weight:600;color:var(--muted);width:max-content\"><span style=\"color:var(--g600)\">{{icon:clipboard-list:15}}</span>Job order</div>\n    <div style=\"height:16px;display:grid;place-items:center;color:#b8b4a8;width:62px;margin-left:14px\">{{icon:chevron-down:14}}</div>\n    <div class=\"card\" style=\"padding:12px 14px;display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center\">\n  <div style=\"text-align:center\"><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.08em;color:var(--subtle)\">LAYER</div><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:24px;line-height:1;color:var(--g700)\">2</div></div>\n  <div><div class=\"h\" style=\"font-size:15px\">Sourcing and job distribution</div><div class=\"p\" style=\"margin-top:3px;font-size:12.5px\">Job boards, referrals and talent rediscovery fill the funnel.</div></div>\n  <div style=\"font-size:11px;color:var(--subtle);text-align:right;max-width:120px;line-height:1.35\">Saves<br><span style=\"color:var(--ink);font-weight:600\">Posting and reposting</span></div>\n</div>\n    <div style=\"height:16px;display:grid;place-items:center;color:#b8b4a8;width:62px;margin-left:14px\">{{icon:chevron-down:14}}</div>\n    <div class=\"card hi\" style=\"padding:12px 14px;display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center\">\n  <div style=\"text-align:center\"><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.08em;color:var(--subtle)\">LAYER</div><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:24px;line-height:1;color:var(--g700)\">3</div></div>\n  <div><span class=\"chip g\" style=\"height:20px;font-size:10.5px;margin-bottom:5px\">Speed layer</span><div class=\"h\" style=\"font-size:15px\">AI interviews and screening</div><div class=\"p\" style=\"margin-top:3px;font-size:12.5px\">Every applicant interviewed by voice, video or text, scored and ranked 24/7.</div></div>\n  <div style=\"font-size:11px;color:var(--subtle);text-align:right;max-width:120px;line-height:1.35\">Saves<br><span style=\"color:var(--ink);font-weight:600\">First-round phone screens</span></div>\n</div>\n    <div style=\"height:16px;display:grid;place-items:center;color:#b8b4a8;width:62px;margin-left:14px\">{{icon:chevron-down:14}}</div>\n    <div class=\"card\" style=\"padding:12px 14px;display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center\">\n  <div style=\"text-align:center\"><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.08em;color:var(--subtle)\">LAYER</div><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:24px;line-height:1;color:var(--g700)\">4</div></div>\n  <div><div class=\"h\" style=\"font-size:15px\">Engagement and scheduling</div><div class=\"p\" style=\"margin-top:3px;font-size:12.5px\">Texts, reminders and client interview scheduling.</div></div>\n  <div style=\"font-size:11px;color:var(--subtle);text-align:right;max-width:120px;line-height:1.35\">Saves<br><span style=\"color:var(--ink);font-weight:600\">Follow-ups, no-shows</span></div>\n</div>\n    <div style=\"height:16px;display:grid;place-items:center;color:#b8b4a8;width:62px;margin-left:14px\">{{icon:chevron-down:14}}</div>\n    <div class=\"card\" style=\"padding:12px 14px;display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center\">\n  <div style=\"text-align:center\"><div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.08em;color:var(--subtle)\">LAYER</div><div class=\"num\" style=\"font-family:'Bricolage';font-weight:700;font-size:24px;line-height:1;color:var(--g700)\">5</div></div>\n  <div><div class=\"h\" style=\"font-size:15px\">Onboarding and compliance</div><div class=\"p\" style=\"margin-top:3px;font-size:12.5px\">Paperwork, I-9, background checks, payroll handoff.</div></div>\n  <div style=\"font-size:11px;color:var(--subtle);text-align:right;max-width:120px;line-height:1.35\">Saves<br><span style=\"color:var(--ink);font-weight:600\">Paperwork and checks</span></div>\n</div>\n    <div style=\"height:16px;display:grid;place-items:center;color:#b8b4a8;width:62px;margin-left:14px\">{{icon:chevron-down:14}}</div>\n    <div style=\"display:flex;align-items:center;gap:8px;padding:8px 12px;border:1.5px dashed #c9c5b9;border-radius:12px;font-size:13px;font-weight:600;color:var(--muted);width:max-content\"><span style=\"color:var(--g600)\">{{icon:badge-check:15}}</span>Placement</div>\n  </div>\n  <div class=\"card dark\" style=\"padding:16px;display:flex;flex-direction:column;gap:10px\">\n    <div class=\"badge\" style=\"background:rgb(52 227 156 / 0.14);border-color:rgb(52 227 156 / 0.3);color:#34e39c;width:36px;height:36px\">{{icon:database:17}}</div>\n    <div style=\"font-size:10.5px;font-weight:600;letter-spacing:0.08em;color:#8d978f\">LAYER 1</div>\n    <div class=\"h\" style=\"font-size:17px;margin-top:-6px\">ATS and CRM</div>\n    <div class=\"p\" style=\"margin-top:0;font-size:12.5px\">The system of record. Every layer reads from it and writes back to it.</div>\n    <div style=\"margin-top:6px;padding-top:12px;border-top:1px solid rgb(255 255 255 / 0.1);font-size:10.5px;font-weight:600;letter-spacing:0.08em;color:#8d978f\">SYNCED BOTH WAYS</div>\n    <div style=\"display:flex;flex-direction:column;gap:7px\">\n      <div style=\"display:flex;align-items:center;gap:7px;font-size:12px;color:#e8ebe8\"><span style=\"color:#34e39c\">{{icon:refresh-cw:12}}</span>Job orders</div><div style=\"display:flex;align-items:center;gap:7px;font-size:12px;color:#e8ebe8\"><span style=\"color:#34e39c\">{{icon:refresh-cw:12}}</span>Candidates</div><div style=\"display:flex;align-items:center;gap:7px;font-size:12px;color:#e8ebe8\"><span style=\"color:#34e39c\">{{icon:refresh-cw:12}}</span>Scores and transcripts</div><div style=\"display:flex;align-items:center;gap:7px;font-size:12px;color:#e8ebe8\"><span style=\"color:#34e39c\">{{icon:refresh-cw:12}}</span>Submittals</div><div style=\"display:flex;align-items:center;gap:7px;font-size:12px;color:#e8ebe8\"><span style=\"color:#34e39c\">{{icon:refresh-cw:12}}</span>Placements</div>\n    </div>\n    <div style=\"margin-top:auto;display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;background:rgb(52 227 156 / 0.1);border:1px solid rgb(52 227 156 / 0.25);font-size:12px;line-height:1.35;color:#d3fbe7\"><span style=\"color:#34e39c\">{{icon:layers:15}}</span>Layers 2 to 5 sit on top of it</div>\n  </div>\n</div>",
+      "alt": "The 2027 staffing agency tech stack: sourcing, AI interviews and screening, engagement and scheduling, and onboarding, all on top of the ATS and CRM"
+    },
+    "hiring-tool-for-staffing-3": {
+      "template": "cards",
+      "eyebrow": "Our method",
+      "title": "How we chose the tools in this stack",
+      "subtitle": "Seven criteria tied to the outcomes staffing agencies measure",
+      "columns": 4,
+      "items": [
+        {
+          "title": "Integration depth",
+          "body": "Reads from and writes back to the ATS.",
+          "icon": "refresh-cw",
+          "tag": "01"
+        },
+        {
+          "title": "Time to first interview",
+          "body": "How fast a new applicant gets screened.",
+          "icon": "timer",
+          "tag": "02"
+        },
+        {
+          "title": "Mobile candidate experience",
+          "body": "Done from a phone in under 15 minutes.",
+          "icon": "smartphone",
+          "tag": "03"
+        },
+        {
+          "title": "Explainability",
+          "body": "Recruiters can see and defend every ranking.",
+          "icon": "eye",
+          "tag": "04"
+        },
+        {
+          "title": "Compliance support",
+          "body": "Audit trail and bias audit support.",
+          "icon": "shield-check",
+          "tag": "05"
+        },
+        {
+          "title": "Pricing transparency",
+          "body": "Predictable cost at peak volume.",
+          "icon": "badge-dollar-sign",
+          "tag": "06"
+        },
+        {
+          "title": "Recruiter adoption",
+          "body": "Removes work from the desk instead of adding a screen.",
+          "icon": "users",
+          "tag": "07"
+        },
+        {
+          "title": "Outcome",
+          "body": "Faster time to submittal, with recruiters keeping the final call.",
+          "icon": "check",
+          "tone": "dark"
+        }
+      ],
+      "alt": "Seven criteria used to choose the stack's tools, from integration depth and time to first interview to recruiter adoption, leading to faster time to submittal"
+    }
+  }
+}

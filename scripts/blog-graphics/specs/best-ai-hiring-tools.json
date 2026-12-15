@@ -18,6 +18,11 @@
         "icon": "users"
       },
       "alt": "Cover: Best AI hiring tools in 2027, with an assistant chat advising buyers to name the bottleneck, price at real volume, pilot and check compliance"
+    },
+    "best-ai-hiring-tools-1": {
+      "template": "image",
+      "src": "{{asset:merithyre-homepage.webp}}",
+      "alt": "Homepage of MeritHyre AI, showing the headline Hire at machine speed, decide like a human, and a job posted to four boards with 312 candidates found overnight"
     }
   }
 }

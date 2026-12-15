@@ -15,15 +15,35 @@ export function PostCard({ post, feature, className }: { post: PostSummary; feat
         className,
       )}
     >
-      {/* Covers are 40:21 brand graphics (scripts/blog-graphics) with their own headline. */}
-      <div className={cn("relative overflow-hidden bg-[#0a0d0b]", feature ? "aspect-[40/21] lg:aspect-auto lg:min-h-[340px]" : "aspect-[40/21]")}>
+      {/* Covers are 40:21 brand graphics (scripts/blog-graphics) with their own headline, so they are never
+          cropped. On the wide feature card the column can be taller than 40:21: a blurred copy fills the gap. */}
+      <div
+        className={cn(
+          "relative overflow-hidden bg-[#0a0d0b]",
+          feature ? "aspect-[40/21] lg:flex lg:aspect-auto lg:min-h-[340px] lg:items-center" : "aspect-[40/21]",
+        )}
+      >
+        {feature && (
+          <Image
+            src={withBase(post.image.src)}
+            alt=""
+            aria-hidden
+            width={post.image.width}
+            height={post.image.height}
+            sizes="(min-width: 1024px) 640px, 100vw"
+            className="absolute inset-0 hidden size-full scale-110 object-cover opacity-70 blur-2xl lg:block"
+          />
+        )}
         <Image
           src={withBase(post.image.src)}
           alt={post.image.alt}
           width={post.image.width}
           height={post.image.height}
           sizes={feature ? "(min-width: 1024px) 640px, 100vw" : "(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw"}
-          className="size-full object-cover transition-[scale] duration-700 ease-out group-hover:scale-[1.03]"
+          className={cn(
+            "relative size-full object-cover transition-[scale] duration-700 ease-out group-hover:scale-[1.03]",
+            feature && "lg:aspect-[40/21] lg:h-auto",
+          )}
           {...(feature ? { fetchPriority: "high" as const } : {})}
         />
       </div>

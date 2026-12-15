@@ -63,6 +63,7 @@ Graphics are 720 px wide (rendered at 2x); height follows the content.
 | `funnel` | `panels: [{name, icon? \| logo?: true, stages: [{label, value}], result?, highlight?}]` |
 | `hours` | week grid of office vs other hours: `office?: {days: [0-6], from, to}`, `legend?`, `stats?: [{value, label, highlight?}]` |
 | `html` | `html`: free-form body using the CSS classes in templates.mjs (`card`, `hi`, `h`, `p`, `chip`, `badge`, `grid`, `row`, `num`) and icons as `{{icon:name:size}}` |
+| `image` | `src`: `{{asset:file.webp}}` from `scripts/blog-graphics/assets/`, optional `width` (px, default 720). A plain image with no chrome, for product screenshots. `{{asset:…}}` also works inside `html` bodies |
 
 `highlight` marks the MeritHyre / recommended item in brand green. `logo: true` shows the
 merithyre. app icon. Icons are [lucide](https://lucide.dev/icons) names, such as `mic`, `video`,

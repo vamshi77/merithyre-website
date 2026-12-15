@@ -1,5 +1,6 @@
 // HTML templates for the blog graphics. Each template takes a spec and returns
 // the inner HTML of the frame. See README.md in this folder for the spec format.
+import { readFile } from "node:fs/promises";
 import { FONT_CSS, logoSvg, markSvg, iconSvg, resolveIcons } from "./brand.mjs";
 
 /** Escape text, then allow **bold**, ==highlight== and line breaks. */
@@ -578,10 +579,34 @@ function cover(spec, size) {
 
 // ---------------------------------------------------------------------------
 
+/**
+ * A plain image (for example a product screenshot) with no chrome around it.
+ * src: "{{asset:file.webp}}" from scripts/blog-graphics/assets/. Options: width (px, default 720).
+ */
+templates.image = (spec) =>
+  `<div class="frame" style="width:${spec.width ?? 720}px;padding:0;background:none;border:0;box-shadow:none"><img src="${spec.src}" alt="" style="display:block;width:100%;height:auto"></div>`;
+
 export const TEMPLATE_NAMES = [...Object.keys(templates), "cover", "banner"];
 export const MOTIF_NAMES = Object.keys(motifs);
 
 /** Full HTML document for a spec. */
+const ASSET_DIR = new URL("./assets/", import.meta.url);
+const ASSET_TYPES = { webp: "image/webp", png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", svg: "image/svg+xml" };
+
+/** Replace {{asset:name.ext}} with a data URL of scripts/blog-graphics/assets/name.ext. */
+async function resolveAssets(html) {
+  const names = [...new Set([...html.matchAll(/\{\{asset:([\w.-]+)\}\}/g)].map((m) => m[1]))];
+  for (const name of names) {
+    const type = ASSET_TYPES[name.split(".").pop().toLowerCase()];
+    if (!type) throw new Error(`unsupported asset type: ${name}`);
+    const data = await readFile(new URL(name, ASSET_DIR)).catch(() => {
+      throw new Error(`missing asset: scripts/blog-graphics/assets/${name}`);
+    });
+    html = html.replaceAll(`{{asset:${name}}}`, `data:${type};base64,${data.toString("base64")}`);
+  }
+  return html;
+}
+
 export async function documentFor(spec) {
   let inner;
   let css = BASE_CSS;
@@ -593,7 +618,7 @@ export async function documentFor(spec) {
     if (!fn) throw new Error(`unknown template "${spec.template}" (${TEMPLATE_NAMES.join(", ")})`);
     inner = fn(spec);
   }
-  inner = await resolveIcons(inner);
+  inner = await resolveAssets(await resolveIcons(inner));
   return `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${inner}</body></html>`;
 }
 

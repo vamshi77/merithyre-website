@@ -39,7 +39,7 @@
     },
     "job-order-to-shortlist-1": {
       "template": "steps",
-      "eyebrow": "Of 5 job-order-to-shortlist stages",
+      "eyebrow": "Job order to shortlist",
       "title": "Where AI automation fits in the workflow",
       "subtitle": "80% of the pipeline runs before a recruiter ever touches it.",
       "items": [

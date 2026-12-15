@@ -38,7 +38,7 @@
   "ai-interviewer-and-how-1": {
     "src": "/blog/graphics/ai-interviewer-and-how-1.webp",
     "width": 1440,
-    "height": 1444,
+    "height": 1254,
     "alt": "A text AI interview on a phone at 11:40 PM, a voice interview at 2 AM and a ranked shortlist ready for the recruiter at 8 AM"
   },
   "ai-interviewer-and-how-2": {
@@ -50,8 +50,8 @@
   "ai-interviewer-and-how-3": {
     "src": "/blog/graphics/ai-interviewer-and-how-3.webp",
     "width": 1440,
-    "height": 1102,
-    "alt": "Voice, video and text AI interviews compared on best-fit roles, what each shows, equipment needed and candidate friction, from low to lowest"
+    "height": 1164,
+    "alt": "Voice, video and text AI interviews compared on best-fit roles, what each shows, equipment needed and candidate friction, from medium to high for video to lowest for text"
   },
   "ai-interviewer-and-how-4": {
     "src": "/blog/graphics/ai-interviewer-and-how-4.webp",
@@ -196,6 +196,12 @@
     "width": 1600,
     "height": 840,
     "alt": "Cover: Automate hiring without losing the human touch, with a 30-day plan to audit, rewrite, close loops and measure candidate experience"
+  },
+  "best-ai-hiring-tools-1": {
+    "src": "/blog/graphics/best-ai-hiring-tools-1.webp",
+    "width": 1440,
+    "height": 698,
+    "alt": "Homepage of MeritHyre AI, showing the headline Hire at machine speed, decide like a human, and a job posted to four boards with 312 candidates found overnight"
   },
   "best-ai-hiring-tools-cover": {
     "src": "/blog/graphics/best-ai-hiring-tools-cover.webp",
@@ -406,6 +412,30 @@
     "width": 1600,
     "height": 840,
     "alt": "Cover: HireVue alternatives for staffing agencies, comparing HireVue's enterprise video platform with MeritHyre AI for agencies"
+  },
+  "hiring-tool-for-staffing-1": {
+    "src": "/blog/graphics/hiring-tool-for-staffing-1.webp",
+    "width": 1440,
+    "height": 1022,
+    "alt": "Manual first-round screening for a 3-recruiter desk: 93.75 recruiter hours a week, $3,286 in weekly wages and $164,300 a year at $35.05 an hour"
+  },
+  "hiring-tool-for-staffing-2": {
+    "src": "/blog/graphics/hiring-tool-for-staffing-2.webp",
+    "width": 1440,
+    "height": 1476,
+    "alt": "The 2027 staffing agency tech stack: sourcing, AI interviews and screening, engagement and scheduling, and onboarding, all on top of the ATS and CRM"
+  },
+  "hiring-tool-for-staffing-3": {
+    "src": "/blog/graphics/hiring-tool-for-staffing-3.webp",
+    "width": 1440,
+    "height": 1158,
+    "alt": "Seven criteria used to choose the stack's tools, from integration depth and time to first interview to recruiter adoption, leading to faster time to submittal"
+  },
+  "hiring-tool-for-staffing-cover": {
+    "src": "/blog/graphics/hiring-tool-for-staffing-cover.webp",
+    "width": 1600,
+    "height": 840,
+    "alt": "Cover: the 2027 tech stack for staffing agencies, with AI interviews and screening layered on sourcing and the ATS and CRM"
   },
   "interview-scorecards-cover": {
     "src": "/blog/graphics/interview-scorecards-cover.webp",
