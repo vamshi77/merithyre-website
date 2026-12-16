@@ -30,7 +30,12 @@ export const site = {
    *  - src:      a direct MP4/WebM URL (e.g. "/demo.mp4" in /public, or a CDN link)
    *  - embedUrl: a YouTube / Vimeo / Loom embed URL (e.g. "https://www.youtube.com/embed/VIDEO_ID")
    */
-  demoVideo: { src: "", embedUrl: "" } as { src: string; embedUrl: string },
+  // Product film (public/video, 720p H.264, ~11 MB). poster = first frame shown before it plays.
+  demoVideo: { src: "/video/merithyre-demo.mp4", poster: "/video/merithyre-demo-poster.webp", embedUrl: "" } as {
+    src: string;
+    poster: string;
+    embedUrl: string;
+  },
   // Hard-coded on purpose: reading the clock during prerender breaks static rendering
   // under cacheComponents. Bump once a year.
   copyrightYear: 2026,

@@ -1,18 +1,22 @@
 "use client";
 
-import { useRef, useState, useSyncExternalStore } from "react";
-import { Pause, Play, X } from "lucide-react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { Expand, Pause, Play, Volume2, VolumeX, X } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button";
 import { site } from "@/content/site";
+import { withBase } from "@/lib/base-path";
 import { cn } from "@/lib/cn";
 import { SceneDecide, SceneInterview, SceneRank, SceneSource } from "./demo-scenes";
 
+/** Chapters of the hero preview. The last one plays the product film (site.demoVideo). */
 const chapters = [
   { label: "Source", Scene: SceneSource },
   { label: "Screen & rank", Scene: SceneRank },
   { label: "AI interview", Scene: SceneInterview },
   { label: "Your call", Scene: SceneDecide },
-];
+  { label: "Film", Scene: null },
+] as const;
+const FILM = chapters.length - 1;
 const CHAPTER_MS = 4800;
 
 function subscribeReducedMotion(cb: () => void) {
@@ -23,9 +27,10 @@ function subscribeReducedMotion(cb: () => void) {
 const getReducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /**
- * Hero "product demo video" block. Until a real video is configured in
- * site.demoVideo it plays a silent four-step product preview; the play button
- * opens the video (or a "coming soon" note) in a dialog.
+ * Hero "product demo" block: four illustrated steps (sample data), then the
+ * product film playing muted in the card. Its progress bar follows the film and
+ * the preview loops back to the first step when it ends. The play button opens
+ * the film with sound in a dialog.
  */
 export function DemoStage() {
   const [active, setActive] = useState(0);
@@ -35,11 +40,38 @@ export function DemoStage() {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [videoOpen, setVideoOpen] = useState(false);
 
-  const running = !paused && !hovering && !reducedMotion;
-  const { src, embedUrl } = site.demoVideo;
+  const filmRef = useRef<HTMLVideoElement>(null);
+  const [filmProgress, setFilmProgress] = useState(0);
+  const [filmBlocked, setFilmBlocked] = useState(false);
+  const [muted, setMuted] = useState(true);
+
+  const onFilm = active === FILM;
+  // Hovering pauses the illustrated steps, not the film (people hover to watch it).
+  const running = !paused && !reducedMotion && !videoOpen && (onFilm || !hovering);
+  const { src, poster, embedUrl } = site.demoVideo;
   const hasVideo = Boolean(src || embedUrl);
+  const filmSrc = src ? withBase(src) : "";
+
+  // Play the film only while its chapter is showing; restart it each time the chapter comes round.
+  const lastActive = useRef(active);
+  useEffect(() => {
+    const film = filmRef.current;
+    if (!film) return;
+    if (active === FILM && lastActive.current !== FILM) film.currentTime = 0;
+    lastActive.current = active;
+    if (active === FILM && running) {
+      film.play().then(
+        () => setFilmBlocked(false),
+        // Autoplay refused (data saver, low power mode): show the poster and keep the preview moving.
+        () => setFilmBlocked(true),
+      );
+    } else {
+      film.pause();
+    }
+  }, [active, running]);
 
   const openVideo = () => {
+    filmRef.current?.pause();
     setVideoOpen(true);
     dialogRef.current?.showModal();
   };
@@ -60,12 +92,81 @@ export function DemoStage() {
           <div
             key={label}
             aria-hidden={i !== active}
+            inert={i !== active}
             className={cn(
               "absolute inset-x-4 bottom-[88px] top-4 flex items-center justify-center transition-[opacity,transform] duration-500 ease-out sm:inset-x-10 sm:bottom-[92px] sm:top-6",
               i === active ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0",
             )}
           >
-            <Scene />
+            {Scene ? (
+              <Scene />
+            ) : (
+              <div className="w-full max-w-[560px] overflow-hidden rounded-[18px] border border-white/15 bg-[#0e0f11]/95 shadow-[0_40px_80px_-30px_rgb(0_0_0/0.8)]">
+                <div className="flex items-center gap-3 border-b border-white/[0.08] px-3.5 py-2.5">
+                  <span aria-hidden className="flex gap-1.5">
+                    <span className="size-2 rounded-full bg-white/20" />
+                    <span className="size-2 rounded-full bg-white/20" />
+                    <span className="size-2 rounded-full bg-white/20" />
+                  </span>
+                  <span className="flex-1 truncate text-center text-xs text-white/60">
+                    <span className="font-medium text-white/85">Product film</span> · 1:00
+                  </span>
+                  <span className="text-xs font-medium text-mh-300">{onFilm && !filmBlocked && running ? "Playing" : "Paused"}</span>
+                </div>
+                <div className="relative aspect-video bg-[#f4f6f4]">
+                  {filmSrc && (
+                    <video
+                      ref={filmRef}
+                      src={filmSrc}
+                      poster={poster ? withBase(poster) : undefined}
+                      muted={muted}
+                      playsInline
+                      // Fetch the film only when its chapter is next or showing.
+                      preload={active >= FILM - 1 ? "auto" : "none"}
+                      onTimeUpdate={(e) => {
+                        const v = e.currentTarget;
+                        if (v.duration) setFilmProgress(v.currentTime / v.duration);
+                      }}
+                      onEnded={() => setActive(0)}
+                      aria-label="MeritHyre product film, muted preview"
+                      className="size-full object-cover"
+                    />
+                  )}
+                  {(filmBlocked || reducedMotion) && (
+                    <button
+                      type="button"
+                      onClick={openVideo}
+                      aria-label="Play the product film"
+                      className="absolute inset-0 grid place-items-center bg-black/25 transition-colors hover:bg-black/35"
+                    >
+                      <span className="grid size-14 place-items-center rounded-full bg-white text-[#0b0b0c] shadow-lg">
+                        <Play aria-hidden className="ml-0.5 size-5 fill-current" />
+                      </span>
+                    </button>
+                  )}
+                  {!filmBlocked && !reducedMotion && (
+                    <div className="absolute bottom-2.5 right-2.5 flex gap-1.5">
+                      <button
+                        type="button"
+                        onClick={() => setMuted((m) => !m)}
+                        aria-label={muted ? "Turn sound on" : "Turn sound off"}
+                        className="grid size-8 place-items-center rounded-full bg-black/60 text-white backdrop-blur-sm transition-colors hover:bg-black/80"
+                      >
+                        {muted ? <VolumeX aria-hidden className="size-3.5" /> : <Volume2 aria-hidden className="size-3.5" />}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={openVideo}
+                        aria-label="Watch full screen with sound"
+                        className="grid size-8 place-items-center rounded-full bg-black/60 text-white backdrop-blur-sm transition-colors hover:bg-black/80"
+                      >
+                        <Expand aria-hidden className="size-3.5" />
+                      </button>
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
           </div>
         ))}
 
@@ -85,11 +186,18 @@ export function DemoStage() {
       </div>
 
       {/* chapter progress */}
-      <div className="mt-5 grid grid-cols-4 gap-2" aria-hidden>
+      <div className="mt-5 grid gap-2" style={{ gridTemplateColumns: `repeat(${chapters.length}, minmax(0, 1fr))` }} aria-hidden>
         {chapters.map((c, i) => (
           <span key={c.label} className="h-[3px] overflow-hidden rounded-full bg-white/15">
             {i < active && <span className="block h-full w-full bg-white/70" />}
-            {i === active && (
+            {/* The film chapter follows the video's own clock (unless autoplay was refused). */}
+            {i === active && i === FILM && !filmBlocked && !reducedMotion && (
+              <span
+                className="block h-full origin-left bg-white transition-transform duration-300 ease-linear"
+                style={{ transform: `scaleX(${filmProgress})` }}
+              />
+            )}
+            {i === active && (i !== FILM || filmBlocked || reducedMotion) && (
               <span
                 key={`fill-${active}`}
                 className={cn("block h-full w-full bg-white", reducedMotion ? "" : "chapter-fill")}
@@ -105,6 +213,7 @@ export function DemoStage() {
         <button
           type="button"
           onClick={() => setPaused((p) => !p)}
+          disabled={reducedMotion}
           aria-label={paused ? "Play preview" : "Pause preview"}
           className="grid size-10 place-items-center rounded-full border border-white/25 bg-white/[0.06] text-white transition-colors hover:bg-white/[0.14]"
         >
@@ -114,7 +223,10 @@ export function DemoStage() {
           <button
             key={c.label}
             type="button"
-            onClick={() => setActive(i)}
+            onClick={() => {
+              if (i === FILM) setFilmProgress(0);
+              setActive(i);
+            }}
             aria-pressed={i === active}
             className={cn(
               "h-10 rounded-full border px-4 text-sm font-medium transition-colors",
@@ -125,7 +237,9 @@ export function DemoStage() {
           </button>
         ))}
       </div>
-      <p className="mt-3 text-sm text-white/60">Preview with sample data. Tap a step to jump ahead.</p>
+      <p className="mt-3 text-sm text-white/60">
+        {onFilm ? "The product film, muted. Tap the speaker for sound." : "Preview with sample data. Tap a step to jump ahead."}
+      </p>
 
       <dialog
         ref={dialogRef}
@@ -153,7 +267,14 @@ export function DemoStage() {
                   className="size-full"
                 />
               ) : (
-                <video src={src} controls autoPlay playsInline className="size-full" />
+                <video
+                  src={filmSrc}
+                  poster={poster ? withBase(poster) : undefined}
+                  controls
+                  autoPlay
+                  playsInline
+                  className="size-full"
+                />
               ))}
           </div>
         ) : (
