@@ -11,10 +11,12 @@ import { site } from "@/content/site";
 import { cn } from "@/lib/cn";
 
 const links = [
-  { label: "How it works", href: "/#how-it-works" },
+  // Hidden in the desktop bar between 1024 and 1279px, where there isn't room for every link.
+  { label: "How it works", href: "/#how-it-works", wideOnly: true },
   { label: "Pricing", href: "/pricing/", sticker: "$99" },
   { label: "About", href: "/about-us/" },
   { label: "Blog", href: site.blogUrl },
+  { label: "Contact us", href: "/contact-us/" },
 ];
 
 function NavLink({ href, className, onClick, children }: { href: string; className?: string; onClick?: () => void; children: React.ReactNode }) {
@@ -74,7 +76,7 @@ export function Navbar() {
   };
 
   const linkCls =
-    "relative flex h-10 items-center rounded-full px-4 text-[15px] font-medium transition-colors after:absolute after:inset-x-4 after:bottom-1.5 after:h-px after:origin-center after:scale-x-0 after:bg-current after:transition-transform after:duration-300 hover:after:scale-x-100";
+    "relative flex h-10 items-center whitespace-nowrap rounded-full px-3 text-[15px] font-medium xl:px-4 transition-colors after:absolute after:inset-x-3 after:bottom-1.5 xl:after:inset-x-4 after:h-px after:origin-center after:scale-x-0 after:bg-current after:transition-transform after:duration-300 hover:after:scale-x-100";
 
   return (
     <header className="sticky top-3 z-50 px-3 pt-3 sm:px-5">
@@ -84,7 +86,7 @@ export function Navbar() {
       >
         <Logo />
 
-        <ul className="hidden items-center gap-0.5 lg:ml-6 lg:flex xl:absolute xl:left-1/2 xl:ml-0 xl:-translate-x-1/2">
+        <ul className="hidden items-center gap-0.5 lg:ml-4 lg:flex xl:absolute xl:left-1/2 xl:ml-0 xl:-translate-x-1/2">
           <li ref={menuRef} className="relative" onMouseEnter={openMenu} onMouseLeave={closeMenuSoon}>
             <button
               type="button"
@@ -137,7 +139,7 @@ export function Navbar() {
             </div>
           </li>
           {links.map((l) => (
-            <li key={l.label}>
+            <li key={l.label} className={"wideOnly" in l && l.wideOnly ? "hidden xl:block" : undefined}>
               <NavLink href={l.href} className={cn(linkCls, pathname === l.href || (l.href === "/blog/" && pathname?.startsWith("/blog/")) ? "text-white after:scale-x-100" : "text-white/75 hover:text-white")}>
                 {l.label}
                 {l.sticker && (
@@ -199,11 +201,6 @@ export function Navbar() {
               </NavLink>
             </li>
           ))}
-          <li>
-            <Link href="/contact-us/" onClick={() => setMobileOpen(false)} className="flex rounded-2xl px-3 py-3 text-lg text-fg hover:bg-white/[0.05]">
-              Contact
-            </Link>
-          </li>
         </ul>
         <div className="mt-2 grid gap-2 sm:grid-cols-2">
           <ButtonLink href={site.loginHref} size="lg" variant="mint" className="w-full" onClick={() => setMobileOpen(false)}>

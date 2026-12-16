@@ -5,6 +5,9 @@ import { ArrowRight, CheckCircle2, LoaderCircle } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { sendLead } from "@/lib/leads";
 
+/** Fired by TopicLink (contact page) to switch the form's topic. */
+export const TOPIC_EVENT = "mh-contact-topic";
+
 const topics = [
   { value: "demo", label: "Book a live demo" },
   { value: "product", label: "Product question" },
@@ -45,6 +48,16 @@ export function ContactForm() {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time sync from the URL after hydration
     if (t && topics.some((x) => x.value === t)) setTopic(t);
     if (plan && planNames[plan]) setMessage(`I'm interested in the ${planNames[plan]} plan.`);
+  }, []);
+
+  // The "Who should I talk to?" cards pick a topic without reloading the page.
+  useEffect(() => {
+    const onTopic = (e: Event) => {
+      const t = (e as CustomEvent<string>).detail;
+      if (topics.some((x) => x.value === t)) setTopic(t);
+    };
+    window.addEventListener(TOPIC_EVENT, onTopic);
+    return () => window.removeEventListener(TOPIC_EVENT, onTopic);
   }, []);
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
