@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ArrowRight, ArrowUpRight, CalendarCheck, Handshake, LifeBuoy, Mail, MapPin, Phone, Sparkles } from "lucide-react";
 import { ContactForm } from "@/components/contact/contact-form";
 import { TopicLink } from "@/components/contact/topic-link";
+import { ContactLocation } from "@/components/contact/location";
 import { Faq } from "@/components/sections/faq";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { contactFaqs, contactRoutes, contactSteps } from "@/content/contact";
@@ -24,12 +25,6 @@ export const metadata: Metadata = pageMetadata({
 
 const routeIcons = { sales: CalendarCheck, support: LifeBuoy, partners: Handshake, careers: Sparkles } as const;
 
-// Directions only make sense once there's a street address (more than the city line).
-const hasStreet = site.contact.address.length > 1;
-const mapsHref = hasStreet
-  ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`MeritHyre, ${site.contact.address.join(", ")}`)}`
-  : undefined;
-
 const options = [
   {
     icon: CalendarCheck,
@@ -40,7 +35,7 @@ const options = [
   },
   { icon: Mail, title: "Email", body: "Product questions, pricing, partnerships, anything else.", href: `mailto:${site.contact.email}`, cta: site.contact.email },
   { icon: Phone, title: "Phone", body: "Call us with any question.", href: site.contact.phoneHref, cta: site.contact.phone },
-  { icon: MapPin, title: "Office", body: site.contact.address.join(", "), href: mapsHref, cta: mapsHref ? "Get directions" : undefined },
+  { icon: MapPin, title: "Office", body: site.contact.address.join(", "), href: "#location", cta: "See where we are" },
 ];
 
 export default function ContactPage() {
@@ -103,6 +98,8 @@ export default function ContactPage() {
           <ContactForm />
         </div>
       </section>
+
+      <ContactLocation />
 
       {/* What happens next */}
       <section aria-labelledby="next-steps-title" className="px-5 pb-24 sm:px-6 sm:pb-32">
@@ -186,41 +183,6 @@ export default function ContactPage() {
               title="Before you reach out."
               body="Quick answers to what people ask us most. Anything else, just send it over."
             />
-            {(() => {
-              const body = (
-                <>
-                  <span className="grid size-10 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-mh-300">
-                    <MapPin aria-hidden className="size-5" />
-                  </span>
-                  <span className="min-w-0">
-                    <span className="block text-[15px] font-semibold text-fg">Based in San Jose, California</span>
-                    <span className="mt-1 block text-sm leading-relaxed text-muted">
-                      {hasStreet
-                        ? site.contact.address.map((line) => (
-                            <span key={line} className="block">
-                              {line}
-                            </span>
-                          ))
-                        : "In the heart of Silicon Valley."}
-                    </span>
-                    {mapsHref && (
-                      <span className="mt-2 inline-flex items-center gap-1 text-sm font-medium text-mh-300 group-hover:text-mh-200">
-                        Open in Google Maps
-                        <ArrowUpRight aria-hidden className="size-3.5" />
-                      </span>
-                    )}
-                  </span>
-                </>
-              );
-              const cls = "reveal card group mt-8 flex max-w-sm items-start gap-4 p-5 transition-[border-color] duration-300";
-              return mapsHref ? (
-                <a href={mapsHref} target="_blank" rel="noreferrer" className={`${cls} hover:border-white/20`}>
-                  {body}
-                </a>
-              ) : (
-                <div className={cls}>{body}</div>
-              );
-            })()}
           </div>
           <div className="reveal">
             <Faq items={contactFaqs} />
