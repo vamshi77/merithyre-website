@@ -400,3 +400,88 @@
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   mix-blend-mode: overlay;
 }
+
+/*
+ * Preloader (src/components/layout/preloader.tsx): 1.5 s, once per session.
+ * Shown only while #mh-preloader has [data-play], which its inline script sets.
+ *   0.00-0.40  icon settles in            0.10-1.15  progress ring fills
+ *   0.10-1.15  caption: Sourcing > Screening & ranking > Shortlist ready
+ *   1.15-1.50  screen fades away to the page
+ */
+#mh-preloader {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #mh-preloader[data-play] {
+    position: fixed;
+    inset: 0;
+    z-index: 2147483647; /* above everything, including the chat widget */
+    display: grid;
+    place-items: center;
+    background: #09090a;
+    animation: preload-out 0.35s cubic-bezier(0.4, 0, 0.2, 1) 1.15s forwards;
+  }
+  #mh-preloader[data-play] .preload-glow {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(38% 34% at 50% 48%, rgb(52 227 156 / 0.16), transparent 70%),
+      radial-gradient(60% 50% at 50% 110%, rgb(246 183 78 / 0.08), transparent 70%);
+    animation: preload-glow 1.2s ease-in-out both;
+  }
+  #mh-preloader[data-play] .preload-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: preload-content-out 0.35s cubic-bezier(0.4, 0, 0.2, 1) 1.15s forwards;
+  }
+  #mh-preloader[data-play] .preload-mark {
+    display: block;
+    filter: drop-shadow(0 18px 30px rgb(0 0 0 / 0.6));
+    animation: preload-mark-in 0.4s cubic-bezier(0.2, 0.8, 0.2, 1.2) both;
+  }
+  #mh-preloader[data-play] .preload-ring {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: preload-ring 1.05s cubic-bezier(0.55, 0.1, 0.35, 1) 0.1s forwards;
+  }
+  #mh-preloader[data-play] .preload-step-1 {
+    animation:
+      preload-cap-in 0.15s ease-out 0.1s both,
+      preload-cap-out 0.1s ease-in 0.45s forwards;
+  }
+  #mh-preloader[data-play] .preload-step-2 {
+    animation:
+      preload-cap-in 0.15s ease-out 0.5s both,
+      preload-cap-out 0.1s ease-in 0.82s forwards;
+  }
+  #mh-preloader[data-play] .preload-step-3 {
+    animation: preload-cap-in 0.18s ease-out 0.88s both;
+  }
+}
+@keyframes preload-out {
+  to { opacity: 0; visibility: hidden; }
+}
+@keyframes preload-content-out {
+  to { opacity: 0; transform: scale(1.06); }
+}
+@keyframes preload-glow {
+  0% { opacity: 0; }
+  60% { opacity: 1; }
+  100% { opacity: 0.8; }
+}
+@keyframes preload-mark-in {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes preload-ring {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes preload-cap-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes preload-cap-out {
+  to { opacity: 0; transform: translateY(-6px); }
+}

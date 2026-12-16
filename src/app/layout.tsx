@@ -8,6 +8,7 @@ import { Footer } from "@/components/layout/footer";
 import { SwashDefs } from "@/components/ui/swash";
 import { VoiceWidget } from "@/components/layout/voice-widget";
 import { LeadPopup } from "@/components/layout/lead-popup";
+import { Preloader } from "@/components/layout/preloader";
 import { site } from "@/content/site";
 import { ogImage } from "@/lib/metadata";
 import "./globals.css";
@@ -47,6 +48,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${GeistSans.variable} ${GeistMono.variable} ${bricolage.variable}`}
     >
       <body className="grain flex min-h-dvh flex-col">
+        {/* First in <body>, so it covers the page before anything below it is painted. */}
+        <Preloader />
         <SwashDefs />
         <a
           href="#main"
