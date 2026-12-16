@@ -400,3 +400,111 @@
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   mix-blend-mode: overlay;
 }
+
+/*
+ * Homepage intro (src/components/home/hero-intro.tsx): 1.5 s, once per session.
+ * Everything is keyed off [data-intro="play"] on the hero, which an inline script sets
+ * before the first paint and removes when the intro ends. Without it, none of this applies.
+ *   0.00-0.35  applicants arrive          0.35-0.85  scan line reads them
+ *   0.80-1.20  ranked shortlist forms     1.20-1.50  hand-over to the demo card
+ * Text rises in over 0.05-1.1 s and is readable from the first frame (the headline only moves).
+ */
+.intro-scene {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-intro="play"] .intro-scene {
+    display: block;
+    animation: intro-fade-out 0.3s ease-in 1.2s both;
+  }
+  [data-intro="play"] .intro-stage {
+    animation: intro-stage-in 0.3s ease-out 1.2s both;
+  }
+  [data-intro="play"] .intro-rise {
+    animation: intro-rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0s) both;
+  }
+  [data-intro="play"] .intro-lift {
+    animation: intro-lift 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) 0.1s both;
+  }
+  [data-intro="play"] .intro-ping {
+    animation: intro-ping 0.9s ease-out infinite;
+  }
+  [data-intro="play"] .intro-label-a {
+    animation: intro-fade-out 0.15s ease-in 0.82s both;
+  }
+  [data-intro="play"] .intro-label-b {
+    animation: intro-fade-in 0.2s ease-out 0.9s both;
+  }
+  [data-intro="play"] .intro-dot {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    margin: -5px 0 0 -5px;
+    border-radius: 9999px;
+    background: rgb(255 255 255 / 0.55);
+    box-shadow: 0 0 0 4px rgb(255 255 255 / 0.06);
+    animation:
+      intro-dot-in 0.3s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d) both,
+      intro-dot-out 0.2s ease-in 0.8s forwards;
+  }
+  [data-intro="play"] .intro-dot-picked {
+    animation:
+      intro-dot-in 0.3s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d) both,
+      intro-dot-pick 0.2s ease-out var(--h) forwards,
+      intro-dot-out 0.2s ease-in 0.92s forwards;
+  }
+  [data-intro="play"] .intro-scan {
+    animation: intro-scan 0.5s cubic-bezier(0.45, 0, 0.55, 1) 0.35s both;
+  }
+  [data-intro="play"] .intro-row {
+    animation: intro-row-in 0.3s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d) both;
+  }
+}
+@keyframes intro-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes intro-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+@keyframes intro-stage-in {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes intro-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes intro-lift {
+  from { transform: translateY(12px); }
+  to { transform: none; }
+}
+@keyframes intro-ping {
+  from { opacity: 0.7; transform: scale(1); }
+  to { opacity: 0; transform: scale(2.6); }
+}
+@keyframes intro-dot-in {
+  from { opacity: 0; transform: scale(0.3) translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes intro-dot-out {
+  to { opacity: 0; transform: scale(0.4); }
+}
+@keyframes intro-dot-pick {
+  to {
+    background: #34e39c;
+    box-shadow: 0 0 0 5px rgb(52 227 156 / 0.18), 0 0 18px 2px rgb(52 227 156 / 0.6);
+    transform: scale(1.35);
+  }
+}
+@keyframes intro-scan {
+  0% { opacity: 0; transform: translateX(0); }
+  12% { opacity: 1; }
+  88% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(100%); }
+}
+@keyframes intro-row-in {
+  from { opacity: 0; transform: translateX(-18px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
