@@ -7,7 +7,7 @@ import { site } from "@/content/site";
 import { sendLead } from "@/lib/leads";
 
 /*
- * Lead capture pop-up. Opens once, about 25 seconds into a visit (counted from the
+ * Lead capture pop-up. Opens once, 9 seconds into a visit (counted from the
  * first page, so moving between pages doesn't restart the clock). Closing it keeps
  * it away for 7 days; sending the form keeps it away for good. Not shown on the
  * contact page, and it waits while another dialog (the product film) is open.
@@ -15,15 +15,17 @@ import { sendLead } from "@/lib/leads";
  * Add ?lead-popup to any URL to see it after 1 second (for checking the design).
  */
 
-const DELAY_MS = 25_000;
+const DELAY_MS = 9_000;
 const SNOOZE_DAYS = 7;
 const STORE = "mh-lead-popup";
 const VISIT = "mh-visit-start";
 const SKIP_PATHS = ["/contact-us/", "/start-free-trial/"];
 
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+// Digits with the usual separators (+, spaces, dashes, dots, brackets); 7 to 15 digits.
+const phoneOk = (v: string) => /^\+?[\d\s().-]+$/.test(v) && /^(\D*\d){7,15}\D*$/.test(v);
 
-type Errors = Partial<Record<"name" | "email" | "company" | "form", string>>;
+type Errors = Partial<Record<"name" | "email" | "phone" | "company" | "form", string>>;
 
 const read = (k: string, s: Storage | undefined) => {
   try {
@@ -58,6 +60,7 @@ const inputCls =
 const fields = [
   { name: "name", label: "Name", type: "text", auto: "name", placeholder: "Jordan Ortiz" },
   { name: "email", label: "Work email", type: "email", auto: "email", placeholder: "jordan@acme.com" },
+  { name: "phone", label: "Phone", type: "tel", auto: "tel", placeholder: "+1 555 010 0000" },
   { name: "company", label: "Company", type: "text", auto: "organization", placeholder: "Acme Staffing" },
 ] as const;
 
@@ -113,6 +116,7 @@ export function LeadPopup() {
     const next: Errors = {};
     if (!data.name?.trim()) next.name = "Please add your name.";
     if (!emailRe.test(data.email?.trim() ?? "")) next.email = "Please use a valid work email.";
+    if (!phoneOk(data.phone?.trim() ?? "")) next.phone = "Please add a valid phone number.";
     if (!data.company?.trim()) next.company = "Please add your company.";
     setErrors(next);
     if (Object.keys(next).length) {
@@ -125,6 +129,7 @@ export function LeadPopup() {
         name: data.name,
         email: data.email,
         company: data.company,
+        phone: data.phone,
         topic: "Book a live demo",
         source: "popup",
         page: window.location.pathname,
@@ -215,11 +220,11 @@ export function LeadPopup() {
                 Leave your details and we&apos;ll set up a 30-minute live demo on a role you&apos;re hiring for.
               </p>
 
-              <div className="mt-6 grid gap-3.5">
+              <div className="mt-6 grid gap-3.5 sm:grid-cols-2">
                 {fields.map((f) => {
                   const err = errors[f.name];
                   return (
-                    <div key={f.name}>
+                    <div key={f.name} className={f.name === "name" || f.name === "email" ? "sm:col-span-2" : undefined}>
                       <label htmlFor={`lp-${f.name}`} className="mb-1.5 block text-sm font-medium">
                         {f.label}
                       </label>

@@ -107,8 +107,8 @@ so earlier links still work.
 
 - **Log in** (menu bar, before "Start a Free Trial", and in the phone menu) goes to `loginHref` in `src/content/site.ts`,
   currently `https://app.merithyre.ai/`.
-- **Lead pop-up** (`src/components/layout/lead-popup.tsx`) asks for name, work email and company to book a live demo.
-  It opens 25 seconds into a visit (counted from the first page), once: closing it keeps it away for 7 days and
+- **Lead pop-up** (`src/components/layout/lead-popup.tsx`) asks for name, work email, phone and company to book a live demo.
+  It opens 9 seconds into a visit (counted from the first page), once: closing it keeps it away for 7 days and
   sending it keeps it away for good. It is skipped on the contact page and waits while the product film is open.
   Leads go to Zoho CRM (below), tagged with the page they came from. Add `?lead-popup` to any URL to see it after one second.
 
