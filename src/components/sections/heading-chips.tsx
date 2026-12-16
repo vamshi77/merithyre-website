@@ -180,7 +180,7 @@ export function SolutionsChips() {
         <span className="text-muted">weighted your way</span>
       </FloatChip>
       <FloatChip className="right-0 top-[36%]" tone="green" angle={-4} delay={4}>
-        <span className="font-display text-base font-bold">$149/mo, all in</span>
+        <span className="font-display text-base font-bold">From $149/mo</span>
       </FloatChip>
       <FloatChip className="right-12 -bottom-9" shape="pill" angle={3} delay={2.8}>
         <span className={`${pillIcon} bg-white/[0.06] text-white/80`}>
@@ -277,14 +277,14 @@ export function PricingHeroChips() {
   return (
     <>
       <FloatChip className="left-0 -top-6" angle={-5}>
-        <ChipText top="$149" bottom="/ month, every feature" topClass="font-display text-xl" />
+        <ChipText top="$119" bottom="/ month, billed annually" topClass="font-display text-xl" />
       </FloatChip>
       <FloatChip className="left-14 top-[44%]" tone="amber" shape="pill" angle={3} delay={1.6}>
         <span className={`${pillIcon} bg-[#2b1c04]/10`}>
           <Gift className="size-3.5" />
         </span>
-        <span className="font-semibold">$10 free credit</span>
-        <span className="text-[#2b1c04]/75">to start</span>
+        <span className="font-semibold">Free for 1 month</span>
+        <span className="text-[#2b1c04]/75">3 job orders</span>
       </FloatChip>
       <FloatChip className="left-4 -bottom-8" shape="pill" angle={-3} delay={3.2}>
         <span className={`${pillIcon} bg-mh-400/15 text-mh-300`}>
@@ -301,7 +301,7 @@ export function PricingHeroChips() {
       </FloatChip>
       <FloatChip className="right-0 top-[38%]" angle={-3} delay={3.8}>
         <span className="size-2.5 shrink-0 rounded-full bg-mh-400" />
-        <ChipText top="One plan" bottom="no feature tiers" />
+        <ChipText top="Save 20%" bottom="with annual billing" />
       </FloatChip>
       <FloatChip className="right-10 -bottom-9" angle={4} delay={1}>
         <span className={`${iconBox} bg-white/[0.06] text-mh-300`}>
@@ -396,8 +396,8 @@ export function ContactHeroChips() {
         <span className={`${pillIcon} bg-[#2b1c04]/10`}>
           <Gift className="size-3.5" />
         </span>
-        <span className="font-semibold">$10 free credit</span>
-        <span className="text-[#2b1c04]/75">to start</span>
+        <span className="font-semibold">Free for 1 month</span>
+        <span className="text-[#2b1c04]/75">3 job orders</span>
       </FloatChip>
     </>
   );

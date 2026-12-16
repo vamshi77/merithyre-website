@@ -10,7 +10,7 @@ import { site } from "@/content/site";
  */
 export const metadata: Metadata = {
   title: "Start a Free Trial",
-  description: "Start your free MeritHyre trial: $10 in free credit to spend on AI sourcing, screening, ranking and interviews.",
+  description: "Start your free MeritHyre trial: one month free on up to 3 job orders, with AI sourcing, screening, ranking and interviews.",
   robots: { index: false, follow: true },
   alternates: { canonical: site.trialHref },
 };
@@ -22,7 +22,7 @@ export default function StartFreeTrialPage() {
       <PageHero
         eyebrow="Free trial"
         title="Taking you to MeritHyre…"
-        body="Get $10 in free credit to spend on any feature. If nothing happens, use the button below."
+        body="Free for one month on up to 3 of your job orders. If nothing happens, use the button below."
       >
         <ButtonLink href={site.trialHref} size="lg" variant="sun" arrow className="mt-9">
           Start a Free Trial

@@ -12,7 +12,7 @@ export const contactSteps = [
   },
   {
     title: "Start free, or pick a plan",
-    body: "Start with $10 in free credit, then $149 a month for every feature. Cancel any time.",
+    body: "Try it free for a month on 3 job orders, or go straight to a plan. Cancel any time.",
   },
 ];
 
@@ -59,7 +59,7 @@ export const contactFaqs: { q: string; a: string }[] = [
   },
   {
     q: "Can I try MeritHyre without a call?",
-    a: "Yes. Every new account gets $10 in free credit to spend on any feature. Sign up with your work email and click the verification link we send.",
+    a: "Yes. Start a free trial and use MeritHyre for one month on up to 3 job orders. Sign up with your work email and click the verification link we send.",
   },
   {
     q: "Does it work with our ATS?",
@@ -67,7 +67,7 @@ export const contactFaqs: { q: string; a: string }[] = [
   },
   {
     q: "How much does it cost?",
-    a: "One plan with every feature for $149 a month, with no per-role or per-hire fees, and $10 in free credit to start. Large teams can talk to us about custom terms.",
+    a: "Plans start at $149 a month, or $119 a month billed annually, with no per-role or per-hire fees. Enterprise starts at $2,499 a month. See the pricing page for every plan.",
   },
   {
     q: "I'm already a customer. Where do I get help?",

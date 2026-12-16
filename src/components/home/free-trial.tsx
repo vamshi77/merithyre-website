@@ -9,15 +9,15 @@ const steps = [
   { icon: BadgeCheck, title: "Approved automatically", body: "Start on your first role." },
 ];
 
-/** The first four trial features read as the "what you get" list; the last is about sign-up. */
+/** The first four trial features read as the "what you get" list; the rest are about sign-up. */
 const included = trialPlan.features.slice(0, 4);
 
 const roles = [
-  { title: "Forklift Operator", meta: "186 screened · 12 AI interviews" },
+  { title: "Forklift Operator", meta: "2nd shift · 186 screened" },
   { title: "Warehouse Shift Lead", meta: "Shortlist ready · 3 to approve" },
 ];
 
-/** Decorative "trial wallet": the $10 credit and the roles it is running on. No per-use prices shown. */
+/** Decorative "trial pass": what the month looks like, three job orders and a day counter. */
 function TrialPass() {
   return (
     <div aria-hidden className="relative mx-auto w-full max-w-[420px] lg:mx-0">
@@ -29,21 +29,21 @@ function TrialPass() {
             </span>
             <span className="leading-tight">
               <span className="block font-semibold text-fg">Free Trial</span>
-              <span className="block text-xs text-muted">Every feature · $0</span>
+              <span className="block text-xs text-muted">Full pipeline · $0</span>
             </span>
           </span>
           <span className="rounded-full bg-mh-400/15 px-2.5 py-1 text-xs font-medium text-mh-300">Active</span>
         </div>
 
         <div className="mt-5 flex items-baseline justify-between text-xs text-muted">
-          <span>Free credit</span>
-          <span className="font-display text-lg font-bold tabular-nums text-fg">${trialPlan.credit}.00</span>
+          <span>Day 4 of 30</span>
+          <span>26 days left</span>
         </div>
         <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/10">
-          <span className="block h-full w-[72%] rounded-full bg-[linear-gradient(90deg,var(--color-mh-400),var(--color-sun-400))]" />
+          <span className="block h-full w-[13%] rounded-full bg-[linear-gradient(90deg,var(--color-mh-400),var(--color-sun-400))]" />
         </div>
 
-        <p className="mt-5 text-xs text-muted">Running on</p>
+        <p className="mt-5 text-xs text-muted">Job orders · 2 of 3 used</p>
         <ul className="mt-2 space-y-1.5">
           {roles.map((r) => (
             <li key={r.title} className="flex items-center gap-3 rounded-xl bg-white/[0.05] px-3 py-2.5 text-[13px]">
@@ -61,13 +61,13 @@ function TrialPass() {
             <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-white/[0.04]">
               <Plus className="size-3.5" />
             </span>
-            Add another role
+            Add your third role
           </li>
         </ul>
       </div>
       <div className="relative -mt-4 ml-6 flex w-fit -rotate-[4deg] items-center gap-2 rounded-full bg-sun-400 px-4 py-2.5 text-sm font-semibold text-[#2a1a02] shadow-[0_20px_40px_-16px_rgb(0_0_0/0.7)] transition-[rotate,scale] duration-500 ease-out hover:rotate-0 hover:scale-105">
         <Gift className="size-4" />
-        ${trialPlan.credit} free credit
+        Free for 1 month
       </div>
     </div>
   );
@@ -92,12 +92,12 @@ export function FreeTrial() {
               id="free-trial-title"
               className="mt-3 font-display text-[clamp(2.1rem,4.4vw,3.4rem)] font-bold leading-[1.02] tracking-[-0.035em] text-white"
             >
-              Try it on your real roles.
+              Try it on 3 real roles.
               <br />
-              $10 on us.
+              Free for a month.
             </h2>
             <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-white/80">
-              Get ${trialPlan.credit} in free credit and spend it on any feature, on your own job orders. No contract, and
+              Run the full MeritHyre pipeline on up to 3 of your own job orders for one month, at no cost. No contract, and
               nothing to install.
             </p>
 
@@ -132,7 +132,7 @@ export function FreeTrial() {
                 Start a Free Trial
               </ButtonLink>
               <ButtonLink href="/pricing/" size="lg" variant="secondary" className="border-white/30 bg-black/20 backdrop-blur-sm">
-                See pricing
+                Compare plans
               </ButtonLink>
             </div>
           </div>
