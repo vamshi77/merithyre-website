@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/merithyre-website/_next/static/chunks/2c-71dxo-y58k.js"
+4:"/merithyre-website/_next/static/chunks/3_ycsjw23nmlw.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:I[5014,["$3","$4"],"default"]
+c:I[97367,["$3","$4"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3","$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=https://app.merithyre.ai/"}],["$","section",null,{"className":"relative px-5 pb-14 pt-14 sm:px-6 sm:pb-20 sm:pt-20","children":[["$","div",null,{"aria-hidden":true,"className":"bg-hero-center pointer-events-none absolute inset-x-0 -top-40 bottom-0"}],["$","div",null,{"className":"relative mx-auto max-w-[1180px]","children":["$undefined",["$","div",null,{"className":"mx-auto max-w-4xl text-center","children":[["$","p",null,{"className":"text-[15px] font-medium text-mh-300 text-mh-200","children":"Free trial"}],["$","h1",null,{"className":"mt-4 font-display text-[clamp(2.7rem,6.4vw,5rem)] font-bold leading-[0.98] tracking-[-0.04em] text-white","children":"Taking you to MeritHyre…"}],["$","p",null,{"className":"mx-auto mt-7 max-w-2xl text-[17px] leading-relaxed text-white/80 sm:text-xl sm:leading-relaxed","children":"Get $10 in free credit to spend on any feature. If nothing happens, use the button below."}],["$","a",null,{"href":"https://app.merithyre.ai/","className":"group inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-medium transition-[background-color,border-color,color,transform,box-shadow,translate] duration-200 active:translate-y-px bg-sun-400 text-[#2a1a02] hover:-translate-y-0.5 hover:bg-sun-300 hover:shadow-[0_14px_30px_-14px_rgb(246_183_78/0.65)] h-[52px] px-7 text-base mt-9","children":["Start a Free Trial",["$","$Lb",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-4 transition-transform duration-200 group-hover:translate-x-0.5","aria-hidden":true}]]}]]}]]}],"$undefined"]}]],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$9"}}]]
+1:[["children",{"s":"start-free-trial","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#09090a"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Start a Free Trial | MeritHyre"}],["$","meta","1",{"name":"description","content":"Start your free MeritHyre trial: $10 in free credit to spend on AI sourcing, screening, ranking and interviews."}],["$","meta","2",{"name":"application-name","content":"MeritHyre"}],["$","meta","3",{"name":"robots","content":"noindex, follow"}],["$","link","4",{"rel":"canonical","href":"https://app.merithyre.ai"}],["$","meta","5",{"property":"og:title","content":"Start a Free Trial | MeritHyre"}],["$","meta","6",{"property":"og:description","content":"Start your free MeritHyre trial: $10 in free credit to spend on AI sourcing, screening, ranking and interviews."}],["$","meta","7",{"property":"og:site_name","content":"MeritHyre"}],["$","meta","8",{"property":"og:image","content":"https://merithyre.ai/og.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"MeritHyre: Hire at machine speed. Decide like a human."}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Start a Free Trial | MeritHyre"}],["$","meta","15",{"name":"twitter:description","content":"Start your free MeritHyre trial: $10 in free credit to spend on AI sourcing, screening, ranking and interviews."}],["$","meta","16",{"name":"twitter:image","content":"https://merithyre.ai/og.png"}],["$","link","17",{"rel":"icon","href":"/merithyre-website/favicon.ico?favicon.33r9ugy_vmsj0.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","18",{"rel":"icon","href":"/merithyre-website/icon.svg?icon.2-j76fbzjy228.svg","sizes":"any","type":"image/svg+xml"}],["$","link","19",{"rel":"apple-touch-icon","href":"/merithyre-website/apple-icon.png?apple-icon.0ik7eni7b-exz.png","sizes":"180x180","type":"image/png"}],["$","$L14","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$9"}},"a":"$@16","u":"$@17","b":"pM-9E4qwGPPtMF8agmWU-"}
+e:null
+17:true
+9:300
+9:C
+16:0
+7:"$undefined"
+15:"$undefined"
+f:"$undefined"
