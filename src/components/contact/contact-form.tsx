@@ -22,8 +22,10 @@ const planNames: Record<string, string> = {
 };
 
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+// Digits with the usual separators (+, spaces, dashes, dots, brackets); 7 to 15 digits.
+const phoneOk = (v: string) => /^\+?[\d\s().-]+$/.test(v) && /^(\D*\d){7,15}\D*$/.test(v);
 
-type Errors = Partial<Record<"name" | "company" | "email" | "form", string>>;
+type Errors = Partial<Record<"name" | "company" | "email" | "phone" | "form", string>>;
 
 const inputCls =
   "h-12 w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 text-[15px] text-fg placeholder:text-subtle transition-[border-color,box-shadow] focus:border-mh-400/70 focus:outline-none focus:ring-4 focus:ring-mh-400/15 aria-[invalid=true]:border-red-400/70";
@@ -53,6 +55,8 @@ export function ContactForm() {
     if (!data.name?.trim()) next.name = "Please add your name.";
     if (!data.company?.trim()) next.company = "Please add your company.";
     if (!emailRe.test(data.email?.trim() ?? "")) next.email = "Please use a valid work email.";
+    // Zoho CRM requires Mobile on the webform, so the phone is required here too.
+    if (!phoneOk(data.phone?.trim() ?? "")) next.phone = "Please add a valid phone number.";
     setErrors(next);
     if (Object.keys(next).length) {
       const first = Object.keys(next)[0];
@@ -108,7 +112,7 @@ export function ContactForm() {
             { name: "name", label: "Name", type: "text", auto: "name", placeholder: "Jordan Ortiz" },
             { name: "company", label: "Company", type: "text", auto: "organization", placeholder: "Acme Staffing" },
             { name: "email", label: "Work email", type: "email", auto: "email", placeholder: "jordan@acme.com" },
-            { name: "phone", label: "Phone (optional)", type: "tel", auto: "tel", placeholder: "(555) 010-0000" },
+            { name: "phone", label: "Phone", type: "tel", auto: "tel", placeholder: "(555) 010-0000" },
           ] as const
         ).map((f) => {
           const err = f.name in errors ? errors[f.name as keyof Errors] : undefined;
