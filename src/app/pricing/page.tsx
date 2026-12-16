@@ -15,7 +15,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { abs, breadcrumbSchema, graph, webPageSchema } from "@/lib/schema";
 
 const metaDescription =
-  "AI recruitment automation from $149/month, or $119/month billed annually. Starter, Growth and Scale plans, Enterprise from $2,499/month, a free month on 3 job orders, and the full pipeline on every plan.";
+  "AI recruitment software from $149/month, or $119 billed annually. Starter, Growth, Scale and Enterprise plans, a free month on 3 job orders, no per-role fees.";
 
 export const metadata: Metadata = pageMetadata({
   title: "Pricing: AI Recruitment Software from $149/Month",

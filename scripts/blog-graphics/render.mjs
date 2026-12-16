@@ -13,6 +13,7 @@ import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 import sharp from "sharp";
 import { documentFor } from "./templates.mjs";
+import { SHARE_OUT, writeShareImage } from "./share-images.mjs";
 
 // Playwright is installed globally in some environments, so resolve it with require (honours NODE_PATH).
 const { chromium } = createRequire(import.meta.url)("playwright");
@@ -101,6 +102,8 @@ for (const job of selected) {
     const out = path.join(OUT, `${job.name}.webp`);
     const info = await sharp(png).webp({ quality: 88, effort: 6, smartSubsample: true }).toFile(out);
     manifest[job.name] = { src: `/blog/graphics/${job.name}.webp`, width: info.width, height: info.height, alt: job.spec.alt };
+    // Covers double as share images: LinkedIn and some chat apps skip WebP, so also write a 1200x630 JPG.
+    if (job.name.endsWith("-cover")) await writeShareImage(png, job.name);
     console.log(`  ✓ ${job.name} (${info.width}x${info.height}, ${Math.round(info.size / 1024)} KB)`);
   } catch (e) {
     failed++;
@@ -118,6 +121,7 @@ if (!filters.length) {
     if (!seen.has(name)) {
       delete latest[name];
       rmSync(path.join(OUT, `${name}.webp`), { force: true });
+      rmSync(path.join(SHARE_OUT, `${name}.jpg`), { force: true });
     }
   }
 }

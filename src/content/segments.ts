@@ -30,7 +30,7 @@ export const segments: Segment[] = [
     meta: {
       title: "AI Recruiting for Staffing Agencies",
       description:
-        "Submit faster and win more mandates. MeritHyre sources, screens and interviews candidates overnight so recruiters spend the day submitting. Plans from $149/month.",
+        "Submit faster and win more mandates. MeritHyre sources, screens and interviews overnight so recruiters spend the day submitting. Plans from $149/month.",
     },
     hero: {
       eyebrow: "For staffing agencies",
@@ -252,7 +252,7 @@ export const segments: Segment[] = [
     meta: {
       title: "AI Hiring for Startups Without a Recruiter",
       description:
-        "Hire well before you have a recruiter. MeritHyre writes the JD, screens applicants, runs first interviews and ranks a shortlist. From $149/month, cancel any time.",
+        "Hire well before you have a recruiter. MeritHyre writes the JD, screens applicants, runs first interviews and ranks a shortlist. From $149/month.",
     },
     hero: {
       eyebrow: "For startups",

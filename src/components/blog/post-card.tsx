@@ -46,7 +46,7 @@ export function PostCard({ post, feature, className }: { post: PostSummary; feat
             "relative size-full object-cover transition-[scale] duration-700 ease-out group-hover:scale-[1.03]",
             feature && "lg:aspect-[40/21] lg:h-auto",
           )}
-          {...(feature ? { fetchPriority: "high" as const } : {})}
+          {...(feature ? { loading: "eager" as const, fetchPriority: "high" as const } : {})}
         />
       </div>
       <div className={cn("flex flex-1 flex-col", feature ? "p-7 sm:p-10" : "p-6")}>

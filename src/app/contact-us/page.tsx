@@ -86,7 +86,7 @@ export default function ContactPage() {
                     <a
                       href={o.href}
                       {...(o.href.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {})}
-                      className="mt-2 inline-block break-all text-sm font-medium text-mh-300 hover:text-mh-200"
+                      className="-mb-2 inline-block break-all py-2 text-sm font-medium text-mh-300 hover:text-mh-200"
                     >
                       {o.cta}
                     </a>
@@ -137,7 +137,7 @@ export default function ContactPage() {
           <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {contactRoutes.map((r, i) => {
               const Icon = routeIcons[r.key];
-              const linkCls = "mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-mh-300 transition-colors hover:text-mh-200";
+              const linkCls = "mt-3 -mb-2 inline-flex items-center gap-1.5 py-2 text-sm font-medium text-mh-300 transition-colors hover:text-mh-200";
               return (
                 <li
                   key={r.key}
@@ -155,12 +155,12 @@ export default function ContactPage() {
                       <ArrowRight aria-hidden className="size-3.5 transition-transform group-hover:translate-x-0.5" />
                     </TopicLink>
                   ) : (
-                    <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2">
-                      <a href={r.href} className={linkCls.replace("mt-5 ", "")}>
+                    <div className="mt-3 flex flex-wrap gap-x-4">
+                      <a href={r.href} className={linkCls.replace("mt-3 ", "")}>
                         {r.cta}
                         <ArrowRight aria-hidden className="size-3.5" />
                       </a>
-                      <a href={site.loginHref} className={linkCls.replace("mt-5 ", "")}>
+                      <a href={site.loginHref} className={linkCls.replace("mt-3 ", "")}>
                         Sign in
                         <ArrowUpRight aria-hidden className="size-3.5" />
                       </a>

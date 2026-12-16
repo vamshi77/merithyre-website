@@ -50,7 +50,7 @@ const rows: Row[] = [
     icon: Phone,
     label: "Phone",
     value: (
-      <a href={site.contact.phoneHref} className="hover:text-mh-200">
+      <a href={site.contact.phoneHref} className="-my-2 inline-block py-2 hover:text-mh-200">
         {site.contact.phone}
       </a>
     ),
@@ -60,7 +60,7 @@ const rows: Row[] = [
     icon: Mail,
     label: "Email",
     value: (
-      <a href={`mailto:${site.contact.email}`} className="break-all hover:text-mh-200">
+      <a href={`mailto:${site.contact.email}`} className="-my-2 inline-block break-all py-2 hover:text-mh-200">
         {site.contact.email}
       </a>
     ),
@@ -90,15 +90,16 @@ export function ContactLocation() {
           <div className="reveal card flex flex-col p-6 sm:p-7">
             <dl className="divide-y divide-white/[0.07]">
               {rows.map((r) => (
-                <div key={r.label} className="flex gap-4 py-4 first:pt-0">
-                  <span className="grid size-10 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-mh-300">
-                    <r.icon aria-hidden className="size-5" />
-                  </span>
-                  <div className="min-w-0">
-                    <dt className="text-[13px] font-medium text-subtle">{r.label}</dt>
-                    <dd className="mt-0.5 text-[16px] font-medium text-fg">{r.value}</dd>
-                    {r.note && <dd className="mt-0.5 text-sm text-muted">{r.note}</dd>}
-                  </div>
+                // dt/dd must sit directly in the row div (valid dl), so the icon lives inside the dt.
+                <div key={r.label} className="group relative min-w-0 py-4 pl-14 first:pt-0">
+                  <dt className="text-[13px] font-medium text-subtle">
+                    <span aria-hidden className="absolute left-0 top-4 grid size-10 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-mh-300 group-first:top-0">
+                      <r.icon className="size-5" />
+                    </span>
+                    {r.label}
+                  </dt>
+                  <dd className="mt-0.5 text-[16px] font-medium text-fg">{r.value}</dd>
+                  {r.note && <dd className="mt-0.5 text-sm text-muted">{r.note}</dd>}
                 </div>
               ))}
             </dl>

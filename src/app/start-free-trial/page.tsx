@@ -10,6 +10,7 @@ import { site } from "@/content/site";
  */
 export const metadata: Metadata = {
   title: "Start a Free Trial",
+  description: "Start your free MeritHyre trial: one month free on up to 3 job orders, with AI sourcing, screening, ranking and interviews.",
   robots: { index: false, follow: true },
   alternates: { canonical: site.trialHref },
 };

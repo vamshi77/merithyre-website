@@ -26,7 +26,9 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   const path = `/blog/${post.slug}/`;
   // Search results get the short seoTitle (<= 60 chars); share cards keep the full headline.
   const base = pageMetadata({ title: post.seoTitle, description: post.description, path, absoluteTitle: true });
-  const image = { url: post.image.src, width: post.image.width, height: post.image.height, alt: post.image.alt };
+  // Share cards use the JPG copy of the cover (public/blog/og/, made by scripts/blog-graphics): LinkedIn skips WebP.
+  const shareSrc = post.image.src.replace("/blog/graphics/", "/blog/og/").replace(/\.webp$/, ".jpg");
+  const image = { url: shareSrc, width: 1200, height: 630, alt: post.image.alt };
   return {
     ...base,
     authors: [{ name: blogAuthor.name, url: "/about-us/" }],
@@ -43,7 +45,7 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
       authors: [blogAuthor.name],
       images: [image],
     },
-    twitter: { card: "summary_large_image", site: "@merithyre", title: post.title, description: post.description, images: [post.image.src] },
+    twitter: { card: "summary_large_image", site: "@merithyre", title: post.title, description: post.description, images: [shareSrc] },
   };
 }
 
@@ -73,13 +75,13 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
             <nav aria-label="Breadcrumb">
               <ol className="flex items-center justify-center gap-1.5 text-sm text-white/65">
                 <li className="flex shrink-0 items-center gap-1.5">
-                  <Link href="/" className="hover:text-white">
+                  <Link href="/" className="-my-2 inline-block py-2 hover:text-white">
                     Home
                   </Link>
                   <ChevronRight aria-hidden className="size-3.5 text-white/40" />
                 </li>
                 <li className="flex shrink-0 items-center gap-1.5">
-                  <Link href="/blog/" className="hover:text-white">
+                  <Link href="/blog/" className="-my-2 inline-block py-2 hover:text-white">
                     Blog
                   </Link>
                   <ChevronRight aria-hidden className="size-3.5 text-white/40" />
@@ -123,6 +125,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
               width={post.image.width}
               height={post.image.height}
               sizes="(min-width: 1120px) 1080px, 100vw"
+              loading="eager"
               fetchPriority="high"
               className="h-auto w-full"
             />

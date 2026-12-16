@@ -6,7 +6,7 @@ import { footerNav } from "@/content/navigation";
 import { regulations, site } from "@/content/site";
 
 function FooterLink({ href, children }: { href: string; children: React.ReactNode }) {
-  const cls = "text-sm text-muted underline-offset-4 transition-colors hover:text-fg hover:underline hover:decoration-white/30";
+  const cls = "-my-1.5 inline-block py-1.5 text-sm text-muted underline-offset-4 transition-colors hover:text-fg hover:underline hover:decoration-white/30";
   return href.startsWith("http") ? (
     <a href={href} className={cls}>
       {children}
@@ -37,13 +37,13 @@ export function Footer() {
             <ul className="mt-6 space-y-2.5 text-sm text-muted">
               <li className="flex items-center gap-2.5">
                 <Phone aria-hidden className="size-4 text-mh-400" />
-                <a href={site.contact.phoneHref} className="hover:text-fg">
+                <a href={site.contact.phoneHref} className="-my-2 inline-block py-2 hover:text-fg">
                   {site.contact.phone}
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail aria-hidden className="size-4 text-mh-400" />
-                <a href={`mailto:${site.contact.email}`} className="hover:text-fg">
+                <a href={`mailto:${site.contact.email}`} className="-my-2 inline-block py-2 hover:text-fg">
                   {site.contact.email}
                 </a>
               </li>

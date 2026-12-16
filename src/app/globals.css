@@ -330,7 +330,27 @@
     overflow-x: auto;
     border: 1px solid rgb(0 0 0 / 0.1);
     border-radius: 16px;
-    background: #fff;
+    /* Scroll shadows: a soft edge shows on whichever side has more table, and disappears at the end. */
+    background:
+      linear-gradient(90deg, #fff 30%, rgb(255 255 255 / 0)) left / 48px 100% no-repeat local,
+      linear-gradient(270deg, #fff 30%, rgb(255 255 255 / 0)) right / 48px 100% no-repeat local,
+      radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 0.16), transparent) left / 16px 100% no-repeat scroll,
+      radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 0.16), transparent) right / 16px 100% no-repeat scroll,
+      #fff;
+  }
+  /* Tables are at least 520px wide, so on phones every one scrolls sideways: say so. */
+  @media (max-width: 599px) {
+    .article .table-scroll::before {
+      content: "Swipe to see the full table \2192";
+      position: sticky;
+      left: 0;
+      display: block;
+      width: max-content;
+      padding: 0.55em 1em 0.1em;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: rgb(0 0 0 / 0.5);
+    }
   }
   .article table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 0.92rem; line-height: 1.55; }
   .article th { background: var(--color-paper-2); color: var(--color-ink); font-weight: 600; text-align: left; }

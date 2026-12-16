@@ -43,7 +43,7 @@ function BillingSwitch({ billing, onChange }: { billing: Billing; onChange: (b: 
         >
           {o.label}
           {o.id === "annual" && (
-            <span className={cn("rounded-full px-1.5 py-px text-[10px] font-bold", billing === "annual" ? "bg-mh-600 text-white" : "bg-mh-400 text-[#062012]")}>
+            <span className={cn("rounded-full px-1.5 py-px text-[11px] font-bold", billing === "annual" ? "bg-mh-600 text-white" : "bg-mh-400 text-[#062012]")}>
               Save 20%
             </span>
           )}

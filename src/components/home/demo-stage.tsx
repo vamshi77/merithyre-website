@@ -169,7 +169,9 @@ export function DemoStage() {
                       poster={poster ? withBase(poster) : undefined}
                       muted={muted}
                       playsInline
-                      preload="auto"
+                      // 3 MB film: fetch it only once the card is on screen (the poster shows until then),
+                      // so it never competes with the page's own fonts and images on a phone.
+                      preload={inView ? "auto" : "none"}
                       onTimeUpdate={(e) => {
                         const v = e.currentTarget;
                         if (v.duration) setFilmProgress(v.currentTime / v.duration);

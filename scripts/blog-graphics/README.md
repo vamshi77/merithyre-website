@@ -9,6 +9,8 @@ specs/<post-short-name>.json   one file per post: what each graphic shows
 templates.mjs                  the templates (HTML + CSS)
 brand.mjs                      fonts, logo and icons (lucide)
 render.mjs                     renders specs to public/blog/graphics/*.webp
+share-images.mjs               JPG copies of covers in public/blog/og/ for share cards (LinkedIn skips WebP);
+                               render.mjs calls it, or run it alone to redo every cover
 src/content/blog/graphics.json manifest written by render.mjs, read by the WordPress import
 ```
 
@@ -71,7 +73,7 @@ merithyre. app icon. Icons are [lucide](https://lucide.dev/icons) names, such as
 
 ### Covers and banners (dark)
 
-`template: "cover"` (1600 x 840, also the share image) or `"banner"` (a graphic in the article body):
+`template: "cover"` (1600 x 840; a 1200 x 630 JPG copy in public/blog/og/ is the share image) or `"banner"` (a graphic in the article body):
 
 - `title` (keep it under about 60 characters; defaults to the post title), `highlight` (words at the
   end of the title that get the green-to-gold underline), `kicker?` (one short line), `category`
