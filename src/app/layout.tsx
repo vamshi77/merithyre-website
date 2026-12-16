@@ -6,6 +6,7 @@ import { Announcement } from "@/components/layout/announcement";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { SwashDefs } from "@/components/ui/swash";
+import { VoiceWidget } from "@/components/layout/voice-widget";
 import { site } from "@/content/site";
 import { ogImage } from "@/lib/metadata";
 import "./globals.css";
@@ -58,6 +59,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <Footer />
+        <VoiceWidget />
       </body>
     </html>
   );

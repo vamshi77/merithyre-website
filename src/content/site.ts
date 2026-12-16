@@ -24,6 +24,16 @@ export const site = {
   /** Free trial: request with a work email, verified by an emailed link, then approved automatically. */
   trialHref: "/start-free-trial/",
   /**
+   * Eva Speaks voice agent (VoiceOps widget): the floating "Talk to us" button on every page.
+   * The key is public and locked to the allow-list in the Eva Speaks dashboard (Website keys),
+   * so calls only connect on those domains. Title, colours and position come from that
+   * dashboard; set key to "" to remove the widget.
+   */
+  voiceWidget: {
+    key: "wgt_PYGF3BxxRaCGT78JGEugH8WvN6GsfeKW",
+    src: "https://api1.evaspeaks.ai/api/v1/widget/script.js",
+  },
+  /**
    * Product demo video for the homepage hero. Fill in ONE of these and the
    * "Watch the demo" button plays it; while both are empty it shows a
    * "coming soon / book a live demo" message.
