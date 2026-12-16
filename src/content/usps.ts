@@ -28,8 +28,8 @@ export const usps = [
     proof: "Live in under a day",
   },
   {
-    title: "Built by recruiters, priced per seat",
-    body: "Designed by a team that ran a staffing agency for 20 years. No contract and no per-role fees.",
-    proof: "From $99/month",
+    title: "Built by recruiters, priced to grow with you",
+    body: "Designed by a team that ran a staffing agency for 20 years. Pay monthly or save 20% annually, with no per-role fees.",
+    proof: "From $149/month",
   },
 ] as const;

@@ -8,33 +8,21 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-export type Plan = {
-  name: string;
-  price: number;
-  unit: string;
-  blurb: string;
-  features: string[];
-  cta: string;
-  segment: "agency" | "startup" | "smb" | "enterprise";
-  tag?: string;
-  featured?: boolean;
-  /** Where the button goes (defaults to the demo form). */
-  href?: string;
-  /** The free trial tier: styled apart from the paid plans. */
-  trial?: boolean;
-};
+/*
+ * Pricing, matching the billing page in the MeritHyre app (Starter, Growth, Scale,
+ * Enterprise, plus monthly add-ons). Change prices here and the pricing page, the
+ * recruiter slider, the "from $…" copy and the structured data all follow.
+ */
 
-/** Free for one month on up to 3 job orders, on either tab. */
-export const trialPlan: Plan = {
+/** Free for one month on up to 3 job orders. */
+export const trialPlan = {
   name: "Free Trial",
   price: 0,
   unit: "for 1 month",
   blurb: "Run MeritHyre on 3 of your real job orders for a month, free.",
-  segment: "agency",
   cta: "Start a Free Trial",
   href: "https://app.merithyre.ai/",
   tag: "Free for 1 month",
-  trial: true,
   features: [
     "Up to 3 job orders",
     "AI sourcing, screening & ranking",
@@ -45,77 +33,117 @@ export const trialPlan: Plan = {
   ],
 };
 
-export const agencyPlan: Plan = {
-  name: "Staffing Agencies",
-  price: 99,
-  unit: "per recruiter / month",
-  blurb: "Every pipeline feature included. Priced per seat, so it grows with your desk.",
-  segment: "agency",
-  cta: "Book an agency demo",
-  features: [
-    "Unlimited job campaigns",
-    "AI sourcing across all connected boards",
-    "Automated screening & ranking",
-    "AI voice, video & text interviews",
-    "Candidate Insights Reports",
-    "Integrates with any tool in your stack",
-    "Full compliance audit trail",
-  ],
+/** Monthly or annual billing. Annual is about 20% less than paying monthly. */
+export type Billing = "monthly" | "annual";
+
+export type PaidPlan = {
+  id: "starter" | "growth" | "scale";
+  name: string;
+  blurb: string;
+  /** Price per month when billed monthly. */
+  monthly: number;
+  /** Effective price per month when billed annually (charged once a year). */
+  annual: number;
+  /** Users included; the recruiter slider recommends the smallest plan that fits. */
+  users: number;
+  tag?: string;
+  featured?: boolean;
+  features: string[];
 };
 
-export const inHousePlans: Plan[] = [
+/** Self-serve plans. */
+export const paidPlans: PaidPlan[] = [
   {
-    name: "Startups",
-    price: 99,
-    unit: "/ month",
-    blurb: "All features. Cancel any time.",
-    segment: "startup",
-    cta: "Get started",
+    id: "starter",
+    name: "Starter",
+    blurb: "Solo recruiters and early-stage teams hiring their first roles.",
+    monthly: 149,
+    annual: 119,
+    users: 2,
     features: [
-      "Unlimited job campaigns",
-      "AI sourcing, screening, ranking & interviews",
-      "Candidate Insights Reports for every interview",
-      "Integrates with any tool, or runs standalone",
-      "Setup in under a day",
-      "No annual commitment",
+      "2 users · 5 active jobs",
+      "Up to 1,000 candidates in your database",
+      "3M AI tokens / month (resumes, questions, in-app chat)",
+      "300 video screening minutes / month",
+      "500 SMS and 5,000 emails / month",
+      "1 phone number",
+      "Email support, 48-hour SLA (business hours)",
     ],
   },
   {
-    name: "SMBs & Mid-Market",
-    price: 199,
-    unit: "/ month",
-    blurb: "The full pipeline for lean HR teams.",
-    segment: "smb",
-    cta: "Book a demo",
-    tag: "Unlimited roles",
+    id: "growth",
+    name: "Growth",
+    blurb: "Growing in-house teams running 10 to 30 roles at once.",
+    monthly: 449,
+    annual: 359,
+    users: 10,
+    tag: "Most popular",
     featured: true,
     features: [
-      "Unlimited concurrent open roles",
-      "AI sourcing, screening & ranking",
-      "AI voice, video & text interviews",
-      "Candidate Insights Reports for every interview",
-      "Integrates with your ATS, CRM and HRIS",
-      "Candidate self-booking for human stages",
-      "NYC LL144 compliance tools",
+      "10 users · 25 active jobs",
+      "Up to 10,000 candidates in your database",
+      "15M AI tokens / month",
+      "900 video minutes / month",
+      "2,000 SMS, 2,000 WhatsApp and 50,000 emails / month",
+      "3 phone numbers",
+      "1 native ATS connector with two-way sync",
+      "Priority email support, 24-hour SLA",
     ],
   },
   {
-    name: "Enterprise",
-    price: 299,
-    unit: "/ month",
-    blurb: "Volume pricing and an enterprise SLA.",
-    segment: "enterprise",
-    cta: "Talk to sales",
+    id: "scale",
+    name: "Scale",
+    blurb: "Mid-market companies with continuous, high-volume hiring.",
+    monthly: 1199,
+    annual: 959,
+    users: 30,
     features: [
-      "Unlimited roles and campaigns",
-      "Hybrid Evaluation Mode: a person approves every AI score",
-      "Audit trail for NYC LL144",
-      "Two-way sync with any tool in your stack",
-      "Dedicated onboarding & account management",
-      "Custom integrations",
+      "30 users · 100 active jobs",
+      "Up to 50,000 candidates in your database",
+      "40M AI tokens / month",
+      "2,500 video minutes / month",
+      "6,000 SMS, 6,000 WhatsApp and 200,000 emails / month",
+      "10 phone numbers",
+      "ATS connector (expandable) with custom field mapping",
+      "Dedicated email support, 4-hour SLA",
     ],
   },
 ];
+
+/** Sold through sales on an annual contract. */
+export const enterprisePlan = {
+  id: "enterprise" as const,
+  name: "Enterprise",
+  blurb: "Global enterprises, RPOs and staffing agencies.",
+  from: 2499,
+  features: [
+    "Unlimited users and jobs",
+    "100M AI tokens / month, with custom usage limits",
+    "Volume-discounted usage",
+    "Custom ATS and HRIS integrations",
+    "Signed DPA and MSA available",
+    "White-glove onboarding",
+    "Priority support, 1-hour SLA",
+  ],
+};
+
+/** Recurring add-ons, bought in the app on top of any plan. Prices per month. */
+export const addOns = [
+  { name: "Additional phone number", detail: "1 extra phone number", price: 12 },
+  { name: "SMS messages pack", detail: "1,000 extra SMS messages", price: 40 },
+  { name: "AI tokens pack", detail: "5,000,000 extra AI tokens", price: 60 },
+  { name: "Video minutes pack", detail: "500 extra video minutes", price: 80 },
+];
+
+/** The lowest list prices, for "from" copy around the site. */
+export const fromPrice = { monthly: paidPlans[0].monthly, annual: paidPlans[0].annual };
+
+/** The smallest self-serve plan that fits `users`, or null when only Enterprise does. */
+export function planForUsers(users: number) {
+  return paidPlans.find((p) => users <= p.users) ?? null;
+}
+
+export const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
 export const includedEverywhere: { title: string; body: string; icon: LucideIcon }[] = [
   { title: "AI sourcing", body: "Boards scanned and JD drafted for you", icon: ScanSearch },
@@ -132,27 +160,31 @@ export const pricingFaqs: { q: string; a: string }[] = [
     a: "Yes. Try MeritHyre free for one month on up to 3 job orders. Sign up with your work email, click the verification link we send, and your trial is approved automatically.",
   },
   {
-    q: "Is there a contract?",
-    a: "No. There's no long-term contract on any plan and no annual commitment.",
+    q: "How much does annual billing save?",
+    a: "About 20%. Billed annually, Starter is $119 a month ($1,428 a year) instead of $149, Growth is $359 instead of $449, and Scale is $959 instead of $1,199.",
   },
   {
-    q: "How does per-recruiter pricing work for agencies?",
-    a: "Agencies pay $99 per recruiter per month with every pipeline feature included. A five-recruiter desk is $495 a month.",
+    q: "Is there a contract?",
+    a: "Not on Starter, Growth or Scale: pay monthly and cancel any time, or pay annually to save about 20%. Enterprise is sold on an annual contract.",
+  },
+  {
+    q: "Which plan is right for a staffing agency?",
+    a: "Pick by the size of your desk. Starter includes 2 users, Growth 10 and Scale 30. Larger agencies and RPOs usually choose Enterprise, with unlimited users and jobs.",
+  },
+  {
+    q: "What if we need more messages, minutes or AI tokens?",
+    a: "Add a monthly add-on in the app: 1,000 SMS for $40, 500 video minutes for $80, 5M AI tokens for $60, or an extra phone number for $12. Or move up a plan.",
   },
   {
     q: "Are there per-role or per-hire fees?",
-    a: "No. You pay the plan price, with no per-role or per-hire fees.",
+    a: "No. You pay the plan price, plus any add-ons you choose, with no per-role or per-hire fees.",
   },
   {
     q: "Do we need an ATS?",
-    a: "No. MeritHyre runs standalone, or integrates with any ATS, CRM, HRIS or other tool you already use. Custom integrations are available on Enterprise.",
+    a: "No. MeritHyre runs standalone. Growth includes a native ATS connector with two-way sync, Scale adds custom field mapping, and Enterprise gets custom ATS and HRIS integrations.",
   },
   {
     q: "How long does setup take?",
     a: "Under a day. Connect your ATS (or don't), configure a role, and the pipeline starts working right away.",
-  },
-  {
-    q: "Is volume pricing available?",
-    a: "Yes, on the Enterprise plan. Tell us about your hiring volume and SLA needs and we'll put a quote together.",
   },
 ];

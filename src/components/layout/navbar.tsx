@@ -13,7 +13,7 @@ import { cn } from "@/lib/cn";
 const links = [
   // Hidden in the desktop bar between 1024 and 1279px, where there isn't room for every link.
   { label: "How it works", href: "/#how-it-works", wideOnly: true },
-  { label: "Pricing", href: "/pricing/", sticker: "$99" },
+  { label: "Pricing", href: "/pricing/", sticker: "$149" },
   { label: "About", href: "/about-us/" },
   { label: "Blog", href: site.blogUrl },
   { label: "Contact us", href: "/contact-us/" },

@@ -3,7 +3,7 @@ export const site = {
   url: "https://merithyre.ai",
   tagline: "AI-native recruitment automation",
   description:
-    "MeritHyre sources, screens, ranks and interviews every applicant, then hands your team a decision-ready shortlist. From $99/month. No contract.",
+    "MeritHyre sources, screens, ranks and interviews every applicant, then hands your team a decision-ready shortlist. From $149/month. Cancel any time.",
   contact: {
     phone: "650-374-4160",
     phoneHref: "tel:+16503744160",

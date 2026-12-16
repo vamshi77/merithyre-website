@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PricingTabs } from "@/components/pricing/pricing-tabs";
+import { AddOns } from "@/components/pricing/add-ons";
 import { PageHero } from "@/components/sections/page-hero";
 import { Swash } from "@/components/ui/swash";
 import { Faq } from "@/components/sections/faq";
@@ -14,10 +15,10 @@ import { pageMetadata } from "@/lib/metadata";
 import { abs, breadcrumbSchema, graph, webPageSchema } from "@/lib/schema";
 
 const metaDescription =
-  "AI recruitment automation from $99/month. $99 per recruiter for agencies, or $99 to $299 a month for in-house teams. Full pipeline on every plan, no contract.";
+  "AI recruitment automation from $149/month, or $119/month billed annually. Starter, Growth and Scale plans, Enterprise from $2,499/month, a free month on 3 job orders, and the full pipeline on every plan.";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Pricing: AI Recruitment Software from $99/Month",
+  title: "Pricing: AI Recruitment Software from $149/Month",
   description: metaDescription,
   path: "/pricing/",
 });
@@ -55,12 +56,14 @@ export default function PricingPage() {
         }
         body={
           <>
-            Every plan includes the full AI pipeline. <span className="whitespace-nowrap">No long-term contracts,</span>{" "}
-            <span className="whitespace-nowrap">no per-role fees.</span>
+            Every plan includes the full AI pipeline. <span className="whitespace-nowrap">Pay monthly or save 20% annually,</span>{" "}
+            <span className="whitespace-nowrap">with no per-role fees.</span>
           </>
         }
         after={<PricingTabs />}
       />
+
+      <AddOns />
 
 
       <section className="relative px-5 py-14 sm:px-6 sm:py-20">

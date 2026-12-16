@@ -59,7 +59,7 @@ export function Hero({ stats }: { stats: readonly { value: string; label: string
               Try it for 1 month on 3 job orders
               <ArrowRight aria-hidden className="size-3.5 transition-transform group-hover:translate-x-0.5" />
             </Link>
-            <span>Then from $99/month · No contract</span>
+            <span>Then from $149/month · Cancel any time</span>
           </div>
         </div>
 

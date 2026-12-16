@@ -12,7 +12,7 @@ export const contactSteps = [
   },
   {
     title: "Start free, or pick a plan",
-    body: "Try it free for a month on 3 job orders, or go straight to a plan. No contract on any plan.",
+    body: "Try it free for a month on 3 job orders, or go straight to a plan. Cancel any time.",
   },
 ];
 
@@ -67,7 +67,7 @@ export const contactFaqs: { q: string; a: string }[] = [
   },
   {
     q: "How much does it cost?",
-    a: "Plans start at $99 a month, with no contract and no per-role or per-hire fees. See the pricing page for every plan.",
+    a: "Plans start at $149 a month, or $119 a month billed annually, with no per-role or per-hire fees. Enterprise starts at $2,499 a month. See the pricing page for every plan.",
   },
   {
     q: "I'm already a customer. Where do I get help?",

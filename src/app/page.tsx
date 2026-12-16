@@ -16,7 +16,7 @@ import { Glow } from "@/components/ui/decor";
 import { SolutionsChips } from "@/components/sections/heading-chips";
 import { JsonLd } from "@/components/seo/json-ld";
 import { homeQuotes } from "@/content/testimonials";
-import { agencyPlan, inHousePlans, trialPlan } from "@/content/pricing";
+import { enterprisePlan, paidPlans, trialPlan } from "@/content/pricing";
 import { site } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 import { graph, organizationId, organizationSchema, webPageSchema, websiteSchema } from "@/lib/schema";
@@ -55,14 +55,32 @@ export default function HomePage() {
             description: site.description,
             publisher: { "@id": organizationId },
             featureList: usps.map((u) => u.title),
-            offers: [trialPlan, agencyPlan, ...inHousePlans].map((p) => ({
-              "@type": "Offer",
-              name: p.name,
-              price: String(p.price),
-              priceCurrency: "USD",
-              description: p.trial ? "Free for 1 month on up to 3 job orders" : p.unit,
-              url: p.href?.startsWith("http") ? p.href : `${site.url}${p.href ?? "/pricing/"}`,
-            })),
+            offers: [
+              {
+                "@type": "Offer",
+                name: trialPlan.name,
+                price: "0",
+                priceCurrency: "USD",
+                description: "Free for 1 month on up to 3 job orders",
+                url: trialPlan.href,
+              },
+              ...paidPlans.map((p) => ({
+                "@type": "Offer",
+                name: p.name,
+                price: String(p.monthly),
+                priceCurrency: "USD",
+                description: `${p.blurb} $${p.annual}/month billed annually.`,
+                url: `${site.url}/pricing/`,
+              })),
+              {
+                "@type": "Offer",
+                name: enterprisePlan.name,
+                priceCurrency: "USD",
+                priceSpecification: { "@type": "UnitPriceSpecification", minPrice: enterprisePlan.from, priceCurrency: "USD", unitText: "MONTH" },
+                description: `${enterprisePlan.blurb} Custom pricing on an annual contract.`,
+                url: `${site.url}/pricing/`,
+              },
+            ],
           },
         )}
       />

@@ -18,9 +18,9 @@ const topics = [
 ];
 
 const planNames: Record<string, string> = {
-  agency: "Staffing Agencies",
-  startup: "Startups",
-  smb: "SMBs & Mid-Market",
+  starter: "Starter",
+  growth: "Growth",
+  scale: "Scale",
   enterprise: "Enterprise",
 };
 

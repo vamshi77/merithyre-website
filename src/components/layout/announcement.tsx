@@ -6,7 +6,7 @@ const items: { text: string; href?: string }[] = [
     text: "New guide: how to spot fake profiles and proxy interviewees",
     href: "/blog/candidate-fraud-in-hiring-spot-fake-profiles-and-proxies/",
   },
-  { text: "Plans from $99/month. No contract." },
+  { text: "Plans from $149/month, or $119/month billed annually." },
   { text: "Live in under a day." },
   { text: "Works with any ATS, CRM or HRIS you already use." },
   { text: "Built by recruiters with 20 years in staffing." },
