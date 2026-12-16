@@ -41,12 +41,14 @@ function zohoBody(lead: Lead) {
     .join("\n");
 
   const body = new URLSearchParams(hidden);
-  const set = (field: string, value?: string) => field && value && body.set(field, value);
-  set(fields.firstName, first);
-  set(fields.lastName, last);
-  set(fields.email, lead.email.trim());
-  set(fields.company, lead.company.trim());
-  set(fields.phone, lead.phone?.trim());
+  // Lengths are the webform's own limits; Zoho rejects longer values.
+  const set = (field: string, value?: string, max = 32000) =>
+    field && value && body.set(field, value.slice(0, max));
+  set(fields.firstName, first, 40);
+  set(fields.lastName, last, 80);
+  set(fields.email, lead.email.trim(), 100);
+  set(fields.company, lead.company.trim(), 200);
+  set(fields.phone, lead.phone?.trim(), 30);
   set(fields.description, notes);
   set(fields.leadSource, sourceLabel[lead.source]);
   return body;

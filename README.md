@@ -115,10 +115,12 @@ so earlier links still work.
 ## Leads (Zoho CRM)
 
 The contact form and the lead pop-up send each lead to Zoho CRM as a Lead (`src/lib/leads.ts`), through a Zoho
-Web-to-Lead form. In Zoho CRM: Setup > Channels > Webforms > Leads > create a form with First Name, Last Name,
-Email, Company, Phone and Description, then open its embed code and copy into `zohoWebToLead` in
+Web-to-Lead form: the "Website" webform in the evaspeaksai Zoho CRM org, which also sends visitors the
+acknowledgement email through the "Website lead acknowledgement" auto-response rule. Phone numbers go to Zoho's
+Mobile field. To point at another form: Setup > Channels > Webforms > Leads > a form with First Name, Last Name,
+Email, Company, Mobile and Description, then open its embed code and copy into `zohoWebToLead` in
 `src/content/site.ts`: the form's `action` address, its hidden inputs (`xnQsjsdp`, `zc_gad`, `xmIwtLD`,
-`actionType`, `returnURL`) and, if Zoho named any field differently, the field names. These values are public.
+`actionType`, `returnURL`, the empty `aG9uZXlwb3Q` honeypot) and, if Zoho named any field differently, the field names. These values are public.
 Turn off the form's captcha, since the site posts it directly. The Description field records which form and page
 the lead came from. While `action` is empty, leads are not sent. `NEXT_PUBLIC_CONTACT_ENDPOINT`, if set, also
 receives every lead as JSON.
@@ -161,4 +163,4 @@ Vercel is the zero-config option: import the repo and deploy. Any Node host work
 3. **Search Console:** after launch, submit `https://merithyre.ai/sitemap.xml` and check that the old post URLs report as redirects.
 4. **Compliance wording:** only NYC Local Law 144 is claimed (`regulations` in `src/content/site.ts`). Have counsel approve it.
 5. **Product visuals** are illustrative HTML mockups (sample names, labelled as sample data). Add the real demo video via `demoVideo` (above) when it's ready.
-6. **Forms:** fill in `zohoWebToLead` (see Leads) so the contact form and pop-up reach Zoho CRM.
+6. **Forms:** the contact form and pop-up post to Zoho CRM (see Leads). In the webform's settings, add the live domain (https://merithyre.ai) to its Form Location URLs before launch.

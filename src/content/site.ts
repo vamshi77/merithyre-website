@@ -30,14 +30,24 @@ export const site = {
    * While action is empty, leads are not sent to Zoho.
    */
   zohoWebToLead: {
-    action: "",
-    hidden: {} as Record<string, string>,
+    // Webform "Website" (form 7133615000001603033) in the evaspeaksai Zoho CRM org.
+    action: "https://crm.zoho.com/crm/WebToLeadForm",
+    hidden: {
+      xnQsjsdp: "1857b35260d916b594f8e8d79e9b047a34208afa200a9ee3accdf5ca7f6e06a3",
+      zc_gad: "",
+      xmIwtLD: "50cfce0dc8809ecfceaf1b887bbeb71207a00700e41f2b802fd8caec84753e7406a7f321398bc241e077167ac70aa96f",
+      actionType: "TGVhZHM=",
+      returnURL: "null",
+      // Zoho's spam honeypot: must be sent, and empty.
+      aG9uZXlwb3Q: "",
+    } as Record<string, string>,
     fields: {
       firstName: "First Name",
       lastName: "Last Name",
+      // Labelled "Work Email" in this Zoho org; the field name is still "Email".
       email: "Email",
       company: "Company",
-      phone: "Phone",
+      phone: "Mobile",
       description: "Description",
       leadSource: "",
     },
