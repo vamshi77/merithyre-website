@@ -129,7 +129,7 @@ export function Navbar() {
                   onClick={() => setMenuOpen(false)}
                   className="group mt-1 flex items-center justify-between rounded-2xl bg-white/[0.04] px-4 py-3 text-[13px] text-muted transition-colors hover:bg-white/[0.07]"
                 >
-                  <span>Every plan includes the full pipeline</span>
+                  <span>One plan, every feature, $149/month</span>
                   <span className="inline-flex items-center gap-1 font-medium text-fg">
                     See pricing
                     <ArrowRight aria-hidden className="size-3.5 transition-transform group-hover:translate-x-0.5" />
