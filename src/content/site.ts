@@ -21,6 +21,27 @@ export const site = {
   privacyUrl: "https://merithyre.ai/privacy-policy/",
   termsUrl: "https://merithyre.ai/terms-of-service/",
   demoHref: "/contact-us/?topic=demo",
+  /**
+   * Zoho CRM Web-to-Lead: where the contact form and lead pop-up send leads (see src/lib/leads.ts).
+   * Copy these from the form's embed code in Zoho CRM (Setup > Channels > Webforms > Leads):
+   *  - action: the <form action="..."> address (https://crm.zoho.com/crm/WebToLeadForm, or .in / .eu ...)
+   *  - hidden: the hidden inputs (xnQsjsdp, zc_gad, xmIwtLD, actionType, returnURL ...); they are public
+   *  - fields: the input names Zoho gave each field ("Last Name", "Email", ...)
+   * While action is empty, leads are not sent to Zoho.
+   */
+  zohoWebToLead: {
+    action: "",
+    hidden: {} as Record<string, string>,
+    fields: {
+      firstName: "First Name",
+      lastName: "Last Name",
+      email: "Email",
+      company: "Company",
+      phone: "Phone",
+      description: "Description",
+      leadSource: "",
+    },
+  },
   /** "Log in" in the menu bar: the MeritHyre app. */
   loginHref: "https://app.merithyre.ai/",
   /** Free trial: every "Start a Free Trial" button goes to sign-up in the MeritHyre app. */

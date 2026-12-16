@@ -3,6 +3,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { ArrowRight, CheckCircle2, LoaderCircle } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { sendLead } from "@/lib/leads";
 
 const topics = [
   { value: "demo", label: "Book a live demo" },
@@ -20,8 +21,6 @@ const planNames: Record<string, string> = {
   enterprise: "Enterprise",
 };
 
-// Optional: set NEXT_PUBLIC_CONTACT_ENDPOINT (e.g. a HubSpot/Formspree URL) to send submissions.
-const ENDPOINT = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT;
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 type Errors = Partial<Record<"name" | "company" | "email" | "form", string>>;
@@ -62,16 +61,17 @@ export function ContactForm() {
     }
     setStatus("sending");
     try {
-      if (ENDPOINT) {
-        const res = await fetch(ENDPOINT, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(data),
-        });
-        if (!res.ok) throw new Error(String(res.status));
-      } else {
-        await new Promise((r) => setTimeout(r, 600));
-      }
+      // Leads go to Zoho CRM (src/lib/leads.ts).
+      await sendLead({
+        name: data.name,
+        email: data.email,
+        company: data.company,
+        phone: data.phone,
+        topic: topics.find((t) => t.value === data.topic)?.label ?? data.topic,
+        message: data.message,
+        source: "contact-form",
+        page: window.location.pathname + window.location.search,
+      });
       setFirstName(data.name.trim().split(/\s+/)[0]);
       setStatus("sent");
     } catch {

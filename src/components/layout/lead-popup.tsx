@@ -4,13 +4,14 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { usePathname } from "next/navigation";
 import { ArrowRight, Check, CheckCircle2, LoaderCircle, X } from "lucide-react";
 import { site } from "@/content/site";
+import { sendLead } from "@/lib/leads";
 
 /*
  * Lead capture pop-up. Opens once, about 25 seconds into a visit (counted from the
  * first page, so moving between pages doesn't restart the clock). Closing it keeps
  * it away for 7 days; sending the form keeps it away for good. Not shown on the
  * contact page, and it waits while another dialog (the product film) is open.
- * Leads go to the same endpoint as the contact form, tagged source "popup".
+ * Leads go to Zoho CRM like the contact form (src/lib/leads.ts), tagged "Website pop-up".
  * Add ?lead-popup to any URL to see it after 1 second (for checking the design).
  */
 
@@ -20,7 +21,6 @@ const STORE = "mh-lead-popup";
 const VISIT = "mh-visit-start";
 const SKIP_PATHS = ["/contact-us/", "/start-free-trial/"];
 
-const ENDPOINT = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT;
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 type Errors = Partial<Record<"name" | "email" | "company" | "form", string>>;
@@ -121,17 +121,14 @@ export function LeadPopup() {
     }
     setStatus("sending");
     try {
-      const payload = { ...data, topic: "demo", source: "popup", page: window.location.pathname };
-      if (ENDPOINT) {
-        const res = await fetch(ENDPOINT, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(payload),
-        });
-        if (!res.ok) throw new Error(String(res.status));
-      } else {
-        await new Promise((r) => setTimeout(r, 600));
-      }
+      await sendLead({
+        name: data.name,
+        email: data.email,
+        company: data.company,
+        topic: "Book a live demo",
+        source: "popup",
+        page: window.location.pathname,
+      });
       write(STORE, JSON.stringify({ state: "sent", at: Date.now() }), globalThis.localStorage);
       (window as { dataLayer?: object[] }).dataLayer?.push({ event: "lead_popup_submit" });
       setFirstName(data.name.trim().split(/\s+/)[0]);

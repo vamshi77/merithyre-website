@@ -110,8 +110,18 @@ so earlier links still work.
 - **Lead pop-up** (`src/components/layout/lead-popup.tsx`) asks for name, work email and company to book a live demo.
   It opens 25 seconds into a visit (counted from the first page), once: closing it keeps it away for 7 days and
   sending it keeps it away for good. It is skipped on the contact page and waits while the product film is open.
-  Submissions go to `NEXT_PUBLIC_CONTACT_ENDPOINT` with `source: "popup"` and the page they came from; until that is
-  set, leads are not sent anywhere. Add `?lead-popup` to any URL to see it after one second.
+  Leads go to Zoho CRM (below), tagged with the page they came from. Add `?lead-popup` to any URL to see it after one second.
+
+## Leads (Zoho CRM)
+
+The contact form and the lead pop-up send each lead to Zoho CRM as a Lead (`src/lib/leads.ts`), through a Zoho
+Web-to-Lead form. In Zoho CRM: Setup > Channels > Webforms > Leads > create a form with First Name, Last Name,
+Email, Company, Phone and Description, then open its embed code and copy into `zohoWebToLead` in
+`src/content/site.ts`: the form's `action` address, its hidden inputs (`xnQsjsdp`, `zc_gad`, `xmIwtLD`,
+`actionType`, `returnURL`) and, if Zoho named any field differently, the field names. These values are public.
+Turn off the form's captcha, since the site posts it directly. The Description field records which form and page
+the lead came from. While `action` is empty, leads are not sent. `NEXT_PUBLIC_CONTACT_ENDPOINT`, if set, also
+receives every lead as JSON.
 
 ## SEO
 
@@ -151,4 +161,4 @@ Vercel is the zero-config option: import the repo and deploy. Any Node host work
 3. **Search Console:** after launch, submit `https://merithyre.ai/sitemap.xml` and check that the old post URLs report as redirects.
 4. **Compliance wording:** only NYC Local Law 144 is claimed (`regulations` in `src/content/site.ts`). Have counsel approve it.
 5. **Product visuals** are illustrative HTML mockups (sample names, labelled as sample data). Add the real demo video via `demoVideo` (above) when it's ready.
-6. **Forms:** set `NEXT_PUBLIC_CONTACT_ENDPOINT`.
+6. **Forms:** fill in `zohoWebToLead` (see Leads) so the contact form and pop-up reach Zoho CRM.
