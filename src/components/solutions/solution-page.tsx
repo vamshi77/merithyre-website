@@ -57,7 +57,7 @@ export function SolutionPage({ segment }: { segment: Segment }) {
               </ButtonLink>
             </div>
             <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/75">
-              {[segment.price, segment.slug === "enterprise" ? "Annual contract, custom terms" : "No long-term contract", "Setup in under a day"].map((t) => (
+              {[segment.price, segment.slug === "enterprise" ? "Talk to sales" : "No long-term contract", "Setup in under a day"].map((t) => (
                 <li key={t} className="flex items-center gap-2">
                   <Check aria-hidden className="size-4 text-mh-300" />
                   {t}

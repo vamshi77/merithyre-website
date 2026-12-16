@@ -29,7 +29,7 @@ export const usps = [
   },
   {
     title: "Built by recruiters, priced to grow with you",
-    body: "Designed by a team that ran a staffing agency for 20 years. Pay monthly or save 20% annually, with no per-role fees.",
-    proof: "From $149/month",
+    body: "Designed by a team that ran a staffing agency for 20 years. One plan with every feature for $149 a month, with no per-role fees.",
+    proof: "$149/month, every feature",
   },
 ] as const;

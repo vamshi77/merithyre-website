@@ -26,11 +26,11 @@ export const segments: Segment[] = [
     name: "Staffing agencies",
     short: "Submit faster. Win more mandates.",
     icon: Briefcase,
-    price: "Growth from $449/month · 10 users",
+    price: "$149/month · every feature",
     meta: {
       title: "AI Recruiting for Staffing Agencies",
       description:
-        "Submit faster and win more mandates. MeritHyre sources, screens and interviews overnight so recruiters spend the day submitting. Plans from $149/month.",
+        "Submit faster and win more mandates. MeritHyre sources, screens and interviews overnight so recruiters spend the day submitting. $149/month.",
     },
     hero: {
       eyebrow: "For staffing agencies",
@@ -51,7 +51,7 @@ export const segments: Segment[] = [
       { value: "24/7", label: "AI interviews, nothing to schedule" },
       { value: "<1 day", label: "to set up" },
       { value: "0", label: "CVs read by hand before the shortlist" },
-      { value: "$45", label: "per recruiter a month, on Growth with 10 users" },
+      { value: "$149", label: "a month, every feature, no per-role fees" },
     ],
     problems: [
       {
@@ -100,11 +100,11 @@ export const segments: Segment[] = [
     name: "SMBs & mid-market",
     short: "Enterprise-grade hiring without the budget.",
     icon: Building2,
-    price: "Growth from $449/month · 25 active jobs",
+    price: "$149/month · every feature",
     meta: {
       title: "AI Hiring for SMB & Mid-Market HR Teams",
       description:
-        "Give a lean HR team the automated pipeline big TA departments pay millions to build. Plans from $149/month. Cancel any time.",
+        "Give a lean HR team the automated pipeline big TA departments pay millions to build. $149/month, every feature. Cancel any time.",
     },
     hero: {
       eyebrow: "For SMBs & mid-market",
@@ -124,7 +124,7 @@ export const segments: Segment[] = [
     stats: [
       { value: "Days", label: "from job post to interviewed shortlist" },
       { value: "0", label: "CVs read by hand" },
-      { value: "100", label: "active jobs on the Scale plan" },
+      { value: "$149", label: "a month, every feature included" },
       { value: "Always", label: "human approval before anyone advances" },
     ],
     problems: [
@@ -174,7 +174,7 @@ export const segments: Segment[] = [
     name: "Enterprise",
     short: "Scale hiring volume, not headcount.",
     icon: Layers,
-    price: "Custom, from $2,499/month · 1-hour SLA",
+    price: "Custom terms for large teams",
     meta: {
       title: "Enterprise AI Recruitment Automation",
       description:
@@ -248,11 +248,11 @@ export const segments: Segment[] = [
     name: "Startups",
     short: "Hire well before your first recruiter.",
     icon: Rocket,
-    price: "Starter from $149/month · cancel any time",
+    price: "$149/month · cancel any time",
     meta: {
       title: "AI Hiring for Startups Without a Recruiter",
       description:
-        "Hire well before you have a recruiter. MeritHyre writes the JD, screens applicants, runs first interviews and ranks a shortlist. From $149/month.",
+        "Hire well before you have a recruiter. MeritHyre writes the JD, screens applicants, runs first interviews and ranks a shortlist. $149/month, every feature.",
     },
     hero: {
       eyebrow: "For startups",
@@ -271,7 +271,7 @@ export const segments: Segment[] = [
     },
     stats: [
       { value: "Days", label: "from job post to interviewed shortlist" },
-      { value: "$149", label: "a month on Starter, no per-role fees" },
+      { value: "$149", label: "a month, every feature, no per-role fees" },
       { value: "0", label: "CVs read by hand" },
       { value: "<1 day", label: "to set up" },
     ],

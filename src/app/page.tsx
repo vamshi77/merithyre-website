@@ -16,7 +16,7 @@ import { Glow } from "@/components/ui/decor";
 import { SolutionsChips } from "@/components/sections/heading-chips";
 import { JsonLd } from "@/components/seo/json-ld";
 import { homeQuotes } from "@/content/testimonials";
-import { enterprisePlan, paidPlans, trialPlan } from "@/content/pricing";
+import { plan, trialPlan } from "@/content/pricing";
 import { site } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 import { graph, organizationId, organizationSchema, webPageSchema, websiteSchema } from "@/lib/schema";
@@ -61,23 +61,16 @@ export default function HomePage() {
                 name: trialPlan.name,
                 price: "0",
                 priceCurrency: "USD",
-                description: "Free for 1 month on up to 3 job orders",
+                description: `$${trialPlan.credit} in free credit to spend on any feature`,
                 url: trialPlan.href,
               },
-              ...paidPlans.map((p) => ({
-                "@type": "Offer",
-                name: p.name,
-                price: String(p.monthly),
-                priceCurrency: "USD",
-                description: `${p.blurb} $${p.annual}/month billed annually.`,
-                url: `${site.url}/pricing/`,
-              })),
               {
                 "@type": "Offer",
-                name: enterprisePlan.name,
+                name: plan.name,
+                price: String(plan.price),
                 priceCurrency: "USD",
-                priceSpecification: { "@type": "UnitPriceSpecification", minPrice: enterprisePlan.from, priceCurrency: "USD", unitText: "MONTH" },
-                description: `${enterprisePlan.blurb} Custom pricing on an annual contract.`,
+                priceSpecification: { "@type": "UnitPriceSpecification", price: plan.price, priceCurrency: "USD", unitText: "MONTH" },
+                description: `${plan.blurb} Billed monthly, cancel any time.`,
                 url: `${site.url}/pricing/`,
               },
             ],
@@ -114,7 +107,7 @@ export default function HomePage() {
       <Compliance />
       <LatestPosts />
       <CtaBand
-        body="See MeritHyre run one of your real roles in a 30-minute live demo, or try it yourself free for a month on 3 job orders."
+        body="See MeritHyre run one of your real roles in a 30-minute live demo, or try it yourself with $10 in free credit."
         secondary={{ href: site.trialHref, label: "Start a Free Trial" }}
       />
     </>

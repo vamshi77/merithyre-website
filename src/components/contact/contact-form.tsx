@@ -17,11 +17,8 @@ const topics = [
   { value: "other", label: "Something else" },
 ];
 
-const planNames: Record<string, string> = {
-  starter: "Starter",
-  growth: "Growth",
-  scale: "Scale",
-  enterprise: "Enterprise",
+const planMessages: Record<string, string> = {
+  enterprise: "We're a large team and would like to talk about custom terms.",
 };
 
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -47,7 +44,7 @@ export function ContactForm() {
     const plan = params.get("plan");
     // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time sync from the URL after hydration
     if (t && topics.some((x) => x.value === t)) setTopic(t);
-    if (plan && planNames[plan]) setMessage(`I'm interested in the ${planNames[plan]} plan.`);
+    if (plan && planMessages[plan]) setMessage(planMessages[plan]);
   }, []);
 
   // The "Who should I talk to?" cards pick a topic without reloading the page.

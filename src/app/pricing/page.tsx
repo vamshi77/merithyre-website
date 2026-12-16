@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { PricingTabs } from "@/components/pricing/pricing-tabs";
-import { AddOns } from "@/components/pricing/add-ons";
 import { PageHero } from "@/components/sections/page-hero";
 import { Swash } from "@/components/ui/swash";
 import { Faq } from "@/components/sections/faq";
@@ -15,10 +14,10 @@ import { pageMetadata } from "@/lib/metadata";
 import { abs, breadcrumbSchema, graph, webPageSchema } from "@/lib/schema";
 
 const metaDescription =
-  "AI recruitment software from $149/month, or $119 billed annually. Starter, Growth, Scale and Enterprise plans, a free month on 3 job orders, no per-role fees.";
+  "AI recruitment software for $149/month with every feature included. Start with $10 in free credit. No feature tiers, no per-role fees, cancel any time.";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Pricing: AI Recruitment Software from $149/Month",
+  title: "Pricing: AI Recruitment Software for $149/Month",
   description: metaDescription,
   path: "/pricing/",
 });
@@ -56,20 +55,18 @@ export default function PricingPage() {
         }
         body={
           <>
-            Every plan includes the full AI pipeline. <span className="whitespace-nowrap">Pay monthly or save 20% annually,</span>{" "}
-            <span className="whitespace-nowrap">with no per-role fees.</span>
+            One plan, every feature, <span className="whitespace-nowrap">$149 a month.</span>{" "}
+            <span className="whitespace-nowrap">Start with $10 in free credit.</span>
           </>
         }
         after={<PricingTabs />}
       />
 
-      <AddOns />
-
 
       <section className="relative px-5 py-14 sm:px-6 sm:py-20">
         <div className="relative mx-auto max-w-[1180px]">
           <Glow color="green" className="left-1/2 top-1/3 h-[420px] w-[880px] -translate-x-1/2" />
-          <SectionHeading eyebrow="Every plan" title="The whole pipeline. On every plan." />
+          <SectionHeading eyebrow="Included" title="The whole pipeline. One price." />
           <ul className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-[22px] border border-white/10 bg-white/[0.07] sm:grid-cols-2 lg:grid-cols-3">
             {includedEverywhere.map((f) => (
               <li key={f.title} className="reveal group flex items-start gap-4 bg-canvas p-6 transition-colors duration-300 hover:bg-[#0f1012] sm:p-7">
