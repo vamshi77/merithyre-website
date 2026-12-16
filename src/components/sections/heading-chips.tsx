@@ -337,7 +337,7 @@ export function AboutHeroChips() {
         <span className={`${pillIcon} bg-white/[0.06] text-white/80`}>
           <MapPin className="size-3.5" />
         </span>
-        <span className="font-medium">Hayward, CA</span>
+        <span className="font-medium">San Jose, CA</span>
         <span className="text-muted">Bay Area</span>
       </FloatChip>
       <FloatChip className="right-0 top-[36%]" angle={-3} delay={3.5}>
@@ -383,7 +383,7 @@ export function ContactHeroChips() {
         <span className={`${pillIcon} bg-white/[0.06] text-white/80`}>
           <MapPin className="size-3.5" />
         </span>
-        <span className="font-medium">Hayward, CA</span>
+        <span className="font-medium">San Jose, CA</span>
         <span className="text-muted">office</span>
       </FloatChip>
       <FloatChip className="right-0 top-[36%]" angle={-3} delay={3}>

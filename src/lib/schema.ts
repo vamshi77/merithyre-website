@@ -22,10 +22,8 @@ export function organizationSchema() {
     telephone: "+1-650-374-4160",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "22693 Hesperian Blvd Suite #205",
-      addressLocality: "Hayward",
+      addressLocality: "San Jose",
       addressRegion: "CA",
-      postalCode: "94541",
       addressCountry: "US",
     },
     contactPoint: [

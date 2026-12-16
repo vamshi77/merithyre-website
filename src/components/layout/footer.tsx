@@ -50,9 +50,12 @@ export function Footer() {
               <li className="flex items-start gap-2.5">
                 <MapPin aria-hidden className="mt-0.5 size-4 text-mh-400" />
                 <span>
-                  {site.contact.address[0]}
-                  <br />
-                  {site.contact.address[1]}
+                  {site.contact.address.map((line, i) => (
+                    <span key={line} className="block">
+                      {line}
+                      {i < site.contact.address.length - 1 && <span className="sr-only">, </span>}
+                    </span>
+                  ))}
                 </span>
               </li>
             </ul>

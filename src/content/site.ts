@@ -8,7 +8,11 @@ export const site = {
     phone: "650-374-4160",
     phoneHref: "tel:+16503744160",
     email: "support@merithyre.ai",
-    address: ["22693 Hesperian Blvd, Suite #205", "Hayward, CA 94541"],
+    /**
+     * Office address, one line per entry. Only the city for now; add the street line (and ZIP)
+     * first when known, and the "Get directions" / Google Maps links come back on the contact page.
+     */
+    address: ["San Jose, CA"] as string[],
   },
   socials: {
     linkedin: "https://www.linkedin.com/company/merithyre",

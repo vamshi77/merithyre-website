@@ -24,7 +24,11 @@ export const metadata: Metadata = pageMetadata({
 
 const routeIcons = { sales: CalendarCheck, support: LifeBuoy, partners: Handshake, careers: Sparkles } as const;
 
-const mapsHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`MeritHyre, ${site.contact.address.join(", ")}`)}`;
+// Directions only make sense once there's a street address (more than the city line).
+const hasStreet = site.contact.address.length > 1;
+const mapsHref = hasStreet
+  ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`MeritHyre, ${site.contact.address.join(", ")}`)}`
+  : undefined;
 
 const options = [
   {
@@ -36,7 +40,7 @@ const options = [
   },
   { icon: Mail, title: "Email", body: "Product questions, pricing, partnerships, anything else.", href: `mailto:${site.contact.email}`, cta: site.contact.email },
   { icon: Phone, title: "Phone", body: "Call us with any question.", href: site.contact.phoneHref, cta: site.contact.phone },
-  { icon: MapPin, title: "Office", body: `${site.contact.address[0]}, ${site.contact.address[1]}`, href: mapsHref, cta: "Get directions" },
+  { icon: MapPin, title: "Office", body: site.contact.address.join(", "), href: mapsHref, cta: mapsHref ? "Get directions" : undefined },
 ];
 
 export default function ContactPage() {
@@ -182,28 +186,39 @@ export default function ContactPage() {
               title="Before you reach out."
               body="Quick answers to what people ask us most. Anything else, just send it over."
             />
-            <a
-              href={mapsHref}
-              target="_blank"
-              rel="noreferrer"
-              className="reveal card group mt-8 flex max-w-sm items-start gap-4 p-5 transition-[border-color] duration-300 hover:border-white/20"
-            >
-              <span className="grid size-10 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-mh-300">
-                <MapPin aria-hidden className="size-5" />
-              </span>
-              <span className="min-w-0">
-                <span className="block text-[15px] font-semibold text-fg">Visit us in Hayward, California</span>
-                <span className="mt-1 block text-sm leading-relaxed text-muted">
-                  {site.contact.address[0]}
-                  <br />
-                  {site.contact.address[1]}
-                </span>
-                <span className="mt-2 inline-flex items-center gap-1 text-sm font-medium text-mh-300 group-hover:text-mh-200">
-                  Open in Google Maps
-                  <ArrowUpRight aria-hidden className="size-3.5" />
-                </span>
-              </span>
-            </a>
+            {(() => {
+              const body = (
+                <>
+                  <span className="grid size-10 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-mh-300">
+                    <MapPin aria-hidden className="size-5" />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-[15px] font-semibold text-fg">Based in San Jose, California</span>
+                    <span className="mt-1 block text-sm leading-relaxed text-muted">
+                      {site.contact.address.map((line) => (
+                        <span key={line} className="block">
+                          {line}
+                        </span>
+                      ))}
+                    </span>
+                    {mapsHref && (
+                      <span className="mt-2 inline-flex items-center gap-1 text-sm font-medium text-mh-300 group-hover:text-mh-200">
+                        Open in Google Maps
+                        <ArrowUpRight aria-hidden className="size-3.5" />
+                      </span>
+                    )}
+                  </span>
+                </>
+              );
+              const cls = "reveal card group mt-8 flex max-w-sm items-start gap-4 p-5 transition-[border-color] duration-300";
+              return mapsHref ? (
+                <a href={mapsHref} target="_blank" rel="noreferrer" className={`${cls} hover:border-white/20`}>
+                  {body}
+                </a>
+              ) : (
+                <div className={cls}>{body}</div>
+              );
+            })()}
           </div>
           <div className="reveal">
             <Faq items={contactFaqs} />
