@@ -123,7 +123,7 @@ export function ContactLocation() {
           </div>
 
           {/* Map */}
-          <div className="reveal card relative min-h-[360px] overflow-hidden p-0 lg:min-h-0">
+          <div className="reveal card group relative min-h-[360px] overflow-hidden p-0 lg:min-h-0">
             {/* Shown while the map loads (or if it's blocked): a street grid with a pin. */}
             <div aria-hidden className="absolute inset-0 bg-[#0f1112]">
               <div className="absolute inset-0 opacity-60 [background-image:linear-gradient(rgb(255_255_255/0.05)_1px,transparent_1px),linear-gradient(90deg,rgb(255_255_255/0.05)_1px,transparent_1px)] [background-size:44px_44px]" />
@@ -133,15 +133,19 @@ export function ContactLocation() {
                 <MapPin className="size-6 text-mh-300" />
               </span>
             </div>
+            {/* The dark look is a colour filter, which the browser has to repaint on every frame while the map moves.
+                So the filter comes off while someone is using the map (pointer over it, or it has focus after a tap),
+                and zooming and panning run at full speed. */}
             <iframe
               title={`Map of ${site.contact.address.join(", ")}`}
               src={embedSrc}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="absolute inset-x-0 bottom-0 top-[-200px] h-[calc(100%+200px)] w-full border-0 [filter:invert(0.9)_hue-rotate(180deg)_saturate(0.7)_brightness(0.95)]"
+              className="absolute inset-x-0 bottom-0 top-[-200px] h-[calc(100%+200px)] w-full transform-gpu border-0 transition-[filter] duration-300 [filter:invert(0.9)_hue-rotate(180deg)_saturate(0.7)_brightness(0.95)] group-focus-within:[filter:none] group-hover:[filter:none]"
             />
-            {/* Our own place card. Google's embed card sits in the iframe's top 200px, which is pushed out of view above. */}
-            <div className="absolute left-3 top-3 w-[min(272px,calc(100%-24px))] rounded-2xl border border-white/10 bg-[#121315]/90 p-3 shadow-[0_18px_40px_-18px_rgb(0_0_0/0.95)] backdrop-blur-md sm:left-4 sm:top-4">
+            {/* Our own place card. Google's embed card sits in the iframe's top 200px, which is pushed out of view above.
+                No backdrop blur here: blurring a live map re-renders on every frame of a zoom or pan. */}
+            <div className="absolute left-3 top-3 w-[min(272px,calc(100%-24px))] rounded-2xl border border-white/10 bg-[#121315] p-3 shadow-[0_12px_28px_-14px_rgb(0_0_0/0.9)] sm:left-4 sm:top-4">
               <div className="flex items-center gap-3">
                 <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-mh-400/15 text-mh-300">
                   <MapPin aria-hidden className="size-5" />
