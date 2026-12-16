@@ -92,7 +92,7 @@ The scrolling announcement bar is in `src/components/layout/announcement.tsx`.
 ## Contact form
 
 `src/components/contact/contact-form.tsx` validates on the client.
-- To deliver submissions, set `NEXT_PUBLIC_CONTACT_ENDPOINT` to a URL that accepts a JSON POST (HubSpot, Formspree, your own API). See `.env.example`.
+- Submissions go to Zoho CRM as Leads (see Leads below).
 - Without it, the form shows the success state only.
 - `?topic=demo&plan=smb` in the URL pre-selects the topic and pre-fills the message. Every "Book a demo" button uses this.
 
