@@ -12,7 +12,7 @@ export const contactSteps = [
   },
   {
     title: "Start free, or pick a plan",
-    body: "Try it free for a month on 3 job orders, or go straight to a plan. Cancel any time.",
+    body: "Start with $10 in free credit, or go straight to a plan. Cancel any time.",
   },
 ];
 
@@ -59,7 +59,7 @@ export const contactFaqs: { q: string; a: string }[] = [
   },
   {
     q: "Can I try MeritHyre without a call?",
-    a: "Yes. Start a free trial and use MeritHyre for one month on up to 3 job orders. Sign up with your work email and click the verification link we send.",
+    a: "Yes. Every new account gets $10 in free credit to spend on any feature. Sign up with your work email and click the verification link we send.",
   },
   {
     q: "Does it work with our ATS?",

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { BriefcaseBusiness, Building2, Check, Gift, Sparkles } from "lucide-react";
+import { Building2, Check, Gift, Sparkles } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button";
 import { enterprisePlan, paidPlans, planForUsers, trialPlan, usd, type Billing, type PaidPlan } from "@/content/pricing";
 import { site } from "@/content/site";
@@ -111,7 +111,7 @@ function PlanCard({ plan, billing, fits }: { plan: PaidPlan; billing: Billing; f
   );
 }
 
-/** The free trial: a lit card with three job-order slots, so "3 job orders" reads at a glance. */
+/** The free trial: a lit card with a credit meter, so "$10 to spend" reads at a glance. */
 function TrialCard() {
   const plan = trialPlan;
   return (
@@ -129,22 +129,15 @@ function TrialCard() {
           <span className="text-[46px] font-semibold leading-none tracking-[-0.05em] text-white">$0</span>
           <span className="text-sm text-white/75">{plan.unit}</span>
         </p>
-        <div aria-hidden className="mt-3 grid grid-cols-3 gap-2">
-          {[1, 2, 3].map((n) => (
-            <span
-              key={n}
-              className="flex flex-col gap-1.5 rounded-xl border border-white/15 bg-black/30 p-2 backdrop-blur-sm transition-colors duration-300 group-hover:border-mh-400/40"
-              style={{ transitionDelay: `${n * 60}ms` }}
-            >
-              <span className="flex items-center justify-between">
-                <BriefcaseBusiness className="size-3.5 text-mh-300" />
-                <span className="grid size-4 place-items-center rounded-full bg-mh-400 text-[#062012]">
-                  <Check className="size-2.5" strokeWidth={3.5} />
-                </span>
-              </span>
-              <span className="text-[11px] font-medium leading-tight text-white/85">Job {n}</span>
-            </span>
-          ))}
+        <div aria-hidden className="mt-3 rounded-xl border border-white/15 bg-black/30 p-3 backdrop-blur-sm transition-colors duration-300 group-hover:border-mh-400/40">
+          <span className="flex items-baseline justify-between text-[12px] text-white/75">
+            <span>Free credit</span>
+            <span className="font-semibold tabular-nums text-sun-200">{usd(plan.credit)}.00</span>
+          </span>
+          <span className="mt-2 block h-1.5 overflow-hidden rounded-full bg-white/10">
+            <span className="block h-full w-full origin-left rounded-full bg-[linear-gradient(90deg,var(--color-mh-400),var(--color-sun-400))] transition-transform duration-700 ease-out group-hover:scale-x-[0.82]" />
+          </span>
+          <span className="mt-2 block text-[11px] leading-snug text-white/60">Spend it on sourcing, screening or interviews</span>
         </div>
         <ButtonLink href={plan.href} variant="sun" className="mt-6 w-full" arrow>
           {plan.cta}
@@ -298,7 +291,7 @@ export function PricingTabs() {
       <p className="mt-10 text-center text-sm text-subtle">
         Prices in USD · <span className="whitespace-nowrap">Annual billing saves about 20%</span> ·{" "}
         <span className="whitespace-nowrap">No per-role or per-hire fees</span> ·{" "}
-        <span className="whitespace-nowrap">Free for 1 month on 3 job orders</span>
+        <span className="whitespace-nowrap">{usd(trialPlan.credit)} free credit to start</span>
       </p>
     </div>
   );

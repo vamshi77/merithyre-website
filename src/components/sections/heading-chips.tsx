@@ -283,8 +283,8 @@ export function PricingHeroChips() {
         <span className={`${pillIcon} bg-[#2b1c04]/10`}>
           <Gift className="size-3.5" />
         </span>
-        <span className="font-semibold">Free for 1 month</span>
-        <span className="text-[#2b1c04]/75">3 job orders</span>
+        <span className="font-semibold">$10 free credit</span>
+        <span className="text-[#2b1c04]/75">to start</span>
       </FloatChip>
       <FloatChip className="left-4 -bottom-8" shape="pill" angle={-3} delay={3.2}>
         <span className={`${pillIcon} bg-mh-400/15 text-mh-300`}>
@@ -396,8 +396,8 @@ export function ContactHeroChips() {
         <span className={`${pillIcon} bg-[#2b1c04]/10`}>
           <Gift className="size-3.5" />
         </span>
-        <span className="font-semibold">Free for 1 month</span>
-        <span className="text-[#2b1c04]/75">3 job orders</span>
+        <span className="font-semibold">$10 free credit</span>
+        <span className="text-[#2b1c04]/75">to start</span>
       </FloatChip>
     </>
   );

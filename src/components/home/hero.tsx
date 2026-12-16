@@ -56,7 +56,7 @@ export function Hero({ stats }: { stats: readonly { value: string; label: string
               className="group inline-flex items-center gap-2 rounded-full bg-sun-400/15 py-1 pl-1 pr-3 font-medium text-sun-200 ring-1 ring-sun-400/35 transition-colors hover:bg-sun-400/25 hover:text-white"
             >
               <span className="rounded-full bg-sun-400 px-2 py-0.5 text-xs font-bold text-[#2b1c04]">Free</span>
-              Try it for 1 month on 3 job orders
+              Try it with $10 in free credit
               <ArrowRight aria-hidden className="size-3.5 transition-transform group-hover:translate-x-0.5" />
             </Link>
             <span>Then from $149/month · Cancel any time</span>

@@ -14,17 +14,21 @@ import {
  * recruiter slider, the "from $…" copy and the structured data all follow.
  */
 
-/** Free for one month on up to 3 job orders. */
+/** Free credit every new account gets to try MeritHyre. */
+export const trialCredit = 10;
+
+/** The free trial: $10 of credit to spend on any feature. */
 export const trialPlan = {
   name: "Free Trial",
   price: 0,
-  unit: "for 1 month",
-  blurb: "Run MeritHyre on 3 of your real job orders for a month, free.",
+  credit: trialCredit,
+  unit: "to start",
+  blurb: `Get $${trialCredit} in free credit and spend it on any feature, on your own real roles.`,
   cta: "Start a Free Trial",
   href: "https://app.merithyre.ai/",
-  tag: "Free for 1 month",
+  tag: `$${trialCredit} free credit`,
   features: [
-    "Up to 3 job orders",
+    "Every feature, on your own roles",
     "AI sourcing, screening & ranking",
     "AI voice, video & text interviews",
     "Candidate Insights Reports",
@@ -157,7 +161,7 @@ export const includedEverywhere: { title: string; body: string; icon: LucideIcon
 export const pricingFaqs: { q: string; a: string }[] = [
   {
     q: "Is there a free trial?",
-    a: "Yes. Try MeritHyre free for one month on up to 3 job orders. Sign up with your work email, click the verification link we send, and your trial is approved automatically.",
+    a: `Yes. Every new account gets $${trialCredit} in free credit to spend on any feature. Sign up with your work email, click the verification link we send, and your trial is approved automatically.`,
   },
   {
     q: "How much does annual billing save?",

@@ -61,7 +61,7 @@ export default function HomePage() {
                 name: trialPlan.name,
                 price: "0",
                 priceCurrency: "USD",
-                description: "Free for 1 month on up to 3 job orders",
+                description: `$${trialPlan.credit} in free credit to spend on any feature`,
                 url: trialPlan.href,
               },
               ...paidPlans.map((p) => ({
@@ -114,7 +114,7 @@ export default function HomePage() {
       <Compliance />
       <LatestPosts />
       <CtaBand
-        body="See MeritHyre run one of your real roles in a 30-minute live demo, or try it yourself free for a month on 3 job orders."
+        body="See MeritHyre run one of your real roles in a 30-minute live demo, or try it yourself with $10 in free credit."
         secondary={{ href: site.trialHref, label: "Start a Free Trial" }}
       />
     </>
