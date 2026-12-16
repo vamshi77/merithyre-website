@@ -78,7 +78,8 @@ export function LeadPopup() {
     // The clock starts at the first page of the visit (whichever page that is), not this page.
     let start = Number(read(VISIT, globalThis.sessionStorage));
     if (!start) {
-      start = Date.now();
+      // From when the visitor arrived (navigation start), not when this script loaded.
+      start = Math.round(performance.timeOrigin) || Date.now();
       write(VISIT, String(start), globalThis.sessionStorage);
     }
 
