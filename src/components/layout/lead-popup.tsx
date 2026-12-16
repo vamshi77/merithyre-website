@@ -7,7 +7,7 @@ import { site } from "@/content/site";
 import { sendLead } from "@/lib/leads";
 
 /*
- * Lead capture pop-up. Opens once, 9 seconds into a visit (counted from the
+ * Lead capture pop-up. Opens once, 7 seconds into a visit (counted from the
  * first page, so moving between pages doesn't restart the clock). Closing it keeps
  * it away for 7 days; sending the form keeps it away for good. Not shown on the
  * contact page, and it waits while another dialog (the product film) is open.
@@ -15,7 +15,7 @@ import { sendLead } from "@/lib/leads";
  * Add ?lead-popup to any URL to see it after 1 second (for checking the design).
  */
 
-const DELAY_MS = 9_000;
+const DELAY_MS = 7_000;
 const SNOOZE_DAYS = 7;
 const STORE = "mh-lead-popup";
 const VISIT = "mh-visit-start";
