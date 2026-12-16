@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { type PointerEvent as ReactPointerEvent, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Expand, Pause, Play, Volume2, VolumeX, X } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button";
 import { site } from "@/content/site";
@@ -82,6 +82,32 @@ export function DemoStage() {
     }
   }, [active, running]);
 
+  // Hover: the card tilts toward the pointer and a spotlight follows it. Written straight
+  // to CSS variables (one frame at a time) so tracking the mouse never re-renders React.
+  const frame = useRef(0);
+  const onPointerMove = (e: ReactPointerEvent<HTMLDivElement>) => {
+    if (e.pointerType !== "mouse") return;
+    const el = e.currentTarget;
+    const { clientX, clientY } = e;
+    cancelAnimationFrame(frame.current);
+    frame.current = requestAnimationFrame(() => {
+      const r = el.getBoundingClientRect();
+      const x = Math.min(Math.max((clientX - r.left) / r.width, 0), 1);
+      const y = Math.min(Math.max((clientY - r.top) / r.height, 0), 1);
+      el.style.setProperty("--mx", `${(x * 100).toFixed(1)}%`);
+      el.style.setProperty("--my", `${(y * 100).toFixed(1)}%`);
+      el.style.setProperty("--ry", `${((x - 0.5) * 9).toFixed(2)}deg`);
+      el.style.setProperty("--rx", `${((0.5 - y) * 7).toFixed(2)}deg`);
+    });
+  };
+  const onPointerLeave = (e: ReactPointerEvent<HTMLDivElement>) => {
+    cancelAnimationFrame(frame.current);
+    e.currentTarget.style.setProperty("--rx", "0deg");
+    e.currentTarget.style.setProperty("--ry", "0deg");
+    setHovering(false);
+  };
+  useEffect(() => () => cancelAnimationFrame(frame.current), []);
+
   const openVideo = () => {
     filmRef.current?.pause();
     setVideoOpen(true);
@@ -95,11 +121,19 @@ export function DemoStage() {
     <div>
       <div
         ref={stageRef}
-        className="relative aspect-[4/5] overflow-hidden rounded-[28px] border border-white/25 bg-[linear-gradient(150deg,rgb(255_255_255/0.2),rgb(255_255_255/0.06)_45%,rgb(246_183_78/0.16))] shadow-[0_50px_120px_-50px_rgb(0_0_0/0.9)] backdrop-blur-md sm:aspect-[16/13]"
-        onMouseEnter={() => setHovering(true)}
-        onMouseLeave={() => setHovering(false)}
+        data-hover={hovering || undefined}
+        className="demo-stage relative aspect-[4/5] overflow-hidden rounded-[28px] border border-white/25 bg-[linear-gradient(150deg,rgb(255_255_255/0.2),rgb(255_255_255/0.06)_45%,rgb(246_183_78/0.16))] shadow-[0_50px_120px_-50px_rgb(0_0_0/0.9)] backdrop-blur-md sm:aspect-[16/13]"
+        onPointerEnter={(e) => e.pointerType === "mouse" && setHovering(true)}
+        onPointerMove={onPointerMove}
+        onPointerLeave={onPointerLeave}
       >
         <div aria-hidden className="absolute inset-0 bg-[radial-gradient(120%_90%_at_50%_120%,rgb(0_0_0/0.4),transparent_60%)]" />
+        {/* Hover light: a spotlight on the glass under the pointer, a lit edge and one sweep of light. */}
+        <div aria-hidden className="demo-spot pointer-events-none absolute inset-0" />
+        <div aria-hidden className="demo-edge pointer-events-none absolute inset-0 z-10 rounded-[inherit]" />
+        <div aria-hidden className="pointer-events-none absolute inset-0 z-10 overflow-hidden rounded-[inherit]">
+          <div className="demo-sweep absolute inset-y-0 -left-1/2 w-1/2" />
+        </div>
 
         {chapters.map(({ label, Scene }, i) => (
           <div
@@ -107,8 +141,9 @@ export function DemoStage() {
             aria-hidden={i !== active}
             inert={i !== active}
             className={cn(
-              "absolute inset-x-4 bottom-[88px] top-4 flex items-center justify-center transition-[opacity,transform] duration-500 ease-out sm:inset-x-10 sm:bottom-[92px] sm:top-6",
+              "absolute inset-x-4 bottom-[88px] top-4 flex items-center justify-center transition-[opacity,translate,scale] duration-500 ease-out sm:inset-x-10 sm:bottom-[92px] sm:top-6",
               i === active ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0",
+              i === active && hovering && !reducedMotion && "scale-[1.025]",
             )}
           >
             {Scene ? (
@@ -185,7 +220,7 @@ export function DemoStage() {
         <button
           type="button"
           onClick={openVideo}
-          className="group absolute bottom-4 left-4 flex items-center gap-3 rounded-full bg-black/55 py-1.5 pl-1.5 pr-5 text-left backdrop-blur-md transition-colors hover:bg-black/70 sm:bottom-5 sm:left-5"
+          className="group absolute bottom-4 left-4 z-20 flex items-center gap-3 rounded-full bg-black/55 py-1.5 pl-1.5 pr-5 text-left backdrop-blur-md transition-colors hover:bg-black/70 sm:bottom-5 sm:left-5"
         >
           <span className="grid size-11 place-items-center rounded-full bg-white text-[#0b0b0c] transition-transform duration-200 group-hover:scale-105">
             <Play aria-hidden className="ml-0.5 size-4 fill-current" />
