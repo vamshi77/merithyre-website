@@ -95,7 +95,7 @@ function TrialCard({ plan }: { plan: Plan }) {
             </span>
           ))}
         </div>
-        <ButtonLink href={plan.href ?? site.trialHref} variant="primary" className="mt-6 w-full" arrow>
+        <ButtonLink href={plan.href ?? site.trialHref} variant="sun" className="mt-6 w-full" arrow>
           {plan.cta}
         </ButtonLink>
         <FeatureList features={plan.features} className="border-white/15" />

@@ -23,7 +23,7 @@ export default function StartFreeTrialPage() {
         title="Taking you to MeritHyre…"
         body="Free for one month on up to 3 of your job orders. If nothing happens, use the button below."
       >
-        <ButtonLink href={site.trialHref} size="lg" arrow className="mt-9">
+        <ButtonLink href={site.trialHref} size="lg" variant="sun" arrow className="mt-9">
           Start a Free Trial
         </ButtonLink>
       </PageHero>

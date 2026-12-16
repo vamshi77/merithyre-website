@@ -154,10 +154,10 @@ export function Navbar() {
         </ul>
 
         <div className="ml-auto flex items-center gap-2">
-          <ButtonLink href={site.loginHref} size="sm" variant="secondary" className="h-12 px-4 text-base max-sm:hidden xl:px-5">
-            Log in
+          <ButtonLink href={site.loginHref} size="sm" variant="mint" className="h-12 px-4 text-base max-sm:hidden xl:px-5">
+            Sign in
           </ButtonLink>
-          <ButtonLink href={site.trialHref} size="sm" className="h-12 px-5 text-base max-sm:hidden xl:px-6">
+          <ButtonLink href={site.trialHref} size="sm" variant="sun" className="h-12 px-5 text-base max-sm:hidden xl:px-6">
             Start a Free Trial
           </ButtonLink>
           <button
@@ -206,10 +206,10 @@ export function Navbar() {
           </li>
         </ul>
         <div className="mt-2 grid gap-2 sm:grid-cols-2">
-          <ButtonLink href={site.loginHref} size="lg" variant="secondary" className="w-full" onClick={() => setMobileOpen(false)}>
-            Log in
+          <ButtonLink href={site.loginHref} size="lg" variant="mint" className="w-full" onClick={() => setMobileOpen(false)}>
+            Sign in
           </ButtonLink>
-          <ButtonLink href={site.trialHref} size="lg" arrow className="w-full" onClick={() => setMobileOpen(false)}>
+          <ButtonLink href={site.trialHref} size="lg" variant="sun" arrow className="w-full" onClick={() => setMobileOpen(false)}>
             Start a Free Trial
           </ButtonLink>
         </div>

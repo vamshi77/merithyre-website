@@ -62,9 +62,16 @@ export function CtaBand({
             <ButtonLink href={site.demoHref} size="lg" arrow>
               Book a demo
             </ButtonLink>
-            <ButtonLink href={secondary.href} size="lg" variant="secondary" className="border-white/30 bg-black/20 backdrop-blur-sm">
-              {secondary.label}
-            </ButtonLink>
+            {secondary.href === site.trialHref ? (
+              // The free trial is always amber.
+              <ButtonLink href={secondary.href} size="lg" variant="sun">
+                {secondary.label}
+              </ButtonLink>
+            ) : (
+              <ButtonLink href={secondary.href} size="lg" variant="secondary" className="border-white/30 bg-black/20 backdrop-blur-sm">
+                {secondary.label}
+              </ButtonLink>
+            )}
           </div>
         </div>
       </div>

@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import type { ComponentProps, ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
-type Variant = "primary" | "secondary" | "glass" | "ink" | "ghost";
+type Variant = "primary" | "secondary" | "glass" | "ink" | "ghost" | "sun" | "mint";
 type Size = "sm" | "md" | "lg";
 
 const base =
@@ -17,6 +17,10 @@ const variants: Record<Variant, string> = {
   // On light paper sections
   ink: "bg-ink text-white hover:-translate-y-0.5 hover:bg-black hover:shadow-[0_14px_30px_-14px_rgb(0_0_0/0.5)]",
   ghost: "text-muted hover:text-fg",
+  // "Start a Free Trial": amber, the colour the site uses for the free trial
+  sun: "bg-sun-400 text-[#2a1a02] hover:-translate-y-0.5 hover:bg-sun-300 hover:shadow-[0_14px_30px_-14px_rgb(246_183_78/0.65)]",
+  // "Sign in": a quiet brand-green tint, so it never outshouts the trial button
+  mint: "border border-mh-400/45 bg-mh-400/10 text-mh-200 hover:-translate-y-0.5 hover:border-mh-400/70 hover:bg-mh-400/[0.16] hover:text-mh-100",
 };
 
 const sizes: Record<Size, string> = {

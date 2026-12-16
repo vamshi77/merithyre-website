@@ -52,7 +52,7 @@ export const site = {
       leadSource: "",
     },
   },
-  /** "Log in" in the menu bar: the MeritHyre app. */
+  /** "Sign in" in the menu bar: the MeritHyre app. */
   loginHref: "https://app.merithyre.ai/",
   /** Free trial: every "Start a Free Trial" button goes to sign-up in the MeritHyre app. */
   trialHref: "https://app.merithyre.ai/",

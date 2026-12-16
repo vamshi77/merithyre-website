@@ -127,7 +127,7 @@ export function Integrations({ className }: { className?: string }) {
             ))}
           </ul>
           <div className="reveal mt-9 flex flex-wrap gap-3">
-            <ButtonLink href={site.trialHref} arrow>
+            <ButtonLink href={site.trialHref} variant="sun" arrow>
               Start a Free Trial
             </ButtonLink>
             <ButtonLink href={`${site.demoHref}&about=integrations`} variant="secondary">

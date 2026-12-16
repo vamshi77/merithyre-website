@@ -99,13 +99,14 @@ The scrolling announcement bar is in `src/components/layout/announcement.tsx`.
 ## Free trial
 
 Every "Start a Free Trial" button (menu bar, hero, pricing, the free trial section, Why MeritHyre and the blog)
-goes to sign-up in the MeritHyre app, `https://app.merithyre.ai/`, in the same tab. The address is `trialHref` in
+goes to sign-up in the MeritHyre app, `https://app.merithyre.ai/`, in the same tab. These buttons are amber
+(`variant="sun"` in `src/components/ui/button.tsx`), the colour the site uses for the free trial. The address is `trialHref` in
 `src/content/site.ts`. The old `/start-free-trial/` page now forwards visitors to the app (and is kept out of search),
 so earlier links still work.
 
-## Log in and lead pop-up
+## Sign in and lead pop-up
 
-- **Log in** (menu bar, before "Start a Free Trial", and in the phone menu) goes to `loginHref` in `src/content/site.ts`,
+- **Sign in** (menu bar, before "Start a Free Trial", and in the phone menu; green tint, `variant="mint"`) goes to `loginHref` in `src/content/site.ts`,
   currently `https://app.merithyre.ai/`.
 - **Lead pop-up** (`src/components/layout/lead-popup.tsx`) asks for name, work email, phone and company to book a live demo.
   It opens 7 seconds into a visit (counted from the first page), once: closing it keeps it away for 7 days and

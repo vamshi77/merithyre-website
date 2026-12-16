@@ -128,7 +128,7 @@ export function FreeTrial() {
             </ol>
 
             <div className="mt-9 flex flex-wrap gap-3">
-              <ButtonLink href={site.trialHref} size="lg" arrow>
+              <ButtonLink href={site.trialHref} size="lg" variant="sun" arrow>
                 Start a Free Trial
               </ButtonLink>
               <ButtonLink href="/pricing/" size="lg" variant="secondary" className="border-white/30 bg-black/20 backdrop-blur-sm">
