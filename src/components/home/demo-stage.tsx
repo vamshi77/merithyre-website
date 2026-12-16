@@ -8,15 +8,15 @@ import { withBase } from "@/lib/base-path";
 import { cn } from "@/lib/cn";
 import { SceneDecide, SceneInterview, SceneRank, SceneSource } from "./demo-scenes";
 
-/** Chapters of the hero preview. The last one plays the product film (site.demoVideo). */
+/** Chapters of the hero preview. The first one plays the product film (site.demoVideo). */
 const chapters = [
+  { label: "Film", Scene: null },
   { label: "Source", Scene: SceneSource },
   { label: "Screen & rank", Scene: SceneRank },
   { label: "AI interview", Scene: SceneInterview },
   { label: "Your call", Scene: SceneDecide },
-  { label: "Film", Scene: null },
 ] as const;
-const FILM = chapters.length - 1;
+const FILM = 0;
 const CHAPTER_MS = 4800;
 
 function subscribeReducedMotion(cb: () => void) {
@@ -27,10 +27,10 @@ function subscribeReducedMotion(cb: () => void) {
 const getReducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /**
- * Hero "product demo" block: four illustrated steps (sample data), then the
- * product film playing muted in the card. Its progress bar follows the film and
- * the preview loops back to the first step when it ends. The play button opens
- * the film with sound in a dialog.
+ * Hero "product demo" block: the product film plays first, muted, as soon as the
+ * card is on screen; its progress bar follows the film. Then four illustrated
+ * steps (sample data), then back to the film. The play button opens the film
+ * with sound in a dialog.
  */
 export function DemoStage() {
   const [active, setActive] = useState(0);
@@ -45,9 +45,21 @@ export function DemoStage() {
   const [filmBlocked, setFilmBlocked] = useState(false);
   const [muted, setMuted] = useState(true);
 
+  // Only run while the card is on screen: on phones it sits below the headline, so the
+  // film starts when it scrolls into view instead of playing unseen.
+  const stageRef = useRef<HTMLDivElement>(null);
+  const [inView, setInView] = useState(false);
+  useEffect(() => {
+    const el = stageRef.current;
+    if (!el) return;
+    const io = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), { threshold: 0.35 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
   const onFilm = active === FILM;
   // Hovering pauses the illustrated steps, not the film (people hover to watch it).
-  const running = !paused && !reducedMotion && !videoOpen && (onFilm || !hovering);
+  const running = !paused && !reducedMotion && !videoOpen && inView && (onFilm || !hovering);
   const { src, poster, embedUrl } = site.demoVideo;
   const hasVideo = Boolean(src || embedUrl);
   const filmSrc = src ? withBase(src) : "";
@@ -82,6 +94,7 @@ export function DemoStage() {
   return (
     <div>
       <div
+        ref={stageRef}
         className="relative aspect-[4/5] overflow-hidden rounded-[28px] border border-white/25 bg-[linear-gradient(150deg,rgb(255_255_255/0.2),rgb(255_255_255/0.06)_45%,rgb(246_183_78/0.16))] shadow-[0_50px_120px_-50px_rgb(0_0_0/0.9)] backdrop-blur-md sm:aspect-[16/13]"
         onMouseEnter={() => setHovering(true)}
         onMouseLeave={() => setHovering(false)}
@@ -121,13 +134,12 @@ export function DemoStage() {
                       poster={poster ? withBase(poster) : undefined}
                       muted={muted}
                       playsInline
-                      // Fetch the film only when its chapter is next or showing.
-                      preload={active >= FILM - 1 ? "auto" : "none"}
+                      preload="auto"
                       onTimeUpdate={(e) => {
                         const v = e.currentTarget;
                         if (v.duration) setFilmProgress(v.currentTime / v.duration);
                       }}
-                      onEnded={() => setActive(0)}
+                      onEnded={() => setActive(FILM + 1)}
                       aria-label="MeritHyre product film, muted preview"
                       className="size-full object-cover"
                     />
@@ -224,7 +236,6 @@ export function DemoStage() {
             key={c.label}
             type="button"
             onClick={() => {
-              if (i === FILM) setFilmProgress(0);
               setActive(i);
             }}
             aria-pressed={i === active}
