@@ -1,4 +1,4 @@
-import { ArrowUpRight, Clock, Globe2, Mail, MapPin, Phone, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, Clock, Globe2, Mail, MapPin, Navigation, Phone, type LucideIcon } from "lucide-react";
 import { FacebookIcon, LinkedInIcon, XIcon, YouTubeIcon } from "@/components/ui/social-icons";
 import { site } from "@/content/site";
 
@@ -11,6 +11,7 @@ import { site } from "@/content/site";
 const hasStreet = site.contact.address.length > 1;
 const query = hasStreet ? `MeritHyre, ${site.contact.address.join(", ")}` : site.contact.address.join(", ");
 export const mapsHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+const directionsHref = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(query)}`;
 const embedSrc = `https://www.google.com/maps?q=${encodeURIComponent(query)}&z=${hasStreet ? 16 : 11}&output=embed`;
 
 const socials = [
@@ -137,13 +138,39 @@ export function ContactLocation() {
               src={embedSrc}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="absolute inset-0 size-full border-0 [filter:invert(0.9)_hue-rotate(180deg)_saturate(0.7)_brightness(0.95)]"
+              className="absolute inset-x-0 bottom-0 top-[-200px] h-[calc(100%+200px)] w-full border-0 [filter:invert(0.9)_hue-rotate(180deg)_saturate(0.7)_brightness(0.95)]"
             />
-            <div className="pointer-events-none absolute left-4 top-4 flex items-center gap-2.5 rounded-full border border-white/10 bg-[#121315]/90 py-1.5 pl-1.5 pr-4 shadow-[0_14px_30px_-14px_rgb(0_0_0/0.9)] backdrop-blur">
-              <span className="grid size-7 place-items-center rounded-full bg-mh-400/15 text-mh-300">
-                <MapPin aria-hidden className="size-4" />
-              </span>
-              <span className="text-sm font-medium text-fg">MeritHyre · {site.contact.address[site.contact.address.length - 1]}</span>
+            {/* Our own place card. Google's embed card sits in the iframe's top 200px, which is pushed out of view above. */}
+            <div className="absolute left-3 top-3 w-[min(272px,calc(100%-24px))] rounded-2xl border border-white/10 bg-[#121315]/90 p-3 shadow-[0_18px_40px_-18px_rgb(0_0_0/0.95)] backdrop-blur-md sm:left-4 sm:top-4">
+              <div className="flex items-center gap-3">
+                <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-mh-400/15 text-mh-300">
+                  <MapPin aria-hidden className="size-5" />
+                </span>
+                <div className="min-w-0">
+                  <p className="truncate text-[15px] font-semibold text-fg">MeritHyre</p>
+                  <p className="truncate text-[13px] text-muted">{hasStreet ? site.contact.address.join(", ") : "San Jose, California"}</p>
+                </div>
+              </div>
+              <div className="mt-3 grid grid-cols-2 gap-2">
+                <a
+                  href={mapsHref}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex h-9 items-center justify-center gap-1.5 rounded-full bg-mh-400/15 text-[13px] font-medium text-mh-200 ring-1 ring-mh-400/25 transition-colors hover:bg-mh-400/25"
+                >
+                  Open in Maps
+                  <ArrowUpRight aria-hidden className="size-3.5" />
+                </a>
+                <a
+                  href={directionsHref}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex h-9 items-center justify-center gap-1.5 rounded-full bg-white/[0.05] text-[13px] font-medium text-fg ring-1 ring-white/10 transition-colors hover:bg-white/[0.1]"
+                >
+                  <Navigation aria-hidden className="size-3.5" />
+                  Directions
+                </a>
+              </div>
             </div>
           </div>
         </div>
