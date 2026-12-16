@@ -84,7 +84,7 @@ export function Navbar() {
       >
         <Logo />
 
-        <ul className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-0.5 lg:flex">
+        <ul className="hidden items-center gap-0.5 lg:ml-6 lg:flex xl:absolute xl:left-1/2 xl:ml-0 xl:-translate-x-1/2">
           <li ref={menuRef} className="relative" onMouseEnter={openMenu} onMouseLeave={closeMenuSoon}>
             <button
               type="button"
@@ -153,8 +153,11 @@ export function Navbar() {
           ))}
         </ul>
 
-        <div className="ml-auto flex items-center gap-1.5">
-          <ButtonLink href={site.trialHref} size="sm" className="h-12 px-6 text-base max-sm:hidden">
+        <div className="ml-auto flex items-center gap-2">
+          <ButtonLink href={site.loginHref} size="sm" variant="secondary" className="h-12 px-4 text-base max-sm:hidden xl:px-5">
+            Log in
+          </ButtonLink>
+          <ButtonLink href={site.trialHref} size="sm" className="h-12 px-5 text-base max-sm:hidden xl:px-6">
             Start a Free Trial
           </ButtonLink>
           <button
@@ -202,9 +205,14 @@ export function Navbar() {
             </Link>
           </li>
         </ul>
-        <ButtonLink href={site.trialHref} size="lg" arrow className="mt-2 w-full" onClick={() => setMobileOpen(false)}>
-          Start a Free Trial
-        </ButtonLink>
+        <div className="mt-2 grid gap-2 sm:grid-cols-2">
+          <ButtonLink href={site.loginHref} size="lg" variant="secondary" className="w-full" onClick={() => setMobileOpen(false)}>
+            Log in
+          </ButtonLink>
+          <ButtonLink href={site.trialHref} size="lg" arrow className="w-full" onClick={() => setMobileOpen(false)}>
+            Start a Free Trial
+          </ButtonLink>
+        </div>
       </div>
     </header>
   );

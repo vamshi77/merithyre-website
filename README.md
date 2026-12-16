@@ -103,6 +103,16 @@ goes to sign-up in the MeritHyre app, `https://app.merithyre.ai/`, in the same t
 `src/content/site.ts`. The old `/start-free-trial/` page now forwards visitors to the app (and is kept out of search),
 so earlier links still work.
 
+## Log in and lead pop-up
+
+- **Log in** (menu bar, before "Start a Free Trial", and in the phone menu) goes to `loginHref` in `src/content/site.ts`,
+  currently `https://app.merithyre.ai/`.
+- **Lead pop-up** (`src/components/layout/lead-popup.tsx`) asks for name, work email and company to book a live demo.
+  It opens 25 seconds into a visit (counted from the first page), once: closing it keeps it away for 7 days and
+  sending it keeps it away for good. It is skipped on the contact page and waits while the product film is open.
+  Submissions go to `NEXT_PUBLIC_CONTACT_ENDPOINT` with `source: "popup"` and the page they came from; until that is
+  set, leads are not sent anywhere. Add `?lead-popup` to any URL to see it after one second.
+
 ## SEO
 
 - Per-page title, description, canonical, Open Graph and Twitter cards (`src/lib/metadata.ts`). Blog posts add

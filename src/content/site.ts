@@ -21,6 +21,8 @@ export const site = {
   privacyUrl: "https://merithyre.ai/privacy-policy/",
   termsUrl: "https://merithyre.ai/terms-of-service/",
   demoHref: "/contact-us/?topic=demo",
+  /** "Log in" in the menu bar: the MeritHyre app. */
+  loginHref: "https://app.merithyre.ai/",
   /** Free trial: every "Start a Free Trial" button goes to sign-up in the MeritHyre app. */
   trialHref: "https://app.merithyre.ai/",
   /**

@@ -251,6 +251,24 @@
   to { transform: translateX(300%); opacity: 1; }
 }
 
+/* Lead capture pop-up: rises in gently (no motion when reduced motion is on). */
+@media (prefers-reduced-motion: no-preference) {
+  .lead-popup[open] {
+    animation: lead-in 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .lead-popup[open]::backdrop {
+    animation: lead-fade 0.45s ease both;
+  }
+}
+@keyframes lead-in {
+  from { opacity: 0; transform: translateY(18px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes lead-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
 /* Long-form article typography (blog posts), set on the light paper sheet. */
 @layer components {
   .article {
