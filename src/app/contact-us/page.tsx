@@ -195,11 +195,13 @@ export default function ContactPage() {
                   <span className="min-w-0">
                     <span className="block text-[15px] font-semibold text-fg">Based in San Jose, California</span>
                     <span className="mt-1 block text-sm leading-relaxed text-muted">
-                      {site.contact.address.map((line) => (
-                        <span key={line} className="block">
-                          {line}
-                        </span>
-                      ))}
+                      {hasStreet
+                        ? site.contact.address.map((line) => (
+                            <span key={line} className="block">
+                              {line}
+                            </span>
+                          ))
+                        : "In the heart of Silicon Valley."}
                     </span>
                     {mapsHref && (
                       <span className="mt-2 inline-flex items-center gap-1 text-sm font-medium text-mh-300 group-hover:text-mh-200">
