@@ -25,7 +25,7 @@
       "template": "compare",
       "eyebrow": "Published prices vs what is not listed",
       "title": "Entry price snapshot",
-      "subtitle": "MeritHyre AI published plan vs HeyMilo, December 2026",
+      "subtitle": "MeritHyre AI published plans vs HeyMilo, December 2026",
       "panels": [
         {
           "name": "MeritHyre AI",
@@ -35,23 +35,23 @@
           "highlight": true,
           "items": [
             {
-              "label": "Monthly plan, whole team",
+              "label": "Starter, 2 users",
               "value": "$149"
             },
             {
-              "label": "Features included",
-              "value": "All of them"
+              "label": "Growth, 10 users",
+              "value": "$449"
             },
             {
-              "label": "Free trial",
-              "value": "$10 credit"
+              "label": "Scale, 30 users",
+              "value": "$1,199"
             },
             {
-              "label": "Large teams",
-              "value": "Custom terms"
+              "label": "Enterprise",
+              "value": "From $2,499, annual"
             }
           ],
-          "footer": "One plan, cancel any time"
+          "footer": "About 20% less billed annually"
         },
         {
           "name": "HeyMilo",
@@ -80,9 +80,9 @@
         }
       ],
       "vs": true,
-      "note": "Scope differs. A flat published price and a quote are not like-for-like until both vendors price the same workload.",
+      "note": "Scope differs. Tiered and quote-based prices are not like-for-like until both vendors price the same workload.",
       "source": "Sources: merithyre.ai/pricing (Dec 16, 2026); aimojo.io/tools/heymilo (third-party, unverified); G2. Check vendor sites for current pricing.",
-      "alt": "Price snapshot: MeritHyre AI publishes one plan at $149 a month for the whole team, while HeyMilo lists no prices and one directory reports about $1,000 a month"
+      "alt": "Price snapshot: MeritHyre AI publishes plans of $149, $449 and $1,199 a month, with Enterprise from $2,499, while HeyMilo lists no prices and one directory reports about $1,000 a month"
     },
     "heymilo-vs-merithyre-ai-2": {
       "template": "bars",
@@ -102,9 +102,9 @@
       "items": [
         {
           "label": "MeritHyre AI",
-          "sub": "$149 x 12 months, whole team",
-          "value": 1788,
-          "display": "$1,788",
+          "sub": "Growth plan, $449 x 12 months",
+          "value": 5388,
+          "display": "$5,388",
           "highlight": true
         },
         {
@@ -115,8 +115,8 @@
         }
       ],
       "note": "HeyMilo does not list plan prices, and the $1,000 a month figure comes from one directory (aimojo.io) and is unverified. Replace it with a written quote for the same workload.",
-      "source": "Assumes the MeritHyre AI plan at $149 a month for the whole team, billed monthly. Scope, usage and support differ.",
-      "alt": "Bar chart: 12-month cost for a 5-recruiter agency, $1,788 for MeritHyre AI against about $12,000 for HeyMilo on unverified third-party pricing"
+      "source": "Assumes the MeritHyre AI Growth plan (up to 10 users) at $449 a month, billed monthly. Scope, usage and support differ.",
+      "alt": "Bar chart: 12-month cost for a 5-recruiter agency, $5,388 for MeritHyre AI on the Growth plan against about $12,000 for HeyMilo on unverified third-party pricing"
     },
     "heymilo-vs-merithyre-ai-3": {
       "template": "table",
@@ -205,9 +205,9 @@
       "eyebrow": "Buyer fit",
       "title": "Which tool fits which buyer?",
       "subtitle": "Suggested starting points, not verdicts",
-      "html": "<div class=\"grid\" style=\"grid-template-columns:1fr 1fr\"><div class=\"card hi\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge dark\">{{icon:users:16}}</div><span class=\"chip g\">1 to 10 recruiters</span></div><div class=\"h\">Small agency</div><div class=\"p\" style=\"margin-top:0\">One $149 plan for the whole desk.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--g700)\">{{icon:arrow-right:14}}Start with MeritHyre AI</div></div><div class=\"card warn\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge gold\">{{icon:heart-pulse:16}}</div><span class=\"chip gold\">Healthcare staffing</span></div><div class=\"h\">Healthcare staffing firm</div><div class=\"p\" style=\"margin-top:0\">Both sync with your ATS. Ask each for healthcare references and gate questions.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:#9a5b0b\">{{icon:arrow-right:14}}Compare both vendors</div></div><div class=\"card\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge\" style=\"background:var(--paper);color:var(--muted);border-color:var(--line)\">{{icon:building-2:16}}</div><span class=\"chip\">Enterprise ATS</span></div><div class=\"h\">High-volume enterprise</div><div class=\"p\" style=\"margin-top:0\">Both connect to your ATS. Price at your real volume and pilot both on live roles.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--ink)\">{{icon:arrow-right:14}}Run a side-by-side pilot</div></div><div class=\"card hi\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge dark\">{{icon:rocket:16}}</div><span class=\"chip g\">No dedicated recruiter</span></div><div class=\"h\">Startup or SMB</div><div class=\"p\" style=\"margin-top:0\">Full pipeline bundled in one monthly price.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--g700)\">{{icon:arrow-right:14}}Start with MeritHyre AI, $149 a month</div></div></div>",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:1fr 1fr\"><div class=\"card hi\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge dark\">{{icon:users:16}}</div><span class=\"chip g\">1 to 10 recruiters</span></div><div class=\"h\">Small agency</div><div class=\"p\" style=\"margin-top:0\">Published plan price is easy to budget.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--g700)\">{{icon:arrow-right:14}}Start with MeritHyre AI Growth</div></div><div class=\"card warn\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge gold\">{{icon:heart-pulse:16}}</div><span class=\"chip gold\">Healthcare staffing</span></div><div class=\"h\">Healthcare staffing firm</div><div class=\"p\" style=\"margin-top:0\">Both sync with your ATS. Ask each for healthcare references and gate questions.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:#9a5b0b\">{{icon:arrow-right:14}}Compare both vendors</div></div><div class=\"card\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge\" style=\"background:var(--paper);color:var(--muted);border-color:var(--line)\">{{icon:building-2:16}}</div><span class=\"chip\">Enterprise ATS</span></div><div class=\"h\">High-volume enterprise</div><div class=\"p\" style=\"margin-top:0\">Both connect to your ATS. Price at your real volume and pilot both on live roles.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--ink)\">{{icon:arrow-right:14}}Run a side-by-side pilot</div></div><div class=\"card hi\" style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"display:flex;align-items:center;justify-content:space-between;gap:8px\"><div class=\"badge dark\">{{icon:rocket:16}}</div><span class=\"chip g\">No dedicated recruiter</span></div><div class=\"h\">Startup or SMB</div><div class=\"p\" style=\"margin-top:0\">Full pipeline bundled in one monthly price.</div><div style=\"margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--g700)\">{{icon:arrow-right:14}}Start with Starter or Growth, $149 to $449</div></div></div>",
       "source": "Based on publicly documented pricing and integrations as of December 2026. Run a pilot on one live requisition before deciding.",
-      "alt": "Which tool fits which buyer: MeritHyre AI for small agencies and startups ($149 a month), compare both for healthcare staffing, HeyMilo for high-volume enterprise"
+      "alt": "Which tool fits which buyer: MeritHyre AI for small agencies and startups ($149 to $449), compare both for healthcare staffing, HeyMilo for high-volume enterprise"
     },
     "heymilo-vs-merithyre-ai-5": {
       "template": "checklist",

@@ -140,17 +140,17 @@
           "tagline": "Published pricing",
           "logo": true,
           "items": [
-            "**$149 a month** for the whole team",
-            "Every feature included, one plan",
+            "**From $149 a month** (Starter, 2 users)",
+            "Growth $449 (10 users), Scale $1,199 (30 users)",
             "Published on merithyre.ai/pricing",
-            "Monthly, cancel any time"
+            "Monthly or annual, cancel any time"
           ],
           "highlight": true
         }
       ],
-      "note": "**Example:** a 5-recruiter desk = ==$149/month ($1,788/year)==, flat at any applicant volume.",
+      "note": "**Example:** a 5-recruiter desk on Growth = ==$449/month ($5,388/year)==, flat at any applicant volume.",
       "source": "Sources: converzai.com, herohunt.ai, merithyre.ai/pricing",
-      "alt": "Pricing compared: ConverzAI quotes after a demo with undisclosed fees, while MeritHyre publishes one price, so a 5-recruiter desk costs $149 a month"
+      "alt": "Pricing compared: ConverzAI quotes after a demo with undisclosed fees, while MeritHyre publishes plans from $149 a month, so a 5-recruiter desk on Growth costs $449 a month"
     },
     "converzai-vs-merithyreai-4": {
       "template": "html",

@@ -24,7 +24,7 @@
     "hirevue-alternatives-why-staffing-1": {
       "template": "bars",
       "eyebrow": "Annual cost",
-      "title": "A 10-recruiter MeritHyre desk costs about a twentieth of HireVue's entry price",
+      "title": "A 10-recruiter MeritHyre desk costs under a sixth of HireVue's entry price",
       "subtitle": "Annual cost in US dollars. HireVue publishes no prices, so its figures are third-party estimates.",
       "max": 52000,
       "ticks": [
@@ -39,9 +39,9 @@
       "items": [
         {
           "label": "MeritHyre, 10 recruiters",
-          "sub": "$149 x 12 months for the whole team, published price",
-          "value": 1788,
-          "display": "$1,788",
+          "sub": "Growth plan, $449 x 12 months, published price",
+          "value": 5388,
+          "display": "$5,388",
           "highlight": true
         },
         {
@@ -58,7 +58,7 @@
         }
       ],
       "source": "Sources: G2, Vendr via Pin (2026), merithyre.ai/pricing",
-      "alt": "Bar chart: a 10-recruiter MeritHyre desk costs $1,788 a year, against HireVue's reported $35,000 entry price and $49,855 average deal"
+      "alt": "Bar chart: a 10-recruiter MeritHyre desk on the Growth plan costs $5,388 a year, against HireVue's reported $35,000 entry price and $49,855 average deal"
     },
     "hirevue-alternatives-why-staffing-2": {
       "template": "bars",
