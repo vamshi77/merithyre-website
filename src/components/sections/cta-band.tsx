@@ -5,6 +5,8 @@ import { site } from "@/content/site";
 type Props = {
   title?: React.ReactNode;
   body?: string;
+  /** Second button; defaults to the pricing page. */
+  secondary?: { href: string; label: string };
 };
 
 const picks = [
@@ -46,6 +48,7 @@ export function CtaBand({
     </>
   ),
   body = "See MeritHyre run one of your real roles in a 30-minute live demo. No setup. No commitment.",
+  secondary = { href: "/pricing/", label: "See pricing" },
 }: Props) {
   return (
     <section className="px-5 py-14 sm:px-6 sm:py-20">
@@ -59,8 +62,8 @@ export function CtaBand({
             <ButtonLink href={site.demoHref} size="lg" arrow>
               Book a demo
             </ButtonLink>
-            <ButtonLink href="/pricing/" size="lg" variant="secondary" className="border-white/30 bg-black/20 backdrop-blur-sm">
-              See pricing
+            <ButtonLink href={secondary.href} size="lg" variant="secondary" className="border-white/30 bg-black/20 backdrop-blur-sm">
+              {secondary.label}
             </ButtonLink>
           </div>
         </div>

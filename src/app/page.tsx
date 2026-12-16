@@ -9,6 +9,7 @@ import { LatestPosts } from "@/components/home/latest-posts";
 import { Compliance } from "@/components/sections/compliance";
 import { Integrations } from "@/components/sections/integrations";
 import { FounderNote } from "@/components/home/founder-note";
+import { FreeTrial } from "@/components/home/free-trial";
 import { CtaBand } from "@/components/sections/cta-band";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Glow } from "@/components/ui/decor";
@@ -90,10 +91,14 @@ export default function HomePage() {
 
       <Testimonials eyebrow="Results" title="Recruiting teams that made the switch." items={homeQuotes} />
 
+      <FreeTrial />
       <FounderNote />
       <Compliance />
       <LatestPosts />
-      <CtaBand />
+      <CtaBand
+        body="See MeritHyre run one of your real roles in a 30-minute live demo, or try it yourself free for a month on 3 job orders."
+        secondary={{ href: site.trialHref, label: "Start a Free Trial" }}
+      />
     </>
   );
 }

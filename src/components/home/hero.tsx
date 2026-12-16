@@ -1,4 +1,5 @@
-import { Blocks, ShieldCheck, UsersRound } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Blocks, ShieldCheck, UsersRound } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button";
 import { Swash } from "@/components/ui/swash";
 import { Stats } from "@/components/sections/stats";
@@ -49,7 +50,17 @@ export function Hero({ stats }: { stats: readonly { value: string; label: string
               See how it works
             </ButtonLink>
           </div>
-          <p className="mt-6 text-sm text-white/65">From $99/month · No contract · Live in under a day</p>
+          <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-3 text-sm text-white/65">
+            <Link
+              href={site.trialHref}
+              className="group inline-flex items-center gap-2 rounded-full bg-sun-400/15 py-1 pl-1 pr-3 font-medium text-sun-200 ring-1 ring-sun-400/35 transition-colors hover:bg-sun-400/25 hover:text-white"
+            >
+              <span className="rounded-full bg-sun-400 px-2 py-0.5 text-xs font-bold text-[#2b1c04]">Free</span>
+              Try it for 1 month on 3 job orders
+              <ArrowRight aria-hidden className="size-3.5 transition-transform group-hover:translate-x-0.5" />
+            </Link>
+            <span>Then from $99/month · No contract</span>
+          </div>
         </div>
 
         <DemoStage />
