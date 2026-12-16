@@ -61,7 +61,7 @@ export default function HomePage() {
               price: String(p.price),
               priceCurrency: "USD",
               description: p.trial ? "Free for 1 month on up to 3 job orders" : p.unit,
-              url: `${site.url}${p.href ?? "/pricing/"}`,
+              url: p.href?.startsWith("http") ? p.href : `${site.url}${p.href ?? "/pricing/"}`,
             })),
           },
         )}

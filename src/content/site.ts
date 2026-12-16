@@ -21,8 +21,8 @@ export const site = {
   privacyUrl: "https://merithyre.ai/privacy-policy/",
   termsUrl: "https://merithyre.ai/terms-of-service/",
   demoHref: "/contact-us/?topic=demo",
-  /** Free trial: request with a work email, verified by an emailed link, then approved automatically. */
-  trialHref: "/start-free-trial/",
+  /** Free trial: every "Start a Free Trial" button goes to sign-up in the MeritHyre app. */
+  trialHref: "https://app.merithyre.ai/",
   /**
    * Eva Speaks voice agent (VoiceOps widget): the floating "Talk to us" button on every page.
    * The key is public and locked to the allow-list in the Eva Speaks dashboard (Website keys),

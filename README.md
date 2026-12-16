@@ -98,13 +98,10 @@ The scrolling announcement bar is in `src/components/layout/announcement.tsx`.
 
 ## Free trial
 
-"Start a Free Trial" (menu bar) and "See MeritHyre in real time" (Why MeritHyre) go to `/start-free-trial/`, a lead
-capture page: `src/components/trial/trial-form.tsx`.
-- It asks for name, work email and company, and turns away personal mailboxes (Gmail, Outlook and the like).
-- Set `NEXT_PUBLIC_TRIAL_ENDPOINT` to the trial service. It receives `{ name, email, company, phone, source }` as a JSON
-  POST, emails a verification link to the work address, and approves the trial automatically once the link is clicked.
-  The page then tells the visitor to check their inbox.
-- Without the endpoint, the page shows the same "check your inbox" state with a note that no email was sent.
+Every "Start a Free Trial" button (menu bar, hero, pricing, the free trial section, Why MeritHyre and the blog)
+goes to sign-up in the MeritHyre app, `https://app.merithyre.ai/`, in the same tab. The address is `trialHref` in
+`src/content/site.ts`. The old `/start-free-trial/` page now forwards visitors to the app (and is kept out of search),
+so earlier links still work.
 
 ## SEO
 
@@ -144,4 +141,4 @@ Vercel is the zero-config option: import the repo and deploy. Any Node host work
 3. **Search Console:** after launch, submit `https://merithyre.ai/sitemap.xml` and check that the old post URLs report as redirects.
 4. **Compliance wording:** only NYC Local Law 144 is claimed (`regulations` in `src/content/site.ts`). Have counsel approve it.
 5. **Product visuals** are illustrative HTML mockups (sample names, labelled as sample data). Add the real demo video via `demoVideo` (above) when it's ready.
-6. **Forms:** set `NEXT_PUBLIC_CONTACT_ENDPOINT` and `NEXT_PUBLIC_TRIAL_ENDPOINT`.
+6. **Forms:** set `NEXT_PUBLIC_CONTACT_ENDPOINT`.

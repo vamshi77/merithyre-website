@@ -334,12 +334,12 @@ EDITORIAL = {
             ('<a href="/">Explore MeritHyre\u2019s Compliance Tools \u2192</a>',
              '<a href="/#compliance">Explore MeritHyre\u2019s Compliance Tools \u2192</a>'),
             ('<a href="/">Start Your Free MeritHyre Trial \u2192</a>',
-             '<a href="/start-free-trial/">Start Your Free MeritHyre Trial \u2192</a>'),
+             '<a href="https://app.merithyre.ai/">Start Your Free MeritHyre Trial \u2192</a>'),
         ],
     },
     "ai-native-vs-bolt-on-ai-recruiting-whats-actually-different": {
         "replace": [
-            ('<a href="/">See MeritHyre in Action \u2192</a>', '<a href="/start-free-trial/">See MeritHyre in Action \u2192</a>'),
+            ('<a href="/">See MeritHyre in Action \u2192</a>', '<a href="https://app.merithyre.ai/">See MeritHyre in Action \u2192</a>'),
             ('<a href="/">Start Building Your AI Pipeline for $99 \u2192</a>',
              '<a href="/pricing/">Start Building Your AI Pipeline for $99 \u2192</a>'),
             ('<a href="/">Get Started with MeritHyre Today \u2192</a>',
@@ -381,7 +381,7 @@ EM_DASH = "\u2014"
 # In-body calls to action that WordPress linked to the homepage, routed by their label after the
 # EDITORIAL fixes (which win). Plain brand mentions ("MeritHyre AI") keep linking home.
 CTA_ROUTES = [
-    (re.compile(r"free tri(?:al|ail)|in action", re.I), "/start-free-trial/"),
+    (re.compile(r"free tri(?:al|ail)|in action", re.I), "https://app.merithyre.ai/"),
     (re.compile(r"\bdemo\b|specialist|fits your stack", re.I), "/contact-us/?topic=demo"),
 ]
 

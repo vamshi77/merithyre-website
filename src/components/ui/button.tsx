@@ -45,8 +45,15 @@ export function ButtonLink({ href, variant = "primary", size = "md", arrow, clas
     </>
   );
   if (href.startsWith("http")) {
+    // Our own app (app.merithyre.ai) opens in the same tab; other sites open in a new one.
+    const ours = /^https:\/\/([a-z0-9-]+\.)?merithyre\.ai(\/|$)/.test(href);
     return (
-      <a href={href} className={buttonClasses(variant, size, className)} target="_blank" rel="noreferrer">
+      <a
+        href={href}
+        className={buttonClasses(variant, size, className)}
+        onClick={rest.onClick}
+        {...(ours ? {} : { target: "_blank", rel: "noreferrer" })}
+      >
         {content}
       </a>
     );

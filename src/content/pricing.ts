@@ -32,7 +32,7 @@ export const trialPlan: Plan = {
   blurb: "Run MeritHyre on 3 of your real job orders for a month, free.",
   segment: "agency",
   cta: "Start a Free Trial",
-  href: "/start-free-trial/",
+  href: "https://app.merithyre.ai/",
   tag: "Free for 1 month",
   trial: true,
   features: [
