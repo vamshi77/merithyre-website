@@ -404,10 +404,16 @@
 /*
  * Preloader (src/components/layout/preloader.tsx): 1.5 s, once per session.
  * Shown only while #mh-preloader has [data-play], which its inline script sets.
- *   0.00-0.40  icon settles in            0.10-1.15  progress ring fills
- *   0.10-1.15  caption: Sourcing > Screening & ranking > Shortlist ready
+ *   0.00-0.35  icon settles in, grid fades up     0.05-0.75  candidates fly into the ring
+ *   0.10-1.15  ring fills, counter runs to 248   0.15-1.05  pipeline lights step by step
+ *   0.10-1.10  scan line sweeps down              0.20-0.55  selling points slide in (wide screens)
  *   1.15-1.50  screen fades away to the page
  */
+@property --preload-n {
+  syntax: "<integer>";
+  inherits: false;
+  initial-value: 0;
+}
 #mh-preloader {
   display: none;
 }
@@ -418,16 +424,38 @@
     z-index: 2147483647; /* above everything, including the chat widget */
     display: grid;
     place-items: center;
+    overflow: hidden;
     background: #09090a;
+    --s: 0.5; /* how far away the candidates start; wider on big screens */
     animation: preload-out 0.35s cubic-bezier(0.4, 0, 0.2, 1) 1.15s forwards;
   }
   #mh-preloader[data-play] .preload-glow {
     position: absolute;
     inset: 0;
     background:
-      radial-gradient(38% 34% at 50% 48%, rgb(52 227 156 / 0.16), transparent 70%),
-      radial-gradient(60% 50% at 50% 110%, rgb(246 183 78 / 0.08), transparent 70%);
-    animation: preload-glow 1.2s ease-in-out both;
+      radial-gradient(34% 32% at 50% 44%, rgb(52 227 156 / 0.17), transparent 70%),
+      radial-gradient(60% 50% at 50% 112%, rgb(246 183 78 / 0.1), transparent 70%);
+    animation: preload-fade-in 0.6s ease-out both;
+  }
+  #mh-preloader[data-play] .preload-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgb(255 255 255 / 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+    background-position: center;
+    mask-image: radial-gradient(55% 55% at 50% 45%, #000, transparent 75%);
+    animation: preload-fade-in 0.5s ease-out both;
+  }
+  #mh-preloader[data-play] .preload-scan {
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    height: 120px;
+    background: linear-gradient(180deg, transparent, rgb(52 227 156 / 0.07) 85%, rgb(52 227 156 / 0.35) 99%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 25%, #000 75%, transparent);
+    animation: preload-scan 1s cubic-bezier(0.45, 0, 0.55, 1) 0.1s both;
   }
   #mh-preloader[data-play] .preload-content {
     position: relative;
@@ -439,25 +467,63 @@
   #mh-preloader[data-play] .preload-mark {
     display: block;
     filter: drop-shadow(0 18px 30px rgb(0 0 0 / 0.6));
-    animation: preload-mark-in 0.4s cubic-bezier(0.2, 0.8, 0.2, 1.2) both;
+    animation:
+      preload-mark-in 0.4s cubic-bezier(0.2, 0.8, 0.2, 1.2) both,
+      preload-mark-beat 0.3s ease-out 0.95s;
   }
   #mh-preloader[data-play] .preload-ring {
     stroke-dasharray: 1;
     stroke-dashoffset: 1;
     animation: preload-ring 1.05s cubic-bezier(0.55, 0.1, 0.35, 1) 0.1s forwards;
   }
-  #mh-preloader[data-play] .preload-step-1 {
-    animation:
-      preload-cap-in 0.15s ease-out 0.1s both,
-      preload-cap-out 0.1s ease-in 0.45s forwards;
+
+  /* Candidates flying into the ring */
+  #mh-preloader[data-play] .preload-chip {
+    position: absolute;
+    left: 50%;
+    top: 70px; /* the ring's centre inside .preload-content */
+    animation: preload-chip 0.55s cubic-bezier(0.5, 0, 0.75, 0.4) var(--d) both;
   }
-  #mh-preloader[data-play] .preload-step-2 {
-    animation:
-      preload-cap-in 0.15s ease-out 0.5s both,
-      preload-cap-out 0.1s ease-in 0.82s forwards;
+
+  /* Counter: 0 to 248 */
+  #mh-preloader[data-play] .preload-count {
+    counter-reset: n var(--preload-n);
+    animation: preload-count 1s cubic-bezier(0.3, 0, 0.3, 1) 0.1s both;
   }
-  #mh-preloader[data-play] .preload-step-3 {
-    animation: preload-cap-in 0.18s ease-out 0.88s both;
+  #mh-preloader[data-play] .preload-count::before {
+    content: counter(n);
+  }
+
+  /* Pipeline: the line fills and each step lights in turn */
+  #mh-preloader[data-play] .preload-track {
+    transform-origin: left;
+    animation: preload-track 0.9s linear 0.15s both;
+  }
+  #mh-preloader[data-play] .preload-step {
+    animation: preload-step-on 0.2s ease-out var(--d) both;
+  }
+  #mh-preloader[data-play] .preload-step-dot {
+    animation: preload-dot-on 0.2s ease-out var(--d) both;
+  }
+  #mh-preloader[data-play] .preload-step-last .preload-step-dot {
+    animation: preload-dot-done 0.25s ease-out var(--d) both;
+  }
+
+  /* Selling points, only where there is room for them */
+  #mh-preloader[data-play] .preload-card {
+    display: none;
+  }
+  @media (min-width: 1200px) {
+    #mh-preloader[data-play] {
+      --s: 1;
+    }
+    #mh-preloader[data-play] .preload-card {
+      display: flex;
+      position: absolute;
+      left: calc(50% + var(--cx));
+      top: calc(50% + var(--cy));
+      animation: preload-card-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d) both;
+    }
   }
 }
 @keyframes preload-out {
@@ -466,22 +532,57 @@
 @keyframes preload-content-out {
   to { opacity: 0; transform: scale(1.06); }
 }
-@keyframes preload-glow {
-  0% { opacity: 0; }
-  60% { opacity: 1; }
-  100% { opacity: 0.8; }
+@keyframes preload-fade-in {
+  from { opacity: 0; }
+}
+@keyframes preload-scan {
+  from { transform: translateY(-120px); opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  to { transform: translateY(100vh); opacity: 0; }
 }
 @keyframes preload-mark-in {
   from { opacity: 0; transform: scale(0.8); }
   to { opacity: 1; transform: none; }
 }
+@keyframes preload-mark-beat {
+  50% { transform: scale(1.08); }
+}
 @keyframes preload-ring {
   to { stroke-dashoffset: 0; }
 }
-@keyframes preload-cap-in {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: none; }
+@keyframes preload-chip {
+  from {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--x) * var(--s)), calc(-50% + var(--y) * var(--s))) scale(1);
+  }
+  25% { opacity: 1; }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.35);
+  }
 }
-@keyframes preload-cap-out {
-  to { opacity: 0; transform: translateY(-6px); }
+@keyframes preload-count {
+  from { --preload-n: 0; }
+  to { --preload-n: 248; }
+}
+@keyframes preload-track {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes preload-step-on {
+  from { color: rgb(255 255 255 / 0.35); }
+  to { color: #fff; }
+}
+@keyframes preload-dot-on {
+  from { background: #1a1c1d; color: rgb(255 255 255 / 0.35); border-color: rgb(255 255 255 / 0.12); }
+  to { background: rgb(52 227 156 / 0.16); color: #34e39c; border-color: rgb(52 227 156 / 0.55); box-shadow: 0 0 18px -2px rgb(52 227 156 / 0.55); }
+}
+@keyframes preload-dot-done {
+  from { background: #1a1c1d; color: rgb(255 255 255 / 0.35); border-color: rgb(255 255 255 / 0.12); }
+  to { background: #f6b74e; color: #2b1c04; border-color: #f6b74e; box-shadow: 0 0 22px -2px rgb(246 183 78 / 0.7); }
+}
+@keyframes preload-card-in {
+  from { opacity: 0; transform: translate(-50%, -50%) translateY(14px) scale(0.96); }
+  to { opacity: 1; transform: translate(-50%, -50%); }
 }
