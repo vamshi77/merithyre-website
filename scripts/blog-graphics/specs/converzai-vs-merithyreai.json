@@ -12,7 +12,7 @@
         "aSub": "Voice-first screening calls, pricing after a demo",
         "aIcon": "phone",
         "b": "MeritHyre AI",
-        "bSub": "Voice, video or text, from $99/recruiter"
+        "bSub": "Voice, video or text, from $149/month"
       },
       "pill": {
         "text": "78% of candidates apply on mobile",
@@ -140,24 +140,24 @@
           "tagline": "Published pricing",
           "logo": true,
           "items": [
-            "**$99 per recruiter per month** (Staffing)",
-            "$199/month SMB, $299/month Enterprise",
+            "**From $149 a month** (Starter, 2 users)",
+            "Growth $449 (10 users), Scale $1,199 (30 users)",
             "Published on merithyre.ai/pricing",
-            "No contract required"
+            "Monthly or annual, cancel any time"
           ],
           "highlight": true
         }
       ],
-      "note": "**Example:** 5 recruiters x $99 = ==$495/month ($5,940/year)==, flat at any applicant volume.",
+      "note": "**Example:** a 5-recruiter desk on Growth = ==$449/month ($5,388/year)==, flat at any applicant volume.",
       "source": "Sources: converzai.com, herohunt.ai, merithyre.ai/pricing",
-      "alt": "Pricing compared: ConverzAI quotes after a demo with undisclosed fees, while MeritHyre publishes $99 per recruiter per month, so 5 recruiters cost $495 a month"
+      "alt": "Pricing compared: ConverzAI quotes after a demo with undisclosed fees, while MeritHyre publishes plans from $149 a month, so a 5-recruiter desk on Growth costs $449 a month"
     },
     "converzai-vs-merithyreai-4": {
       "template": "html",
       "eyebrow": "Decision framework",
       "title": "Three steps pick the right AI interviewer for your agency",
       "subtitle": "Start with your candidates, then let a pilot decide",
-      "html": "<div class=\"grid\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card\"><div class=\"row\" style=\"align-items:center;justify-content:space-between\"><div class=\"badge\">{{icon:users:16}}</div><span class=\"idx\">01</span></div><div class=\"h\" style=\"margin-top:12px\">Know your candidates</div><div class=\"p\">Mobile, hourly, shift work, or desk-based and reachable</div></div><div class=\"card\"><div class=\"row\" style=\"align-items:center;justify-content:space-between\"><div class=\"badge\">{{icon:wallet:16}}</div><span class=\"idx\">02</span></div><div class=\"h\" style=\"margin-top:12px\">Set your buying needs</div><div class=\"p\">Published price, fast setup, or enterprise case studies</div></div><div class=\"card\"><div class=\"row\" style=\"align-items:center;justify-content:space-between\"><div class=\"badge\">{{icon:flask-conical:16}}</div><span class=\"idx\">03</span></div><div class=\"h\" style=\"margin-top:12px\">Pilot for 30 days</div><div class=\"p\">Track completion, drop-off and time to submittal</div></div></div><div style=\"display:flex;align-items:center;gap:10px;margin:16px 0 14px;color:var(--g600);font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase\"><div style=\"flex:1;height:1px;background:var(--line)\"></div>{{icon:git-fork:15}}Results decide<div style=\"flex:1;height:1px;background:var(--line)\"></div></div><div class=\"grid\" style=\"grid-template-columns:1fr 1fr\"><div class=\"card hi\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge dark\">{{icon:check:16}}</div><div class=\"h\">Choose MeritHyre AI</div></div><div class=\"p\" style=\"margin-top:10px\">Mobile or shift-based applicants<br>Want published pricing and no contract</div></div><div class=\"card\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\" style=\"background:var(--paper);color:var(--muted);border-color:var(--line)\">{{icon:phone:16}}</div><div class=\"h\">Choose ConverzAI</div></div><div class=\"p\" style=\"margin-top:10px\">Candidates reliably take calls<br>Enterprise volume, custom contract</div></div></div>",
+      "html": "<div class=\"grid\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card\"><div class=\"row\" style=\"align-items:center;justify-content:space-between\"><div class=\"badge\">{{icon:users:16}}</div><span class=\"idx\">01</span></div><div class=\"h\" style=\"margin-top:12px\">Know your candidates</div><div class=\"p\">Mobile, hourly, shift work, or desk-based and reachable</div></div><div class=\"card\"><div class=\"row\" style=\"align-items:center;justify-content:space-between\"><div class=\"badge\">{{icon:wallet:16}}</div><span class=\"idx\">02</span></div><div class=\"h\" style=\"margin-top:12px\">Set your buying needs</div><div class=\"p\">Published price, fast setup, or enterprise case studies</div></div><div class=\"card\"><div class=\"row\" style=\"align-items:center;justify-content:space-between\"><div class=\"badge\">{{icon:flask-conical:16}}</div><span class=\"idx\">03</span></div><div class=\"h\" style=\"margin-top:12px\">Pilot for 30 days</div><div class=\"p\">Track completion, drop-off and time to submittal</div></div></div><div style=\"display:flex;align-items:center;gap:10px;margin:16px 0 14px;color:var(--g600);font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase\"><div style=\"flex:1;height:1px;background:var(--line)\"></div>{{icon:git-fork:15}}Results decide<div style=\"flex:1;height:1px;background:var(--line)\"></div></div><div class=\"grid\" style=\"grid-template-columns:1fr 1fr\"><div class=\"card hi\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge dark\">{{icon:check:16}}</div><div class=\"h\">Choose MeritHyre AI</div></div><div class=\"p\" style=\"margin-top:10px\">Mobile or shift-based applicants<br>Want published pricing, cancel any time</div></div><div class=\"card\"><div class=\"row\" style=\"align-items:center;gap:10px\"><div class=\"badge\" style=\"background:var(--paper);color:var(--muted);border-color:var(--line)\">{{icon:phone:16}}</div><div class=\"h\">Choose ConverzAI</div></div><div class=\"p\" style=\"margin-top:10px\">Candidates reliably take calls<br>Enterprise volume, custom contract</div></div></div>",
       "alt": "Decision flow for choosing an AI interviewer: know your candidates, set your buying needs, pilot for 30 days, then choose MeritHyre AI or ConverzAI based on results"
     }
   }
