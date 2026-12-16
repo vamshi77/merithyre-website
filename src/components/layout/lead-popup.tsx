@@ -7,16 +7,17 @@ import { site } from "@/content/site";
 import { sendLead } from "@/lib/leads";
 
 /*
- * Lead capture pop-up. Opens once, 7 seconds into a visit (counted from the
- * first page, so moving between pages doesn't restart the clock). Closing it keeps
- * it away for 7 days; sending the form keeps it away for good. Not shown on the
+ * Lead capture pop-up. Opens 7 seconds into a visit (counted from the first page,
+ * so moving between pages doesn't restart the clock). Closing it without sending
+ * brings it back 15 seconds later (also across pages and later visits); sending the
+ * form keeps it away for good. Not shown on the
  * contact page, and it waits while another dialog (the product film) is open.
  * Leads go to Zoho CRM like the contact form (src/lib/leads.ts), tagged "Website pop-up".
  * Add ?lead-popup to any URL to see it after 1 second (for checking the design).
  */
 
 const DELAY_MS = 7_000;
-const SNOOZE_DAYS = 7;
+const REOPEN_MS = 15_000;
 const STORE = "mh-lead-popup";
 const VISIT = "mh-visit-start";
 const SKIP_PATHS = ["/contact-us/", "/start-free-trial/"];
@@ -42,16 +43,21 @@ const write = (k: string, v: string, s: Storage | undefined) => {
   }
 };
 
-function suppressed() {
-  const raw = read(STORE, globalThis.localStorage);
-  if (!raw) return false;
+function stored(): { state?: string; at?: number } {
   try {
-    const { state, at } = JSON.parse(raw) as { state: string; at: number };
-    if (state === "sent") return true;
-    return Date.now() - at < SNOOZE_DAYS * 86_400_000;
+    return JSON.parse(read(STORE, globalThis.localStorage) ?? "{}") ?? {};
   } catch {
-    return false;
+    return {};
   }
+}
+
+/** Sent: never show again. */
+const suppressed = () => stored().state === "sent";
+
+/** When it was last closed without sending (0 if never), so it can come back 15 s later. */
+function dismissedAt() {
+  const { state, at } = stored();
+  return state === "dismissed" && typeof at === "number" ? at : 0;
 }
 
 const inputCls =
@@ -73,6 +79,8 @@ export function LeadPopup() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
   const [errors, setErrors] = useState<Errors>({});
   const [firstName, setFirstName] = useState("");
+  // Bumped each time it is closed without sending, to schedule the next opening.
+  const [round, setRound] = useState(0);
 
   useEffect(() => {
     // The clock starts at the first page of the visit (whichever page that is), not this page.
@@ -101,13 +109,19 @@ export function LeadPopup() {
       d.querySelector<HTMLElement>("#lead-popup-title")?.focus();
       (window as { dataLayer?: object[] }).dataLayer?.push({ event: "lead_popup_shown" });
     };
-    timer = setTimeout(tryOpen, preview ? 1000 : Math.max(0, start + DELAY_MS - Date.now()));
+    const openAt = Math.max(start + DELAY_MS, dismissedAt() + REOPEN_MS);
+    timer = setTimeout(tryOpen, preview && round === 0 ? 1000 : Math.max(0, openAt - Date.now()));
     return () => clearTimeout(timer);
-  }, [pathname]);
+  }, [pathname, round]);
 
   const close = () => dialogRef.current?.close();
   const onClose = () => {
-    if (status !== "sent") write(STORE, JSON.stringify({ state: "dismissed", at: Date.now() }), globalThis.localStorage);
+    if (status === "sent" || suppressed()) return;
+    // Not sent: remember when, and come back in 15 seconds.
+    write(STORE, JSON.stringify({ state: "dismissed", at: Date.now() }), globalThis.localStorage);
+    setErrors({});
+    shownRef.current = false;
+    setRound((r) => r + 1);
   };
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
