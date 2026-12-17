@@ -157,6 +157,17 @@ This builds a static export and force-pushes it to the `gh-pages` branch. That b
 
 Vercel is the zero-config option: import the repo and deploy. Any Node host works with `npm run build && npm run start`.
 
+### Static hosting (Bluehost and other Apache hosts)
+
+```bash
+npm run build:static
+```
+
+This builds every page as plain HTML for the real domain into `out/` and zips it to `dist/merithyre-website-static.zip`. Upload the contents of that zip to the domain's `public_html` folder.
+
+- `out/.htaccess` carries the site's redirects (old WordPress URLs, from `redirects.mjs`), sends www to merithyre.ai, serves the 404 page and sets caching.
+- Re-run the build and upload again after any change to the site.
+
 ## Before launch
 
 1. **Testimonials:** all quotes are carried over word-for-word from the current site. Confirm each named customer, then add logos and names where allowed.

@@ -9,6 +9,7 @@
     "start": "next start",
     "lint": "eslint",
     "deploy:pages": "bash scripts/deploy-pages.sh",
+    "build:static": "node scripts/build-static.mjs",
     "seo:files": "node scripts/generate-seo-files.mjs"
   },
   "dependencies": {

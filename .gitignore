@@ -46,3 +46,6 @@ next-env.d.ts
 # Python bytecode (from running scripts/*.py)
 __pycache__/
 *.pyc
+
+# static build zip (npm run build:static)
+/dist/
